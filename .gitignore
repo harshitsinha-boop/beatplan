@@ -1,0 +1,16 @@
+node_modules
+.next
+.data
+.venv
+__pycache__
+.env
+.env.local
+.env*.local
+.vercel
+data/raw/*
+!data/raw/.gitkeep
+*.tsbuildinfo
+next-env.d.ts
+evals/promptfoo/.build
+evals/promptfoo/results.json
+data/interim/

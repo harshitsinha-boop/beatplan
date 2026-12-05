@@ -1,0 +1,712 @@
+city_key,city,name,name_ar,place,lat,lon
+auh,Abu Dhabi,Golf Gardens,عولف غاردنز,neighbourhood,24.420935,54.531763
+auh,Abu Dhabi,Al Musalla,المصلى,neighbourhood,24.456125,54.37614
+auh,Abu Dhabi,Al Khubeirah,الخبيرة,neighbourhood,24.465247,54.33683
+auh,Abu Dhabi,Police Officers City,مدينة ضباط الشرطة,neighbourhood,24.382402,54.534972
+auh,Abu Dhabi,Qasr Al Shatie,قصر الشاطئ,neighbourhood,24.425973,54.388745
+auh,Abu Dhabi,Al Wahda,الوحدة,neighbourhood,24.468622,54.376318
+auh,Abu Dhabi,Al Karamah,الكرامة,neighbourhood,24.4653,54.371509
+auh,Abu Dhabi,Al Rawdah,الروضة,neighbourhood,24.456413,54.359557
+auh,Abu Dhabi,Rowdat Al Reef Palace,,locality,24.440079,54.681787
+auh,Abu Dhabi,Mussafah Port,,locality,24.386384,54.507503
+auh,Abu Dhabi,Hills Abu Dhabi,تلال أبو ظبي,neighbourhood,24.405991,54.469153
+auh,Abu Dhabi,"NPCC, Mussafa, Abu DHabi",,locality,24.343349,54.462547
+auh,Abu Dhabi,Al Zeina,الزينة,neighbourhood,24.456981,54.614212
+auh,Abu Dhabi,Marina Square,,neighbourhood,24.491302,54.39442
+auh,Abu Dhabi,Al Gurm Resort,منتجع القرم,neighbourhood,24.41833,54.405012
+auh,Abu Dhabi,Al Muneera Island,,neighbourhood,24.451607,54.605415
+auh,Abu Dhabi,Bain al Jisrain (Between the Bridges),,neighbourhood,24.409177,54.495424
+auh,Abu Dhabi,Al Markaziyah West,المركزية غرب,neighbourhood,24.478116,54.348366
+auh,Abu Dhabi,Al Dhafra,الظفرة,suburb,24.263561,54.528929
+auh,Abu Dhabi,Al Watani,,neighbourhood,24.415188,54.542507
+auh,Abu Dhabi,,,hamlet,24.607719,54.796074
+auh,Abu Dhabi,Marina District,منطقة المرسى,quarter,24.525996,54.420243
+auh,Abu Dhabi,Al Muneera Mainland,,neighbourhood,24.449885,54.605293
+auh,Abu Dhabi,Al Zahiya,الزاهية,locality,24.437408,54.551611
+auh,Abu Dhabi,Al Thurayya,,locality,24.427273,54.522189
+auh,Abu Dhabi,Al Shaleela,الشليلة,locality,24.434385,54.541533
+auh,Abu Dhabi,Al Nahyan Camp,مخيم آل نهيان,neighbourhood,24.468742,54.389124
+auh,Abu Dhabi,,,hamlet,24.25446,54.8336
+auh,Abu Dhabi,Culture District,منطقة الثقافة,quarter,24.535695,54.407176
+auh,Abu Dhabi,Sports City,المدينة الرياضية,neighbourhood,24.418186,54.453477
+auh,Abu Dhabi,Capital Centre,,neighbourhood,24.419136,54.440042
+auh,Abu Dhabi,Al Safarat,السفارات,neighbourhood,24.424737,54.435806
+auh,Abu Dhabi,Rihan Heights,,neighbourhood,24.413497,54.462672
+auh,Abu Dhabi,Al Lissaily,اللسيلي,locality,24.433011,54.54962
+auh,Abu Dhabi,Al Rumaila,الرميلة,locality,24.442231,54.569751
+auh,Abu Dhabi,Al Seef,السيف,locality,24.445839,54.591839
+auh,Abu Dhabi,Al Matar,,neighbourhood,24.43527,54.440679
+auh,Abu Dhabi,Saadiyat Beach,شاطئ السعديات,quarter,24.547539,54.440957
+auh,Abu Dhabi,Abu Dhabi Gate,,neighbourhood,24.396066,54.49503
+auh,Abu Dhabi,Fairmont Residences,,neighbourhood,24.416291,54.491168
+auh,Abu Dhabi,Ministries Complex,,neighbourhood,24.430374,54.465153
+auh,Abu Dhabi,Al Rawdhat,الروضات,neighbourhood,24.419346,54.463571
+auh,Abu Dhabi,Al Mafraq,المفرق,neighbourhood,24.335191,54.606647
+auh,Abu Dhabi,Danat Abu Dhabi,دانة أبو ظبي,neighbourhood,24.430033,54.435104
+auh,Abu Dhabi,Al Zahraa,الزهراء,neighbourhood,24.439165,54.435218
+auh,Abu Dhabi,Al Aman,,neighbourhood,24.43199,54.42655
+auh,Abu Dhabi,Al Reehan,الريحان,neighbourhood,24.431676,54.436656
+auh,Abu Dhabi,Al Maha Residential Complex,,neighbourhood,24.428794,54.448485
+auh,Abu Dhabi,Officer's Club,نادي الضباط,neighbourhood,24.403991,54.473506
+auh,Abu Dhabi,Al Rayhan,الريحان,neighbourhood,24.439446,54.423798
+auh,Abu Dhabi,Al Ma'ared,المعرض,neighbourhood,24.425824,54.422934
+auh,Abu Dhabi,Al Maqtaa Village,,neighbourhood,24.434565,54.454386
+auh,Abu Dhabi,Palms Oasis,واحة النخيل,neighbourhood,24.427313,54.421642
+auh,Abu Dhabi,Al Wathba,الوثبة,village,24.221922,54.703661
+auh,Abu Dhabi,Jawaher Saadiyat,جواهر السعديات,neighbourhood,24.534166,54.424902
+auh,Abu Dhabi,St. Regis Saadiyat Island,,neighbourhood,24.538097,54.424551
+auh,Abu Dhabi,Al Reem Island,جزيرة الريم,suburb,24.49537,54.405243
+auh,Abu Dhabi,Al Raha,الراحة,suburb,24.446544,54.590163
+auh,Abu Dhabi,Al Forsan Village,,neighbourhood,24.40473,54.549506
+auh,Abu Dhabi,Al Wathba Camel Racetrack,مضمار هجن بالوثبة,locality,24.190606,54.751052
+auh,Abu Dhabi,Al Wathbah,الوثبة,suburb,24.251973,54.668655
+auh,Abu Dhabi,Al Nahdah,النهضة,suburb,24.265746,54.708395
+auh,Abu Dhabi,Jarn Yafour,جرن يافور,suburb,24.272788,54.595356
+auh,Abu Dhabi,Bani Yas,بني ياس,suburb,24.308931,54.637756
+auh,Abu Dhabi,Madinat Al Riyad,مدينة الرياض,suburb,24.353196,54.757233
+auh,Abu Dhabi,Al Shawamekh,الشوامخ,suburb,24.342249,54.66093
+auh,Abu Dhabi,Al Shawamekh,الشوامخ,suburb,24.35476,54.654236
+auh,Abu Dhabi,Al Shamkha,الشامخة,suburb,24.386658,54.707451
+auh,Abu Dhabi,Shakhbout City,مدينة شخبوط,suburb,24.372899,54.642391
+auh,Abu Dhabi,Al Sader,الصدر,suburb,24.649358,54.688911
+auh,Abu Dhabi,Al Shelaylah,الشليلة,suburb,24.615185,54.647541
+auh,Abu Dhabi,Al Rahba,الرحبة,suburb,24.603011,54.694748
+auh,Abu Dhabi,Hydra Village,قرية الهيدرا,suburb,24.548372,54.702129
+auh,Abu Dhabi,Al Bahya,الباهية,suburb,24.548997,54.658184
+auh,Abu Dhabi,New Shahama,الشهامة الجديدة,suburb,24.506206,54.673119
+auh,Abu Dhabi,Al Falah,الفلاح,suburb,24.437617,54.718265
+auh,Abu Dhabi,Khalifa City,مدينة خليفة,suburb,24.426677,54.621277
+auh,Abu Dhabi,Al Raha,الراحة,suburb,24.447853,54.5963
+auh,Abu Dhabi,Khalifa City,مدينة خليفة,suburb,24.417298,54.565744
+auh,Abu Dhabi,Zayed City,مدينة زايد,suburb,24.381733,54.601965
+auh,Abu Dhabi,Mohammed Bin Zayed City,مدينة محمد بن زايد,suburb,24.333959,54.553556
+auh,Abu Dhabi,ICAD I,أبو ظبي الصناعية 1,suburb,24.330752,54.491415
+auh,Abu Dhabi,Musaffah,مصفح,suburb,24.365785,54.495706
+auh,Abu Dhabi,Rabdan,ربدان,suburb,24.39557,54.502401
+auh,Abu Dhabi,Rabdan,ربدان,suburb,24.406356,54.505491
+auh,Abu Dhabi,Al Muntazah,المنتزه,suburb,24.430193,54.453649
+auh,Abu Dhabi,Al Muzoun,المزون,suburb,24.40194,54.468927
+auh,Abu Dhabi,Al Rawdah,الروضة,suburb,24.416634,54.45425
+auh,Abu Dhabi,المزون,,suburb,24.413234,54.427428
+auh,Abu Dhabi,Al Sa' adah,السعادة,suburb,24.439766,54.429402
+auh,Abu Dhabi,Hadbat Al Za'faranah,حدبة الزعفرانة,suburb,24.443712,54.406786
+auh,Abu Dhabi,Al Mushrif,المشرف,suburb,24.440039,54.387989
+auh,Abu Dhabi,Zayed Port,ميناء زايد,suburb,24.523113,54.373741
+auh,Abu Dhabi,Al Zahiyah,الزاهية,suburb,24.501559,54.377196
+auh,Abu Dhabi,Qasr Al Bahr,قصر البحر,suburb,24.475158,54.396873
+auh,Abu Dhabi,Al Nahyan,آل نهيان,suburb,24.464846,54.39095
+auh,Abu Dhabi,Al Wahda,الوحدة,suburb,24.465276,54.37917
+auh,Abu Dhabi,Al Qurm,القرم,suburb,24.426325,54.384985
+auh,Abu Dhabi,Al Hudayriat Island,جزيرة الحديريات,suburb,24.417064,54.360266
+auh,Abu Dhabi,Al Danah,الدانة,suburb,24.488516,54.369664
+auh,Abu Dhabi,Al Hisn,الحصن,suburb,24.480206,54.353464
+auh,Abu Dhabi,Al Manhal,المنهل,suburb,24.46594,54.365394
+auh,Abu Dhabi,Al Bateen,البطين,suburb,24.453947,54.352369
+auh,Abu Dhabi,Al Khalidiyah,الخالدية,suburb,24.470764,54.341147
+auh,Abu Dhabi,Al Kasir,الكاسر,suburb,24.47632,54.321985
+auh,Abu Dhabi,Al Ras Al Akhdar,الرأس الأخضر,suburb,24.460373,54.311428
+auh,Abu Dhabi,Al Maryah Island,جزيرة المارية,suburb,24.502926,54.389641
+auh,Abu Dhabi,Al Jubail Island,ميناء زايد,suburb,24.531976,54.481373
+auh,Abu Dhabi,Al Saadiyat Island,جزيرة السعديات,suburb,24.531976,54.431076
+auh,Abu Dhabi,Yas Island,جزيرة ياس,suburb,24.491054,54.598617
+auh,Abu Dhabi,Al Reem East Island,جزيرة الريم شرق,suburb,24.506987,54.431076
+auh,Abu Dhabi,Qirqishan,قرقشان,suburb,24.446212,54.279756
+auh,Abu Dhabi,Al Fteysi Island,جزيرة الفطيسي,suburb,24.354916,54.308166
+auh,Abu Dhabi,Al Halah Island,جزيرة الحالة,suburb,24.380405,54.224567
+auh,Abu Dhabi,Al Aryam Island,جزيرة الأريام,suburb,24.308305,54.222335
+auh,Abu Dhabi,Bilrimaid Island,جزيرة بالرميد,suburb,24.479259,54.47648
+auh,Abu Dhabi,Al Kheeran,الخيران,suburb,24.452228,54.425754
+auh,Abu Dhabi,Um Yifeenah Island,جزيرة أم يفينة,suburb,24.473244,54.454336
+auh,Abu Dhabi,Fahid Island,جزيرة فاهد,suburb,24.508783,54.550209
+auh,Abu Dhabi,Abu Al Habl Island,جزيرة أبو الحبل,suburb,24.475431,54.559565
+auh,Abu Dhabi,Al Sammaliyyah Island,جزيرة السمالية,suburb,24.460979,54.531069
+auh,Abu Dhabi,Sas Al Nakhl,ساس النخل,suburb,24.43832,54.503088
+auh,Abu Dhabi,Al Zubarah,الزبارة,suburb,24.620959,54.619732
+auh,Abu Dhabi,Al Mihsinah,المحسنة,suburb,24.62486,54.584026
+auh,Abu Dhabi,Bilghaylam Island,جزيرة بلغيلم,suburb,24.565391,54.544372
+auh,Abu Dhabi,Ramhan Island,جزيرة رمحان,suburb,24.535568,54.536476
+auh,Abu Dhabi,Nourai Island,جزيرة نوراي,suburb,24.615911,54.476095
+auh,Abu Dhabi,Bu Niyaydah,بو نييدة,suburb,24.594973,54.497766
+auh,Abu Dhabi,Al Aliah Island,جزيرة العالية,suburb,24.61854,54.531154
+auh,Abu Dhabi,Muwaylih,مويلح,suburb,24.622676,54.810791
+auh,Abu Dhabi,Al Haffar,الحفار,suburb,24.251347,54.830703
+auh,Abu Dhabi,Al Selmiyyah,السلمية,suburb,24.2119,54.310913
+auh,Abu Dhabi,Al Shahamah,الشهامة,suburb,24.530862,54.685243
+auh,Abu Dhabi,Shahamah,,suburb,24.552241,54.680987
+auh,Abu Dhabi,al shamkha 11,,suburb,24.385552,54.713637
+shj,Sharjah,Tala,تلة,neighbourhood,25.369389,55.521555
+shj,Sharjah,Al Badaia,,hamlet,25.253507,55.563677
+shj,Sharjah,الجادة,الجادة,locality,25.311659,55.47511
+shj,Sharjah,Emirates City,مدينة الامارات,village,25.392031,55.573187
+shj,Sharjah,Humaidiya 1,الحميدية 1,neighbourhood,25.421473,55.515516
+shj,Sharjah,Tallah 2,تلة 2,neighbourhood,25.373434,55.508072
+shj,Sharjah,The Island District,منطقة الجزيرة,neighbourhood,25.206086,55.346344
+shj,Sharjah,Wadi Al Amardi,وادي العمردي,suburb,25.20929,55.487909
+shj,Sharjah,Al Seyouh Suburb,ضاحية السيوح,neighbourhood,25.238947,55.62091
+shj,Sharjah,Qatah,قطاة,village,25.206815,55.654131
+shj,Sharjah,Al Surrah,السرة,village,25.44551,55.632561
+shj,Sharjah,Mohadhub,مهذب,village,25.433424,55.669256
+shj,Sharjah,Al Seyouh,السيوح,suburb,25.259911,55.614338
+shj,Sharjah,Al Saja'a Industrial,الصجعة الصناعية,suburb,25.323236,55.642147
+shj,Sharjah,Al Rahmaniya,الرحمانية,suburb,25.3372,55.579319
+shj,Sharjah,Albade'i,البديع,suburb,25.276522,55.557175
+shj,Sharjah,Sharjah International Airport,مطار الشارقة الدولي,suburb,25.340148,55.513744
+shj,Sharjah,Muwailih,مويلح,suburb,25.296079,55.488167
+shj,Sharjah,Al Yasmeen,الياسمين,suburb,25.372646,55.575457
+shj,Sharjah,Muntazy,المنتزي,suburb,25.369854,55.529537
+shj,Sharjah,Al Helio,الحليو,suburb,25.400329,55.600433
+shj,Sharjah,Ragayeb,الرقايب,suburb,25.409167,55.569277
+shj,Sharjah,Hamidiya,الحميدية,suburb,25.403275,55.535288
+shj,Sharjah,Al Zahraa,الزهراء,suburb,25.389008,55.507736
+shj,Sharjah,Al Muwaihat,المويهات,suburb,25.375515,55.498638
+shj,Sharjah,Wasit,واسط,suburb,25.356902,55.460358
+shj,Sharjah,Mughaidir,مغيدر,suburb,25.333786,55.444393
+shj,Sharjah,Halwan,حلوان,suburb,25.347284,55.420875
+shj,Sharjah,Al Riqqa,الرقة,suburb,25.370707,55.43581
+shj,Sharjah,New Industrial,الصناعية الجديدة,suburb,25.381409,55.48027
+shj,Sharjah,Al Jerf,الجرف,suburb,25.428548,55.517177
+shj,Sharjah,Investment Center,مركز الاستثمار,suburb,25.429013,55.615882
+shj,Sharjah,Al Qasimia,القاسمية,suburb,25.345655,55.397058
+shj,Sharjah,Al Sharq,الشرق,suburb,25.366752,55.403881
+shj,Sharjah,Al Heera,الحيرة,suburb,25.38265,55.417271
+shj,Sharjah,Al Nuaimia,النعيمية,suburb,25.384356,55.454264
+shj,Sharjah,Al Zawarah,الزوراء,suburb,25.436841,55.481901
+shj,Sharjah,Meshairef,مشيرف,suburb,25.408547,55.47143
+shj,Sharjah,Jazirat as Safiyah,جزيرة الصفية,suburb,25.411881,55.459628
+shj,Sharjah,Al Rashidiya,الراشدية,suburb,25.396916,55.447227
+shj,Sharjah,Free Zone,المنطقة الحرة,suburb,25.406803,55.453148
+shj,Sharjah,Al Bustan,البستان,suburb,25.412617,55.448298
+shj,Sharjah,Ajman Port,ميناء عجمان,suburb,25.420835,55.454349
+shj,Sharjah,Al Sawan,السوان,suburb,25.39777,55.437741
+shj,Sharjah,Al Nakhil,النخيل,suburb,25.416338,55.440445
+shj,Sharjah,Al Rumailah,الرميلة,suburb,25.403002,55.431948
+shj,Sharjah,Al Seef,السيف,suburb,25.383929,55.403109
+shj,Sharjah,Al Gharb,الغرب,suburb,25.358337,55.388861
+shj,Sharjah,Khalid Port,ميناء خالد,suburb,25.363766,55.381007
+shj,Sharjah,Al Jubail,الجبيل,suburb,25.352791,55.380921
+shj,Sharjah,Al Soor,السور,suburb,25.348758,55.385685
+shj,Sharjah,Al Layyah,اللية,suburb,25.34709,55.37251
+shj,Sharjah,Al Majaz,المجاز,suburb,25.325644,55.388656
+shj,Sharjah,Al Khalidiyah,الخالدية,suburb,25.338169,55.367875
+shj,Sharjah,Al Khan,الخان,suburb,25.314391,55.375385
+shj,Sharjah,Al Nahda,النهدة,suburb,25.301355,55.37487
+shj,Sharjah,Al Hamriya Port,ميناء الحمرية,suburb,25.299532,55.334959
+shj,Sharjah,Al Khabisi,الخبيصي,suburb,25.268064,55.335997
+shj,Sharjah,Al Waheda,الوحيدة,suburb,25.291539,55.337362
+shj,Sharjah,Hor Al Anz,هور العنز,suburb,25.278299,55.3395
+shj,Sharjah,Al Mamzar,الممزر,suburb,25.300533,55.359633
+shj,Sharjah,Al Nahda 2,النهدة 2,neighbourhood,25.291304,55.374458
+shj,Sharjah,Al-Khawaneej,الخوانج,suburb,25.238252,55.509796
+shj,Sharjah,Hor Al Anz East,هور العنز شراق,suburb,25.282255,55.348484
+shj,Sharjah,Al Twar 1,الطوار 1,neighbourhood,25.271464,55.362703
+shj,Sharjah,Al Twar 2,الطوار 2,neighbourhood,25.261595,55.38182
+shj,Sharjah,Al Twar 3,الطوار 3,neighbourhood,25.248657,55.395005
+shj,Sharjah,Al Twar 4,الطوار 4,neighbourhood,25.259279,55.399233
+shj,Sharjah,Al Qusais Industrial 1,القصيص الصناعية 1,neighbourhood,25.285531,55.386058
+shj,Sharjah,Al Qusais Industrial 2,القصيص الصناعية 2,neighbourhood,25.281887,55.393067
+shj,Sharjah,Al Qusais Industrial 3,القصيص الصناعية 3,neighbourhood,25.297331,55.390233
+shj,Sharjah,Al Qusais Industrial 4,القصيص الصناعية 4,neighbourhood,25.292331,55.399379
+shj,Sharjah,Al Qusais Industrial 5,القصيص الصناعية 5,neighbourhood,25.287038,55.413684
+shj,Sharjah,Al Mizhar 1,المزهر 1,neighbourhood,25.245346,55.440197
+shj,Sharjah,Al Mizhar 2,المزهر 2,neighbourhood,25.243135,55.460797
+shj,Sharjah,Al Mizhar 4,المزهر 4,neighbourhood,25.263906,55.4478
+shj,Sharjah,Al Mizhar 3,المزهر 3,neighbourhood,25.263529,55.46482
+shj,Sharjah,Muhaisnah 5,محيصنة 5,neighbourhood,25.277387,55.436716
+shj,Sharjah,Oud Al Muteena,عود المطينة,suburb,25.274823,55.445336
+shj,Sharjah,Al Khawaneej 1,الخوانيج 1,suburb,25.240711,55.48902
+shj,Sharjah,Al Khawaneej 2,الخوانيج 2,suburb,25.226975,55.521561
+shj,Sharjah,Al Ttay,الطي,suburb,25.232156,55.556317
+shj,Sharjah,Al Kheeran,الخيران,suburb,25.21524,55.36392
+shj,Sharjah,Al Bidе̄',البديع,suburb,25.279895,55.547647
+shj,Sharjah,Al Zubair,الزبير,town,25.378388,55.634697
+shj,Sharjah,Dubai Airport Free Zone,المنطقة الحرة بمطار دبي,neighbourhood,25.261045,55.372926
+shj,Sharjah,Al Twar,الطوار,suburb,25.262435,55.379486
+shj,Sharjah,Al Qusais Industrial Area,القصيص الصناعية,suburb,25.289847,55.395384
+shj,Sharjah,Al Garhoud,القرهود,suburb,25.240655,55.351998
+shj,Sharjah,Port Saeed,بور سعيد,suburb,25.253308,55.331892
+shj,Sharjah,Mushrif,مشرف,suburb,25.213974,55.450147
+shj,Sharjah,Nadd Shamma,ند شما,suburb,25.215956,55.385689
+shj,Sharjah,Umm Ramool,أم رمول,suburb,25.231164,55.368567
+shj,Sharjah,Al Rashidiya,الراشدية,suburb,25.222797,55.394248
+shj,Sharjah,Al Twar 1,الطوار 1,suburb,25.27249,55.359029
+shj,Sharjah,Al Twar 2,الطوار 2,suburb,25.262632,55.381641
+shj,Sharjah,Al Twar 3,الطوار 3,suburb,25.249597,55.39546
+shj,Sharjah,Al Nahda 1,النهدة 1,suburb,25.290288,55.364147
+shj,Sharjah,Al Twar 5,الطوار 5,suburb,25.269403,55.3877
+shj,Sharjah,Al Twar 4,الطوار 4,suburb,25.262061,55.400819
+shj,Sharjah,Al Nahda 2,النهدة 2,suburb,25.291533,55.378238
+shj,Sharjah,Al Qusais Ind 1,القصيص الصناعية 1,suburb,25.286895,55.387107
+shj,Sharjah,Al Qusais Ind 2,القصيص الصناعية 2,suburb,25.282812,55.394459
+shj,Sharjah,Muhaisanah 3,محيصنة 3,suburb,25.271056,55.404876
+shj,Sharjah,Muhaisanah 4,محيصنة 4,suburb,25.279048,55.407911
+shj,Sharjah,Al Qusais Ind 3,القصيص الصناعية 3,suburb,25.2981,55.390132
+shj,Sharjah,Al Qusais Ind 4,القصيص الصناعية 4,suburb,25.293399,55.400542
+shj,Sharjah,Al Qusais Ind 5,القصيص الصناعية 5,suburb,25.286926,55.414125
+shj,Sharjah,Mirdif,مردف,suburb,25.221843,55.423147
+shj,Sharjah,Muhaisanah 1,محيصنة 1,suburb,25.244504,55.418105
+shj,Sharjah,Al Mizhar 1,المزهر 1,suburb,25.245207,55.441642
+shj,Sharjah,Al Mizhar 2,المزهر 2,suburb,25.242702,55.46108
+shj,Sharjah,Muhaisanah 2,محيصنة 2,suburb,25.264066,55.422353
+shj,Sharjah,Al Mizhar 4,المزهر 4,suburb,25.263826,55.448
+shj,Sharjah,Al Mizhar 3,المزهر 3,suburb,25.262397,55.465211
+shj,Sharjah,Muhaisanah 5,محيصنة 5,suburb,25.279379,55.434062
+shj,Sharjah,Aleyas,العياص,suburb,25.213133,55.54194
+shj,Sharjah,Al Warqa'a 2,الورقاء 2,suburb,25.201618,55.409689
+shj,Sharjah,Dubai Int'l Airport,مطار دبي الدولي,suburb,25.260045,55.368747
+aan,Al Ain,Al Mahdah,المحضة,locality,24.4,55.95
+aan,Al Ain,Batha Mahdah,بطحاء محضة,locality,24.38,55.86
+aan,Al Ain,Sayh Darawisa,سيح دراوسة,locality,24.31,55.86
+aan,Al Ain,Sayh Huwayyah,سيح حوية,locality,24.3,55.85
+aan,Al Ain,Tawi Ubayd,طوي عبيد,village,24.37,55.92
+aan,Al Ain,Wadi Faja,وادي فجع,locality,24.39,55.93
+aan,Al Ain,Bani Jabir,بني جابر,locality,24.28,55.83
+aan,Al Ain,Basita,بستة,locality,24.320752,55.831206
+aan,Al Ain,Shib al Ghaf,شعب الغاف,locality,24.05,55.73
+aan,Al Ain,Naim,نعيم,locality,24.27,55.83
+aan,Al Ain,Al Buraym,البريم,locality,24.243761,55.739023
+aan,Al Ain,Al Buraymi,البريمي,locality,24.239479,55.760343
+aan,Al Ain,As Suara,صعراء,village,24.25,55.78
+aan,Al Ain,Hamasa,حماسة,village,24.237744,55.769619
+aan,Al Ain,Hamasah,حماسة القديمة,hamlet,24.248657,55.766087
+aan,Al Ain,Harat al Qadi,حارة القاضي,neighbourhood,24.249727,55.760567
+aan,Al Ain,Harat al Qaramitah,حارة القرامطة,neighbourhood,24.26,55.77
+aan,Al Ain,Oman Gendarmerie Camp,مركز عمان للدرك,locality,24.25,55.75
+aan,Al Ain,Wahat al Buraymi,واحة البريمي,locality,24.238414,55.750176
+aan,Al Ain,Al Yauf,اليوف,locality,24.25,55.89
+aan,Al Ain,Sayh Aqdah,سيح عقدة,locality,24.23,55.88
+aan,Al Ain,Sayh Midha,سيح مدحا,locality,24.25,55.92
+aan,Al Ain,Tawi Aqdah,طوي العقدة,hamlet,24.254774,55.847275
+aan,Al Ain,Wadi Chich,وادي شيك,locality,24.22,55.77
+aan,Al Ain,Wadi Idan,وادي عدن,locality,24.17,55.78
+aan,Al Ain,Khatm Al Shiklah,خطم الشكلة,village,24.196194,55.944332
+aan,Al Ain,Uwaynah,عوينة,locality,24.23,55.94
+aan,Al Ain,Wadi Ain,وادي العين,locality,24.21,55.95
+aan,Al Ain,Batha al Ashkhar,بطحاء الأشخر,locality,24.02,55.85
+aan,Al Ain,Wadi Muraykhat,وادي مريخات,locality,24.02,55.91
+aan,Al Ain,Country,بلد,hamlet,24.087399,55.638716
+aan,Al Ain,Al Qattarah,القطارة,village,24.268288,55.751534
+aan,Al Ain,Al Mu'tarid,المعترض,village,24.222368,55.737056
+aan,Al Ain,Industrial Area,الصناعية,village,24.184383,55.763079
+aan,Al Ain,Al Noud,النود,village,24.152564,55.820658
+aan,Al Ain,Al Ruwaydat,الرويضات,village,24.140495,55.791484
+aan,Al Ain,Al Aflaj,الأفلاج,village,24.171891,55.811397
+aan,Al Ain,Al Bateen,البطين,village,24.204894,55.619661
+aan,Al Ain,Al Dahma,الدهماء,village,24.249415,55.651237
+aan,Al Ain,Al Markhaniyyah,المرخانية,village,24.224276,55.671854
+aan,Al Ain,Al Tiwayya,الطوية,village,24.25796,55.705321
+aan,Al Ain,Al Aamerah,العامرة,village,24.23319,55.554348
+aan,Al Ain,'Asharij,عشارج,village,24.195545,55.669949
+aan,Al Ain,Al Rawdah Al Sharqiyah,الروضة الشرقية,village,24.145151,55.657079
+aan,Al Ain,Ain Al Faydah,عين الفايضة,village,24.077742,55.711577
+aan,Al Ain,Zakhir,زاخر,village,24.138831,55.688166
+aan,Al Ain,Jabal Hafeet,جبل حفيت,village,24.068495,55.769341
+aan,Al Ain,Shiab Al Ashkhar,شعاب الأشخر,village,24.155556,55.727881
+aan,Al Ain,Al Dhahir,الظاهر,village,24.078291,55.840581
+aan,Al Ain,Hili,هيلي,village,24.293461,55.776449
+aan,Al Ain,Al Fou'ah,الفوعة,village,24.342739,55.807999
+aan,Al Ain,حارة الشندغة,حارة الشندغة,neighbourhood,24.250619,55.768625
+aan,Al Ain,Dawar Jabel Roundabout,,locality,24.224622,55.738088
+aan,Al Ain,معيشيق,معيشيق,village,24.399935,55.850836
+aan,Al Ain,مدل,مدل,village,24.387047,55.928181
+aan,Al Ain,الملاوي,الملاوي,village,24.370121,55.892153
+aan,Al Ain,Al Mas'oudi,المسعودي,village,24.284259,55.737591
+aan,Al Ain,Al Khibeesi,الخبيصي,village,24.232252,55.699513
+aan,Al Ain,خضراء السلم,خضراء السلم,neighbourhood,24.264316,55.78184
+aan,Al Ain,خضراء السيح,خضراء السيح,village,24.287573,55.804885
+aan,Al Ain,الخضراء,الخضراء,neighbourhood,24.26323,55.792043
+aan,Al Ain,الغريفة,الغريفة,village,24.222539,55.829057
+aan,Al Ain,ارض الجو,ارض الجو,village,24.235395,55.832879
+aan,Al Ain,العقدة الشمالية,العقدة الشمالية,village,24.255371,55.869698
+aan,Al Ain,العقدة الجنوبية,العقدة الجنوبية,village,24.22841,55.876779
+aan,Al Ain,Al Maqam,المقام,village,24.18583,55.641203
+aan,Al Ain,Um Ghafah,أم غافة,village,24.082045,55.942039
+aan,Al Ain,Mazyad,مزيد,village,24.052029,55.870027
+aan,Al Ain,Malaqit,ملاقط,village,24.182776,55.882816
+aan,Al Ain,Al Shuwaymah,الشويمة,village,24.187356,55.835223
+aan,Al Ain,Central District,وسط المدينة,village,24.22325,55.771751
+aan,Al Ain,Al Muwaij'i,المويجعي,village,24.21143,55.70755
+aan,Al Ain,Al 'Iqabiyyah,العقابية,village,24.176199,55.681887
+aan,Al Ain,Mbazzarah Al Khadra,مبزرة الخضراء,village,24.084395,55.736217
+aan,Al Ain,Al Qisees,القسيس,village,24.113933,55.615797
+aan,Al Ain,Ghireebah,غريبة,village,24.150513,55.59494
+aan,Al Ain,Al Jimi,الجيمي,village,24.250956,55.735531
+aan,Al Ain,Al Nabbagh,النباغ,village,24.30502,55.699224
+aan,Al Ain,خضراء السلم,خضراء السلم,village,24.264716,55.779779
+aan,Al Ain,الخضراء,الخضراء,village,24.264461,55.792846
+aan,Al Ain,Industrial City,المدينة الصناعية,town,24.023888,55.554857
+aan,Al Ain,Ghnaymah,غنيمة,village,24.147664,55.629654
+aan,Al Ain,Shi'bat Al Wutah,شعبة الوطاه,village,24.122,55.722591
+aan,Al Ain,Ni'mah,نعمة,village,24.113406,55.706146
+aan,Al Ain,Al Mutaw'ah,المطاوعة,village,24.207986,55.760164
+aan,Al Ain,Al Jahili,الجاهلي,village,24.213857,55.751324
+aan,Al Ain,Al Ain International Airport,مطار العين الدولي,village,24.269188,55.618972
+aan,Al Ain,Bad' Bint Sa'oud,بدع بنت سعود,village,24.368678,55.680427
+aan,Al Ain,Al Tiwayya,,suburb,24.255051,55.696024
+aan,Al Ain,Al Salamat,السلامات,village,24.208728,55.588789
+aan,Al Ain,Al Hili,,town,24.287123,55.767526
+aan,Al Ain,Al Diwan Roundabout,دوار الديوان,locality,24.223374,55.722344
+rak,Ras Al Khaimah,Wad Wid,ود ويد,town,25.625149,56.013964
+rak,Ras Al Khaimah,العسيلي,العسيلي,town,25.62676,56.008144
+rak,Ras Al Khaimah,Maydarah,ميدرة,hamlet,25.681002,55.843022
+rak,Ras Al Khaimah,Julphar,جلفار,suburb,25.830582,55.985266
+rak,Ras Al Khaimah,Rahbah,رحبة,village,25.929592,56.067756
+rak,Ras Al Khaimah,,,hamlet,25.927617,56.060535
+rak,Ras Al Khaimah,Habhab,حبحب,village,25.60735,56.000019
+rak,Ras Al Khaimah,Khuzam,خزام,suburb,25.753421,55.920324
+rak,Ras Al Khaimah,Tawiyean,الطويين,town,25.553532,56.076801
+rak,Ras Al Khaimah,Al Hamraniyah,,locality,25.612402,55.900127
+rak,Ras Al Khaimah,Kabdah,كبده,village,25.912634,56.063546
+rak,Ras Al Khaimah,Al Hudaibah,الحضيبة,suburb,25.796993,55.985169
+rak,Ras Al Khaimah,Al Ghubb,الغب,suburb,25.808869,55.99085
+rak,Ras Al Khaimah,Al Darbijaniya,الدربيجانية,suburb,25.819228,55.97929
+rak,Ras Al Khaimah,Yasmin Village,,locality,25.742395,55.98512
+rak,Ras Al Khaimah,Khatt Springs District,,locality,25.617004,56.012513
+rak,Ras Al Khaimah,Rams,الرمس,suburb,25.882547,56.032934
+rak,Ras Al Khaimah,Shabiat Rashed,شعبية راشد,suburb,25.840299,56.009202
+rak,Ras Al Khaimah,Wadi Ammar,وادي عمار,suburb,25.828132,56.002443
+rak,Ras Al Khaimah,Al Sharisha,الشريشة,suburb,25.830102,55.996499
+rak,Ras Al Khaimah,Al Mataf,المطاف,suburb,25.836398,55.988603
+rak,Ras Al Khaimah,Al Nudood,الندود,suburb,25.826085,55.982809
+rak,Ras Al Khaimah,Al Joulan,الجولان,suburb,25.81859,55.988002
+rak,Ras Al Khaimah,Al Mairid,المعيريض,suburb,25.814688,55.962768
+rak,Ras Al Khaimah,Al Mahatah,المحطة,suburb,25.799621,55.956073
+rak,Ras Al Khaimah,Al Mamoura,المعمورة,suburb,25.810516,55.975471
+rak,Ras Al Khaimah,Al Hudiabah,الحديبة,suburb,25.804682,55.986371
+rak,Ras Al Khaimah,Al Ghubb,الغب,suburb,25.814032,55.997314
+rak,Ras Al Khaimah,Shimal,شمال,town,25.817547,56.023364
+rak,Ras Al Khaimah,Seih Al Ghubb,سيح الغب,suburb,25.800703,56.008086
+rak,Ras Al Khaimah,Saih Al Hudiabah,سيح الحديبة,suburb,25.793709,55.994396
+rak,Ras Al Khaimah,Al Seer,الصير,suburb,25.795892,55.980277
+rak,Ras Al Khaimah,Al Nakhil,النخيل,suburb,25.788647,55.977595
+rak,Ras Al Khaimah,Dafan Al Nakheel,دفان النخيل,suburb,25.797689,55.96972
+rak,Ras Al Khaimah,Suhaim,سحيم,suburb,25.790006,55.959596
+rak,Ras Al Khaimah,RAK City,مدينة رأس الخيمة,suburb,25.79935,55.94779
+rak,Ras Al Khaimah,Al Gurum Resort,القرم,suburb,25.775122,55.956502
+rak,Ras Al Khaimah,Al Araibi,العريبي,suburb,25.778677,55.975642
+rak,Ras Al Khaimah,Seih Al Uraibi,سيح العريبي,suburb,25.780532,55.997872
+rak,Ras Al Khaimah,Az Zahrah,الزهرة,suburb,25.784178,56.01237
+rak,Ras Al Khaimah,Liwa Badr,ليوا بدر,suburb,25.783856,56.027398
+rak,Ras Al Khaimah,Al Burairat,البريرات,suburb,25.763219,56.013837
+rak,Ras Al Khaimah,Al Tharfah,الطرفة,suburb,25.755875,55.964785
+rak,Ras Al Khaimah,Khazam,خزام,suburb,25.758696,55.945172
+rak,Ras Al Khaimah,Dafan Al Khor,دفان الخور,suburb,25.772455,55.934014
+rak,Ras Al Khaimah,Dahan,دهان,suburb,25.775277,55.925303
+rak,Ras Al Khaimah,Al Nadiyah,الندية,suburb,25.758233,55.910883
+rak,Ras Al Khaimah,Al Dhait North,الظيت الشمالي,suburb,25.752048,55.929336
+rak,Ras Al Khaimah,Al Kharran,الخران,suburb,25.734344,55.968132
+rak,Ras Al Khaimah,Al Qusaidat,القُسَيدات,suburb,25.751971,55.98856
+rak,Ras Al Khaimah,Al Heel,الحيل,suburb,25.711926,56.020655
+rak,Ras Al Khaimah,Al Fahlain,الفحلين,suburb,25.678043,55.994568
+rak,Ras Al Khaimah,Al Dhait South,الظيت الجنوبي,suburb,25.724447,55.926933
+rak,Ras Al Khaimah,Mina Al arab,ميناء العرب,suburb,25.720271,55.835266
+rak,Ras Al Khaimah,Ar Rafā'ah,الرفاعة,suburb,25.698618,55.858955
+rak,Ras Al Khaimah,Al Ragibah,الرجيبة,suburb,25.698463,55.892772
+rak,Ras Al Khaimah,Khatt,خت,suburb,25.635181,55.98753
+rak,Ras Al Khaimah,Digdaga,الدقداقة,suburb,25.655144,55.93174
+rak,Ras Al Khaimah,Al Hamraniyah,الحمرانية,suburb,25.588279,55.905475
+rak,Ras Al Khaimah,Al Jazirah Al Hamra,الجزيرة الحمرة,suburb,25.684077,55.823078
+rak,Ras Al Khaimah,Al Hamra Free Zone,المنطقة الحرة بالحمرا,suburb,25.676032,55.800247
+rak,Ras Al Khaimah,Al Hamra Industrial Area,المنطقة الصناعية بالحمرا,suburb,25.653829,55.789432
+rak,Ras Al Khaimah,Al Marjan Island,جزيرة المرجان,suburb,25.68106,55.743255
+rak,Ras Al Khaimah,Al Medfeq,المدفق,suburb,25.637038,55.734587
+rak,Ras Al Khaimah,Al Shebeakah,الشبيكة,suburb,25.624889,55.702743
+rak,Ras Al Khaimah,Al Rafaah,الراعفة,suburb,25.617708,55.704541
+rak,Ras Al Khaimah,Emirates Modern Industrial,صناعية الإمارات الحديثة,suburb,25.555374,55.730638
+rak,Ras Al Khaimah,Baqal,,hamlet,25.690031,56.088206
+rak,Ras Al Khaimah,Gargaha,,hamlet,25.767497,56.067633
+rak,Ras Al Khaimah,Sal Dhayah,,hamlet,25.876189,56.077886
+rak,Ras Al Khaimah,,,hamlet,25.881932,56.081065
+rak,Ras Al Khaimah,Sal Haqil,,hamlet,25.859717,56.081407
+rak,Ras Al Khaimah,,,hamlet,25.869299,56.076387
+rak,Ras Al Khaimah,Slai Al-Ghalib,سلي الغالب,hamlet,25.744095,56.06133
+rak,Ras Al Khaimah,Dirat as-Sal,ديرة السل,hamlet,25.749121,56.092905
+rak,Ras Al Khaimah,Ar Rafisah,رفيصه,hamlet,25.746661,56.08673
+rak,Ras Al Khaimah,,,hamlet,25.929172,56.078066
+rak,Ras Al Khaimah,,,town,25.68301,56.039248
+rak,Ras Al Khaimah,,,hamlet,25.917801,56.083678
+rak,Ras Al Khaimah,Al Yafnah,اليفنه,hamlet,25.734534,56.0992
+rak,Ras Al Khaimah,Deira Al-Dairi,ديرة الديري,hamlet,25.784843,56.099686
+rak,Ras Al Khaimah,Al Feriya,الفرية,village,25.777879,56.038275
+rak,Ras Al Khaimah,Al Latabah,,hamlet,25.69396,56.045088
+rak,Ras Al Khaimah,Al Midhnab Bani Sa'ad,المذنب بني سعد,suburb,25.699305,56.027245
+rak,Ras Al Khaimah,Jiddat Silayyah,,hamlet,25.790144,56.083502
+rak,Ras Al Khaimah,Dirat Hiyayyah,,hamlet,25.620559,56.069939
+rak,Ras Al Khaimah,,,hamlet,25.580386,56.079938
+rak,Ras Al Khaimah,As Siyyat,,hamlet,25.787753,56.080014
+rak,Ras Al Khaimah,Al Miʻli,,hamlet,25.751387,56.093233
+rak,Ras Al Khaimah,Al Miherbani,المحيرباني,village,25.803687,56.094557
+rak,Ras Al Khaimah,Yib Al Miselli,,hamlet,25.752816,56.074954
+rak,Ras Al Khaimah,,,hamlet,25.618271,56.093997
+rak,Ras Al Khaimah,,,hamlet,25.60009,56.059481
+rak,Ras Al Khaimah,,,hamlet,25.609999,56.092759
+rak,Ras Al Khaimah,Khab Al Lis,,hamlet,25.842654,56.061826
+rak,Ras Al Khaimah,Tawi Ghel,,hamlet,25.669115,56.038527
+rak,Ras Al Khaimah,,,hamlet,25.775263,56.069068
+rak,Ras Al Khaimah,Dirat Sabah,ديرة صباح,hamlet,25.759038,56.076122
+rak,Ras Al Khaimah,,,hamlet,25.767543,56.091165
+rak,Ras Al Khaimah,,,hamlet,25.723309,56.047035
+rak,Ras Al Khaimah,Birkat Ad Dassah,بركة الدسة,town,25.692279,56.051601
+rak,Ras Al Khaimah,Himer Al ‘Alam,حمير العلم,town,25.596263,56.001544
+rak,Ras Al Khaimah,,,hamlet,25.909707,56.080984
+rak,Ras Al Khaimah,,,hamlet,25.897761,56.077983
+rak,Ras Al Khaimah,Seih Al Qurum,سيح القرم,suburb,25.91938,56.051585
+rak,Ras Al Khaimah,,,hamlet,25.587948,56.073036
+rak,Ras Al Khaimah,Ţawī al Bi’r,,locality,25.645809,56.022335
+rak,Ras Al Khaimah,Ţawī Widd,,locality,25.632961,56.01953
+rak,Ras Al Khaimah,,,hamlet,25.631711,56.072334
+rak,Ras Al Khaimah,,,hamlet,25.610746,56.063364
+rak,Ras Al Khaimah,,,hamlet,25.643679,56.095551
+rak,Ras Al Khaimah,,,hamlet,25.65246,56.080453
+rak,Ras Al Khaimah,,,hamlet,25.678124,56.082268
+rak,Ras Al Khaimah,,,hamlet,25.613816,56.050224
+rak,Ras Al Khaimah,Al Jazeera Al Hamra,الحمراء,suburb,25.709465,55.80002
+rak,Ras Al Khaimah,,,hamlet,25.62573,56.048209
+rak,Ras Al Khaimah,Al jazeera heritage village,,village,25.708399,55.797199
+rak,Ras Al Khaimah,Suhailah,سهيلة,quarter,25.697262,55.952341
+rak,Ras Al Khaimah,Dhaya,ضاية,town,25.888014,56.057898
+rak,Ras Al Khaimah,Maqawwarah,المقورة,town,25.636877,55.922355
+rak,Ras Al Khaimah,Ad Daqdaqah,الدقداقة,town,25.669314,55.965381
+rak,Ras Al Khaimah,Khuzam,خزام,town,25.764077,55.934322
+rak,Ras Al Khaimah,Al Harr,,hamlet,25.583985,56.099684
+rak,Ras Al Khaimah,,,hamlet,25.668937,56.097796
+rak,Ras Al Khaimah,Deira Sadur,ديرة صدور,hamlet,25.770217,56.076599
+rak,Ras Al Khaimah,,,hamlet,25.705483,56.065861
+rak,Ras Al Khaimah,,,hamlet,25.714139,56.029804
+rak,Ras Al Khaimah,Ribiyyah,,neighbourhood,25.734349,56.025358
+ajm,Ajman,Tala,تلة,neighbourhood,25.369389,55.521555
+ajm,Ajman,Hamriya Free Zone,المنطقة الحرة في الحمرية,neighbourhood,25.457039,55.499576
+ajm,Ajman,Emirates City,مدينة الامارات,village,25.392031,55.573187
+ajm,Ajman,Humaidiya 1,الحميدية 1,neighbourhood,25.421473,55.515516
+ajm,Ajman,Tallah 2,تلة 2,neighbourhood,25.373434,55.508072
+ajm,Ajman,Al Yasmeen,الياسمين,suburb,25.372646,55.575457
+ajm,Ajman,Muntazy,المنتزي,suburb,25.369854,55.529537
+ajm,Ajman,Ragayeb,الرقايب,suburb,25.409167,55.569277
+ajm,Ajman,Hamidiya,الحميدية,suburb,25.403275,55.535288
+ajm,Ajman,Al Zahraa,الزهراء,suburb,25.389008,55.507736
+ajm,Ajman,Al Muwaihat,المويهات,suburb,25.375515,55.498638
+ajm,Ajman,Wasit,واسط,suburb,25.356902,55.460358
+ajm,Ajman,Al Riqqa,الرقة,suburb,25.370707,55.43581
+ajm,Ajman,New Industrial,الصناعية الجديدة,suburb,25.381409,55.48027
+ajm,Ajman,Al Jerf,الجرف,suburb,25.428548,55.517177
+ajm,Ajman,Al Ramlah,الرملة,suburb,25.457531,55.563702
+ajm,Ajman,Al Sharq,الشرق,suburb,25.366752,55.403881
+ajm,Ajman,Al Heera,الحيرة,suburb,25.38265,55.417271
+ajm,Ajman,Al Nuaimia,النعيمية,suburb,25.384356,55.454264
+ajm,Ajman,Al Zawarah,الزوراء,suburb,25.436841,55.481901
+ajm,Ajman,Meshairef,مشيرف,suburb,25.408547,55.47143
+ajm,Ajman,Jazirat as Safiyah,جزيرة الصفية,suburb,25.411881,55.459628
+ajm,Ajman,Al Rashidiya,الراشدية,suburb,25.396916,55.447227
+ajm,Ajman,Free Zone,المنطقة الحرة,suburb,25.406803,55.453148
+ajm,Ajman,Al Bustan,البستان,suburb,25.412617,55.448298
+ajm,Ajman,Ajman Port,ميناء عجمان,suburb,25.420835,55.454349
+ajm,Ajman,Al Sawan,السوان,suburb,25.39777,55.437741
+ajm,Ajman,Al Nakhil,النخيل,suburb,25.416338,55.440445
+ajm,Ajman,Al Rumailah,الرميلة,suburb,25.403002,55.431948
+ajm,Ajman,Al Seef,السيف,suburb,25.383929,55.403109
+ajm,Ajman,Al Hamriyah,الحمرية,town,25.456513,55.513359
+ruh,Riyadh,Fal Compound,,neighbourhood,24.81218,46.715801
+ruh,Riyadh,Al Muhammadiyah,المحمدية,suburb,24.732577,46.650252
+ruh,Riyadh,Al Muzahimiyah,المزاحمية,town,24.472775,46.270561
+ruh,Riyadh,Al `Uyaynah,العيينة,town,24.905278,46.391389
+ruh,Riyadh,Al `Ud,العود,suburb,24.627476,46.726718
+ruh,Riyadh,`Ukaz,عكاظ,suburb,24.511911,46.664939
+ruh,Riyadh,Al Jubaylah,الجبيلة,town,24.913823,46.444843
+ruh,Riyadh,Al Hani,الحني,village,24.877213,46.456032
+ruh,Riyadh,Bawdah,بوضة,village,24.898654,46.299256
+ruh,Riyadh,Al Wadi,الوادي,suburb,24.789444,46.691389
+ruh,Riyadh,Al `Ammariyah,العمارية,village,24.794167,46.423333
+ruh,Riyadh,Al Falah,الفلاح,suburb,24.796345,46.708768
+ruh,Riyadh,شعيب بريش,شعيب بريش,locality,24.848056,46.858056
+ruh,Riyadh,Aba al Kibash,ابا الكباش,village,24.794224,46.428825
+ruh,Riyadh,Ghirnatah,غرناطة,suburb,24.791173,46.743668
+ruh,Riyadh,Ar Rabi`,الربيع,suburb,24.798007,46.664799
+ruh,Riyadh,Al Muayzilah,المعيزيلة,suburb,24.785124,46.844965
+ruh,Riyadh,Al Butayn,البطين,suburb,24.852222,46.809722
+ruh,Riyadh,شعيب عقلة,شعيب عقلة,locality,24.816667,46.833333
+ruh,Riyadh,Al Janadiriyah,الجنادرية,suburb,24.819167,46.852778
+ruh,Riyadh,Al Yasamin,الياسمين,suburb,24.816944,46.636111
+ruh,Riyadh,An Nada,الندى,suburb,24.805918,46.682593
+ruh,Riyadh,An Nazim,النظيم,suburb,24.800113,46.896043
+ruh,Riyadh,Qurtubah,قرطبة,suburb,24.813175,46.732886
+ruh,Riyadh,Al Wusayl,الوصيل,suburb,24.813396,46.519151
+ruh,Riyadh,Khayalat Abu Suwaytif,خيالة ابو سويتيف,village,24.841516,46.475526
+ruh,Riyadh,Al Qadisiyah,القادسية,suburb,24.818226,46.827841
+ruh,Riyadh,An Narjis,النرجس,suburb,24.83407,46.680171
+ruh,Riyadh,Al Malazz,الملز,suburb,24.656111,46.7275
+ruh,Riyadh,Al Marqab,المرقب,suburb,24.635918,46.723922
+ruh,Riyadh,Hijrat Laban,لبن,suburb,24.636784,46.596678
+ruh,Riyadh,Shubra,شبرا,suburb,24.574851,46.66707
+ruh,Riyadh,Al Masani`,المصانع,suburb,24.578889,46.73
+ruh,Riyadh,Ash Sharafiyah,الشرفية,suburb,24.658856,46.669016
+ruh,Riyadh,المدينة الصناعية,المدينة الصناعية,locality,24.59961,46.666304
+ruh,Riyadh,Al Wisham,الوشام,suburb,24.641512,46.698033
+ruh,Riyadh,Zahrat al Badi`ah,ظهرة البديعة,suburb,24.597012,46.648507
+ruh,Riyadh,Umm Salim,ام سليم,suburb,24.633846,46.698356
+ruh,Riyadh,Ad Dirah,الديرة,suburb,24.632292,46.710802
+ruh,Riyadh,Sultanah,سلطانة,suburb,24.60321,46.688442
+ruh,Riyadh,Al Hada,الهدا,suburb,24.659329,46.633196
+ruh,Riyadh,Thulaym,ثليم,suburb,24.641002,46.727729
+ruh,Riyadh,Ash Shifa,الشفا,suburb,24.563121,46.696661
+ruh,Riyadh,Al Yamamah,اليمامة,suburb,24.593962,46.716113
+ruh,Riyadh,As Suwaydi al Gharbi,السويدي الغربي,suburb,24.569722,46.629722
+ruh,Riyadh,Al Zahrah,الظهرة,suburb,24.575451,46.645534
+ruh,Riyadh,Al `Amal,العمل,suburb,24.645917,46.722574
+ruh,Riyadh,Ash Shumaysi,الشميسي,suburb,24.623846,46.700037
+ruh,Riyadh,Al Hazm,الحزم,suburb,24.547349,46.653572
+ruh,Riyadh,Manfuhah,منفوحة,suburb,24.595833,46.727778
+ruh,Riyadh,Jabrah,جبرة,suburb,24.624671,46.718103
+ruh,Riyadh,Ar Rafi`ah,الرفيعة,suburb,24.639853,46.661634
+ruh,Riyadh,`Utayqah,عتيقة,suburb,24.596693,46.708424
+ruh,Riyadh,Al Fakhiriyah,الفاخرية,suburb,24.642354,46.682598
+ruh,Riyadh,Al Futah,الفوطة,suburb,24.641692,46.710533
+ruh,Riyadh,Al `Urayja' al Wusta,العريجاء الوسطى,suburb,24.605144,46.636753
+ruh,Riyadh,`Ulayshah,عليشة,suburb,24.630833,46.684167
+ruh,Riyadh,Al Badi`ah,البديعة,suburb,24.615619,46.681508
+ruh,Riyadh,Al Ud,العود,neighbourhood,24.627003,46.726608
+ruh,Riyadh,As Suwaydi,السويدي,suburb,24.591153,46.672963
+ruh,Riyadh,Al Marwah,المروة,suburb,24.538686,46.674113
+ruh,Riyadh,Manfuhah al Jadidah,منفوحة الجديدة,suburb,24.612044,46.720332
+ruh,Riyadh,Badr,بدر,suburb,24.528654,46.727768
+ruh,Riyadh,Tuwayq,طويق,suburb,24.566388,46.530722
+ruh,Riyadh,Siyah,صياح,suburb,24.607315,46.702171
+ruh,Riyadh,Al `Urayja' al Gharbiyah,العريجاء الغربية,suburb,24.596321,46.600241
+ruh,Riyadh,Al Jarradiyah,الجرادية,suburb,24.615495,46.699079
+ruh,Riyadh,An Namudhajiyah,النموذجية,suburb,24.656611,46.694658
+ruh,Riyadh,Dhahrat Laban,ظهرة لبن,suburb,24.632895,46.553067
+ruh,Riyadh,An Nasiriyah,الناصرية,suburb,24.647435,46.678843
+ruh,Riyadh,Khashm al `An,خشم العان,suburb,24.681111,46.868333
+ruh,Riyadh,Umm al Hamam,أم الحمام,suburb,24.69345,46.646122
+ruh,Riyadh,Hayy as Sifarat (Embassy Quarter),حي السفارات,suburb,24.680636,46.623966
+ruh,Riyadh,As Salamah,السلامة,suburb,24.681389,46.704167
+ruh,Riyadh,Al Andalus,الأندلس,suburb,24.744556,46.782718
+ruh,Riyadh,Jarir,جرير,suburb,24.678428,46.750976
+ruh,Riyadh,An Nasim ash Sharqi,النسيم الشرقي,suburb,24.737778,46.840556
+ruh,Riyadh,Ar Rabwah,الربوة,suburb,24.693441,46.758918
+ruh,Riyadh,Al Fayha',الفيحاء,suburb,24.683333,46.804444
+ruh,Riyadh,Al `Ulayya,العليا,suburb,24.693086,46.684508
+ruh,Riyadh,As Sina`iyah,الصناعية,suburb,24.641926,46.749182
+ruh,Riyadh,مطار جنوب الرياض,مطار جنوب الرياض,locality,24.592222,46.8375
+ruh,Riyadh,Al Malik Fahd,الملك فهد,suburb,24.741389,46.6725
+ruh,Riyadh,عويجاء,عويجاء,locality,24.450156,46.794448
+ruh,Riyadh,Az Zahra',الزهراء,suburb,24.686325,46.730259
+ruh,Riyadh,`Irqah,عرقة,neighbourhood,24.684146,46.582611
+ruh,Riyadh,An Nakhil,حي النخيل,suburb,24.742405,46.614768
+ruh,Riyadh,Dirab,ديراب,suburb,24.499475,46.625467
+ruh,Riyadh,Al Jazirah,حي الجزيرة,suburb,24.665472,46.794875
+ruh,Riyadh,Ad Dir`iyah,الدرعية,town,24.748303,46.571768
+ruh,Riyadh,Al Murabba`,المربع,suburb,24.659914,46.709771
+ruh,Riyadh,As Safa,الصفا,suburb,24.6725,46.772778
+ruh,Riyadh,As Sulaymaniyah,السليمانية,suburb,24.708764,46.69446
+ruh,Riyadh,Al Muruj,المروج,suburb,24.757762,46.663673
+ruh,Riyadh,An Nuzhah,النزهة,suburb,24.756944,46.7075
+ruh,Riyadh,Al Faysaliyah,الفيصلية,suburb,24.6325,46.7725
+ruh,Riyadh,Al Wizarat,الوزارات,suburb,24.676944,46.713498
+ruh,Riyadh,An Nur,حي النور,suburb,24.631491,46.815042
+ruh,Riyadh,Al `Aziziyah,العزيزية,suburb,24.587662,46.770124
+ruh,Riyadh,Hittin,حي حطين,suburb,24.753889,46.600833
+ruh,Riyadh,Mugharrzat,مغرزات,suburb,24.763611,46.725833
+ruh,Riyadh,Ar Rawabi,الروابي,suburb,24.697036,46.79007
+ruh,Riyadh,Ar Rimayah,الرماية,suburb,24.769417,46.873868
+ruh,Riyadh,Ar Rahmaniyah,الرحمانية,suburb,24.716957,46.658987
+ruh,Riyadh,An Nahdah,النهضة,suburb,24.760833,46.806111
+ruh,Riyadh,An Nasim,النسيم,suburb,24.718889,46.825556
+ruh,Riyadh,Al Khalidiyah,الخالدية,suburb,24.624567,46.755863
+ruh,Riyadh,Al Khuzama,الخزامى,suburb,24.717895,46.590567
+ruh,Riyadh,Al Ghannamiyah,الغنامية,suburb,24.478309,46.815394
+ruh,Riyadh,As Salihiyah,الصالحية,suburb,24.634054,46.73422
+ruh,Riyadh,Ar Rawdah,الروضة,suburb,24.734064,46.767193
+ruh,Riyadh,An Nasim al Gharbi,النسيم الغربي,suburb,24.727915,46.823328
+ruh,Riyadh,Al Ghadir,الغدير,suburb,24.774167,46.655556
+ruh,Riyadh,Al Mansurah,المنصورة,suburb,24.608946,46.745118
+ruh,Riyadh,Al Faruq,الفاروق,suburb,24.649444,46.778611
+ruh,Riyadh,Al Jazah,الجزعة,suburb,24.566667,46.750008
+ruh,Riyadh,Mugharrizat,مغرزات,hamlet,24.783134,46.634279
+ruh,Riyadh,Al Manakh,المناخ,suburb,24.608474,46.8031
+ruh,Riyadh,Ad Dar al Bayda',الدار البيضاء,suburb,24.564696,46.788329
+ruh,Riyadh,An Nafal,النفل,suburb,24.781944,46.673056
+ruh,Riyadh,Al Wurud,الورود,suburb,24.724376,46.678472
+ruh,Riyadh,Al Fawwaz district,حي الفواز,suburb,24.489766,46.618485
+ruh,Riyadh,Turayfah,طريفة,suburb,24.73345,46.566678
+ruh,Riyadh,Salah ad Din,صلاح الدين,suburb,24.73216,46.698639
+ruh,Riyadh,Qusur al Muqbil,قصور آل مقبل,village,24.509178,46.370599
+ruh,Riyadh,Hadhlulah,هذلولة,village,24.498925,46.309253
+ruh,Riyadh,Al Faydah,الفيضة,hamlet,24.474646,46.373815
+ruh,Riyadh,Ar Rafi`ah,الرفيعة,village,24.488772,46.31971
+ruh,Riyadh,Al Mulayhiyah,المليحية,village,24.509484,46.353342
+ruh,Riyadh,Az Zuwaydiyah,الزويدية,hamlet,24.483856,46.359866
+ruh,Riyadh,Al Badi`ah,البديعة,village,24.4665,46.412698
+ruh,Riyadh,Az Zumamiyah,الزمامية,locality,24.487679,46.358933
+ruh,Riyadh,Al Quraynah,القرينة,village,24.467999,46.420047
+ruh,Riyadh,Qasr Ibn Shuhayl,قصر إبن شهيل,locality,24.485866,46.337811
+ruh,Riyadh,وادي لبن,وادي لبن,locality,24.5725,46.458611
+ruh,Riyadh,Ubayr,أوبير,village,24.622542,46.462877
+ruh,Riyadh,Qasr Fayhaq,قصر فيهق,village,24.47974,46.38657
+ruh,Riyadh,Al Wusta,الوسطى,village,24.502935,46.367694
+ruh,Riyadh,Sur Bin Mizbil,صور بن مزبل,village,24.470651,46.429177
+ruh,Riyadh,Al Faysaliyah,الفيصلية,village,24.489722,46.339722
+ruh,Riyadh,Al Mutaywiyah,المطيوية,village,24.511818,46.340345
+ruh,Riyadh,Al Masif,المصيف,suburb,24.765514,46.680198
+ruh,Riyadh,,,neighbourhood,24.472571,46.856389
+ruh,Riyadh,,,village,24.46739,46.855761
+ruh,Riyadh,,,hamlet,24.58553,46.471782
+ruh,Riyadh,,,village,24.588787,46.484516
+ruh,Riyadh,,,village,24.589617,46.468746
+ruh,Riyadh,,,village,24.586438,46.479184
+ruh,Riyadh,,,hamlet,24.597577,46.53654
+ruh,Riyadh,Dhrat Nemar,,suburb,24.554615,46.614989
+ruh,Riyadh,Dahiyat Namar,ضاحية نمار,suburb,24.501556,46.533472
+ruh,Riyadh,طويق,,neighbourhood,24.552975,46.468942
+ruh,Riyadh,Al Izdihar,الإزدهار,suburb,24.780332,46.717533
+ruh,Riyadh,Al Yarmouk District,حي اليرموك,suburb,24.807721,46.782055
+ruh,Riyadh,Al Hamra',الحمراء,suburb,24.776169,46.752651
+ruh,Riyadh,Al Malik Faysal,الملك فيصل,suburb,24.762199,46.774989
+ruh,Riyadh,Al Quds,القدس,suburb,24.75497,46.753982
+ruh,Riyadh,Al Wahah,الواحة,suburb,24.741092,46.716691
+ruh,Riyadh,الثروي,,village,24.638001,46.465839
+ruh,Riyadh,Ad Dahu,الدحو,suburb,24.629668,46.714299
+ruh,Riyadh,الزماميات,,hamlet,24.477057,46.367841
+ruh,Riyadh,قاطور الثمد وابو خاس,,locality,24.514639,46.41153
+ruh,Riyadh,قلتة المهدية,,locality,24.64612,46.457036
+ruh,Riyadh,قلتة لبن,,locality,24.655904,46.545062
+ruh,Riyadh,قلتة القدية,,locality,24.517273,46.414411
+ruh,Riyadh,Al Muwanisiyah,المونسية,suburb,24.831236,46.768319
+ruh,Riyadh,Al Khalij,الخليج,suburb,24.776767,46.803484
+ruh,Riyadh,Al-Awali District,حي العوالي,neighbourhood,24.5604,46.5866
+ruh,Riyadh,Al Mahdiyah,,neighbourhood,24.647625,46.502831
+ruh,Riyadh,Sunset district,حي الغروب,neighbourhood,24.55,46.5059
+ruh,Riyadh,شخيب,,village,24.490319,46.26739
+ruh,Riyadh,Murcia 2,مرسية 2,neighbourhood,24.926755,46.643252
+ruh,Riyadh,Al `Awali,العوالي,neighbourhood,24.559581,46.566523
+ruh,Riyadh,Al Wisam,الوسام,neighbourhood,24.90639,46.895777
+ruh,Riyadh,HayyalHada,حي الهدا,neighbourhood,24.452948,46.269945
+ruh,Riyadh,Hayyal`Ulya,حي العليا,neighbourhood,24.460862,46.283155
+ruh,Riyadh,Al Misfah,المصفاة,neighbourhood,24.52367,46.87056
+ruh,Riyadh,Al `Arid,العارض,neighbourhood,24.89353,46.606027
+ruh,Riyadh,HayyalMuruj,حي المروج,neighbourhood,24.47691,46.274203
+ruh,Riyadh,HayyalHazimiyah,حي الحزيمية,neighbourhood,24.480754,46.292303
+ruh,Riyadh,Al Masha`il,المشاعل,neighbourhood,24.615121,46.850902
+ruh,Riyadh,Al Quraynah,قصر القرينة,locality,24.475404,46.414227
+ruh,Riyadh,`Awdah,العوده,hamlet,24.762712,46.552317
+ruh,Riyadh,Ghubayra,غبيراء,neighbourhood,24.622266,46.738959
+ruh,Riyadh,HayyNuwwar,حي نوارة,neighbourhood,24.466122,46.297622
+ruh,Riyadh,Kulliyat al Malik `Abd al `Aziz al Harbiyah,كلية الملك عبد العزيز الحربية,neighbourhood,24.9341,46.375876
+ruh,Riyadh,HayyalWurud,حي الورود,neighbourhood,24.473438,46.267796
+ruh,Riyadh,HayyasSina`iyah,حي الصناعية,neighbourhood,24.479367,46.307199
+ruh,Riyadh,Al Murjan,المرجان,neighbourhood,24.926577,46.872027
+ruh,Riyadh,HayyHadar,حي حضار,neighbourhood,24.481941,46.27926
+ruh,Riyadh,HayyTuwayq,حي طويق,neighbourhood,24.472086,46.286607
+ruh,Riyadh,HayyalFaysaliyah,حي الفيصلية,neighbourhood,24.745358,46.581247
+ruh,Riyadh,Ar Rayyan,الريان,neighbourhood,24.71241,46.778844
+ruh,Riyadh,`Ilb,العلب,hamlet,24.764454,46.549802
+ruh,Riyadh,Al Barriyah,البرية,neighbourhood,24.576507,46.905641
+ruh,Riyadh,Al Mu'tamarat,الموتمرات,neighbourhood,24.670602,46.686927
+ruh,Riyadh,HayyasSuquriyah,حي الصقورية,neighbourhood,24.478132,46.280695
+ruh,Riyadh,Al Khalidiyah,الخالدية,neighbourhood,24.757026,46.571995
+ruh,Riyadh,As Sulayy,السلي,neighbourhood,24.659857,46.83494
+ruh,Riyadh,Umm al Kabash,أبا الكباش,hamlet,24.808947,46.476079
+ruh,Riyadh,As Sahab,السحاب,neighbourhood,24.929118,46.945047
+ruh,Riyadh,HayyGharnatah,حي غرناطة,neighbourhood,24.466355,46.268412
+ruh,Riyadh,Al Madinah as Sina`iyah ath Thaniyah,المدينة الصناعية الثانية,neighbourhood,24.549318,46.891831
+ruh,Riyadh,Al Mughaydir,المغيدر,hamlet,24.788587,46.533288
+ruh,Riyadh,Al Aqiq,,neighbourhood,24.774034,46.630944
+ruh,Riyadh,Ad Dhubbat,الضباط,suburb,24.678439,46.722372

@@ -1,0 +1,1078 @@
+id,city,name,kind,lat,lon,source,display_name,n_accounts,n_a,n_b,n_c,potential
+blr-l001,Bangalore,BTM,locality,12.9113,77.6046,nominatim,"BTM, BTM Layout 2nd Stage, Viswamanava Kuvempu Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",727,142,258,327,25914.3
+blr-l002,Bangalore,Banashankari,locality,12.9278,77.5566,nominatim,"Banashankari, Kathriguppe, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560050, India",295,62,86,147,9722.8
+blr-l003,Bangalore,Banaswadi,locality,13.0142,77.6519,nominatim,"Banaswadi, Bengaluru North City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",209,24,66,119,5758.8
+blr-l004,Bangalore,Bannerghatta Road,locality,12.9427,77.6027,nominatim,"Bannerghatta Road, Eramma Layout, Adugodi, Someshwara Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",474,80,184,210,17247
+blr-l005,Bangalore,Basavanagudi,locality,12.9417,77.5755,nominatim,"Basavanagudi, Sunkenahalli, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",211,34,83,94,7478.3
+blr-l006,Bangalore,Basaveshwara Nagar,locality,12.9913,77.5384,nominatim,"Karnataka Bank Money Plant, Siddhaiah Puranik Road, Sharada Colony, Basaveshwara Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",105,15,35,55,3234.6
+blr-l007,Bangalore,Bellandur,locality,12.932,77.6843,nominatim,"Bellandur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",363,73,144,146,14003.4
+blr-l008,Bangalore,Bommanahalli,locality,12.9035,77.623,nominatim,"Bommanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",100,15,18,67,2121.1
+blr-l009,Bangalore,Brigade Road,locality,12.9699,77.6066,nominatim,"Brigade Road, Arab Lines, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",131,25,60,46,5526.1
+blr-l010,Bangalore,Brookefield,locality,12.9652,77.7179,nominatim,"Brookefield, Priyadarshini Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",177,43,74,60,7852.3
+blr-l011,Bangalore,CV Raman Nagar,locality,12.9611,77.6588,zone-centroid,,44,8,12,24,1316.8
+blr-l012,Bangalore,Central Bangalore,locality,12.9723,77.6045,zone-centroid,,2,1,1,0,138.6
+blr-l013,Bangalore,Church Street,locality,12.9749,77.6053,nominatim,"Church Street, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",56,30,22,4,3713.9
+blr-l014,Bangalore,City Market,locality,12.9645,77.5959,zone-centroid,,45,2,6,37,504.8
+blr-l015,Bangalore,Commercial Street,locality,12.9822,77.6083,nominatim,"Commercial Street, Commercial Street Shopping Area, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",44,10,12,22,1500.4
+blr-l016,Bangalore,Cunningham Road,locality,12.9884,77.5939,nominatim,"Cunningham Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",49,21,15,13,2551.5
+blr-l017,Bangalore,Domlur,locality,12.9625,77.6382,nominatim,"Domlur, Domluru, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560071, India",100,23,29,48,3410.9
+blr-l018,Bangalore,East Bangalore,locality,12.9686,77.6943,zone-centroid,,22,4,8,10,748.8
+blr-l019,Bangalore,Ejipura,locality,12.9452,77.6275,nominatim,"Ejipura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",65,5,20,40,1519.6
+blr-l020,Bangalore,Electronic City,locality,12.8488,77.6483,nominatim,"Prime City Apartments, Electronic City, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",730,108,216,406,21048.6
+blr-l021,Bangalore,Frazer Town,locality,12.9976,77.6137,nominatim,"Frazer Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",192,29,72,91,6563.2
+blr-l022,Bangalore,HBR Layout,locality,13.032,77.6281,nominatim,"HBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",45,8,12,25,1314.8
+blr-l023,Bangalore,HSR,locality,12.9116,77.6389,nominatim,"HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560102, India",705,211,242,252,30655.9
+blr-l024,Bangalore,Hebbal,locality,13.0382,77.5919,nominatim,"Hebbal, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",8,1,1,6,126.2
+blr-l025,Bangalore,Hennur,locality,13.0371,77.6414,nominatim,"Hennur, HBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",65,14,21,30,2266.6
+blr-l026,Bangalore,Hosur Road,locality,12.8791,77.646,nominatim,"Hosur Road, Wellington Paradise Layout, Singasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",16,6,2,8,566.9
+blr-l027,Bangalore,"ITPL Main Road, Whitefield",locality,12.9792,77.7335,zone-centroid,,48,11,22,15,2135.8
+blr-l028,Bangalore,Indiranagar,locality,12.9733,77.6405,nominatim,"Indiranagar, Jogpalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560008, India",530,204,183,143,26772.1
+blr-l029,Bangalore,Infantry Road,locality,12.9803,77.6042,nominatim,"Infantry Road, Tasker Town, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",15,4,9,2,844.8
+blr-l030,Bangalore,JP Nagar,locality,12.9097,77.5866,nominatim,"JP Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",523,133,178,212,20711.4
+blr-l031,Bangalore,Jakkur,locality,13.0785,77.6069,nominatim,"Jakkur, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India",1,0,0,1,0
+blr-l032,Bangalore,Jalahalli,locality,13.0394,77.5197,nominatim,"Jalahalli, Tumkur Road, Peenya Industrial Area, Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",22,0,10,12,577.3
+blr-l033,Bangalore,Jayanagar,locality,12.9293,77.5824,nominatim,"Jayanagar, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",367,121,125,121,16882.1
+blr-l034,Bangalore,Jeevan Bhima Nagar,locality,12.9678,77.6568,nominatim,"Jeevan Bhima Nagar, Jeevan Bhimanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",75,23,33,19,3777.8
+blr-l035,Bangalore,KR Puram,locality,13.0075,77.6959,nominatim,"KR Puram, K.R Pura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 573201, India",13,0,5,8,281.9
+blr-l036,Bangalore,Kaggadasapura,locality,12.9812,77.6746,nominatim,"Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",58,14,27,17,2646.2
+blr-l037,Bangalore,Kalyan Nagar,locality,13.0221,77.6403,nominatim,"Kalyan Nagar, Kalyanagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",242,80,81,81,11051.1
+blr-l038,Bangalore,Kammanahalli,locality,13.0149,77.6382,nominatim,"Kammanahalli, HRBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",182,42,57,83,6665
+blr-l039,Bangalore,Kanakapura Road,locality,12.8663,77.5345,nominatim,"Kanakapura Road, Thalaghattapura, Talagattapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",10,4,6,0,639
+blr-l040,Bangalore,Kengeri,locality,12.9177,77.4838,nominatim,"Kengeri, Kengeri Main Road, Kengeri, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",1,0,1,0,59.4
+blr-l041,Bangalore,Koramangala,locality,12.9357,77.6241,nominatim,"Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",10,2,6,2,503.9
+blr-l042,Bangalore,Koramangala 1st Block,locality,12.9277,77.6328,nominatim,"Koramangala 1st Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",166,37,52,77,5998.6
+blr-l043,Bangalore,Koramangala 2nd Block,locality,12.9244,77.6242,nominatim,"Koramangala 2nd Block, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",10,1,5,4,392.4
+blr-l044,Bangalore,Koramangala 3rd Block,locality,12.9283,77.6254,nominatim,"Koramangala 3rd Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",23,8,9,6,1139.9
+blr-l045,Bangalore,Koramangala 4th Block,locality,12.9328,77.6294,nominatim,"Koramangala 4th Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",132,43,43,46,6049.1
+blr-l046,Bangalore,Koramangala 5th Block,locality,12.9348,77.619,nominatim,"Koramangala 5th Block, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",267,125,83,59,14720.4
+blr-l047,Bangalore,Koramangala 6th Block,locality,12.939,77.6238,nominatim,"Koramangala 6th Block, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",151,42,65,44,7144.8
+blr-l048,Bangalore,Koramangala 7th Block,locality,12.9365,77.6135,nominatim,"Koramangala 7th Block, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",146,62,47,37,7579.9
+blr-l049,Bangalore,Koramangala 8th Block,locality,12.9409,77.6173,nominatim,"Koramangala 8th Block, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",44,11,9,24,1365.6
+blr-l050,Bangalore,Kumaraswamy Layout,locality,12.915,77.5679,nominatim,"Kumaraswamy Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",84,14,32,38,2950.6
+blr-l051,Bangalore,Langford Town,locality,12.958,77.6037,nominatim,"Langford Town, Richmond Town, Shanthinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",2,1,1,0,132.5
+blr-l052,Bangalore,Lavelle Road,locality,12.9683,77.5965,nominatim,"Lavelle Road, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",56,21,25,10,3109.1
+blr-l053,Bangalore,MG Road,locality,12.9755,77.6068,nominatim,"Mahatma Gandhi Road, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",98,28,38,32,4374.3
+blr-l054,Bangalore,Magadi Road,locality,12.9757,77.5554,nominatim,"Magadi Road, Gopalpura, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560023, India",23,2,6,15,483.6
+blr-l055,Bangalore,Majestic,locality,12.9779,77.5724,nominatim,"Kempegowda Bus Station, Bay 1, Gandhinagar, Nehru Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",84,5,16,63,1298.4
+blr-l056,Bangalore,Malleshwaram,locality,13.0027,77.5703,nominatim,"Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India",238,65,87,86,10164.5
+blr-l057,Bangalore,Marathahalli,locality,12.9553,77.6984,nominatim,"Marathahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",685,138,265,282,26478.5
+blr-l058,Bangalore,Mysore Road,locality,12.9467,77.5301,nominatim,"Mysore Road, KHR Colony, Avalahalli, Deepanjali Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",13,1,3,9,267.2
+blr-l059,Bangalore,Nagarbhavi,locality,12.9512,77.5191,nominatim,"Nagarbhavi, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",4,0,1,3,53.9
+blr-l060,Bangalore,Nagawara,locality,13.0269,77.619,nominatim,"Nagawara, Govindapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",104,33,46,25,5305.8
+blr-l061,Bangalore,New BEL Road,locality,13.0317,77.5701,nominatim,"New BEL Road, Jaladarshini Layout, Aramane Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560054, India",308,72,98,138,11350.1
+blr-l062,Bangalore,North Bangalore,locality,13.0174,77.6257,zone-centroid,,6,1,0,5,76.4
+blr-l063,Bangalore,Old Airport Road,locality,12.9572,77.6743,nominatim,"HAL Old Airport Road, Vibhootipura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560017, India",142,30,48,64,5067.9
+blr-l064,Bangalore,Old Madras Road,locality,13.0179,77.706,nominatim,"Old Madras Road, Medahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560049, India",9,1,4,4,329.9
+blr-l065,Bangalore,Peenya,locality,13.0331,77.5332,nominatim,"Peenya, Tumkur Road, Peenya Industrial Area, Goragunte Palya, Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",1,0,0,1,0
+blr-l066,Bangalore,RT Nagar,locality,13.0227,77.5957,nominatim,"RT Nagar, Dinnur, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560032, India",52,9,23,20,2074.8
+blr-l067,Bangalore,Race Course Road,locality,12.9837,77.5849,nominatim,"Race Course Road, Fair Field Layout, High Grounds, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",30,3,13,14,989.3
+blr-l068,Bangalore,Rajajinagar,locality,13.0005,77.5496,nominatim,"Rajajinagar, Chord Road, Nagapura, Mahalakshmipuram, Nagapura, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560086, India",234,42,68,124,7312.3
+blr-l069,Bangalore,Rajarajeshwari Nagar,locality,12.9274,77.5155,nominatim,"Rajarajeshwari Nagar, Rajarajeshwari Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560098, India",2,2,0,0,141.9
+blr-l070,Bangalore,Rammurthy Nagar,locality,13.012,77.6778,nominatim,"Ramamurthy Nagar, Ramamurthy Nagara, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",19,3,10,6,803.5
+blr-l071,Bangalore,Residency Road,locality,12.9728,77.6088,nominatim,"Residency Road, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",84,25,29,30,3600.2
+blr-l072,Bangalore,Richmond Road,locality,12.9701,77.617,nominatim,"Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",93,14,32,47,2954.2
+blr-l073,Bangalore,Sadashiv Nagar,locality,13.011,77.5809,nominatim,"Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",32,11,10,11,1410.2
+blr-l074,Bangalore,Sahakara Nagar,locality,13.0621,77.5801,nominatim,"Sahakara Nagar CQAL Kids Park, Kodigehalli, Byatarayanapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560092, India",45,15,17,13,2137
+blr-l075,Bangalore,Sanjay Nagar,locality,12.9579,77.6959,nominatim,"Sanjay Nagar, Ashwath Nagar, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",47,6,21,20,1705
+blr-l076,Bangalore,Sankey Road,locality,12.9966,77.5846,nominatim,"Sankey Road, Chakravarty Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560020, India",13,1,6,6,415.3
+blr-l077,Bangalore,Sarjapur Road,locality,12.9246,77.6383,nominatim,"Sarjapur Road, SHBCS Layout, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",338,92,127,119,14503.1
+blr-l078,Bangalore,Seshadripuram,locality,12.9947,77.5747,nominatim,"Seshadripuram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",58,14,18,26,2081.9
+blr-l079,Bangalore,Shanti Nagar,locality,12.9555,77.5924,nominatim,"Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",77,11,21,45,2083
+blr-l080,Bangalore,Shivajinagar,locality,12.9855,77.6055,nominatim,"Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560051, India",61,5,11,45,1014.7
+blr-l081,Bangalore,South Bangalore,locality,12.9244,77.6122,zone-centroid,,26,1,12,13,770.7
+blr-l082,Bangalore,St. Marks Road,locality,12.9728,77.6013,nominatim,"Saint Marks Road Cycle Path, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",35,11,19,5,2022.8
+blr-l083,Bangalore,Thippasandra,locality,12.9739,77.651,nominatim,"Thippasandra, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",72,7,28,37,2193.9
+blr-l084,Bangalore,Ulsoor,locality,12.9779,77.6247,nominatim,"Halasuru, Ulsoor, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560042, India",119,24,48,47,4714.3
+blr-l085,Bangalore,Uttarahalli,locality,12.9056,77.5455,nominatim,"Uttarahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",11,3,3,5,401.6
+blr-l086,Bangalore,"Varthur Main Road, Whitefield",locality,12.9592,77.7463,nominatim,"State Bank of India, Whitefield Main Road, Ramagondanahalli, Whitefield, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India",45,15,21,9,2385.3
+blr-l087,Bangalore,Vasanth Nagar,locality,12.9922,77.5915,nominatim,"Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",54,7,22,25,1805.3
+blr-l088,Bangalore,Vijay Nagar,locality,12.971,77.5374,nominatim,"Vijayanagar, Chord Road, M C Layout, Dr. Vishnuvardhan Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",58,11,26,21,2357.5
+blr-l089,Bangalore,West Bangalore,locality,13.0013,77.5565,zone-centroid,,4,1,1,2,138.2
+blr-l090,Bangalore,Whitefield,locality,12.9957,77.7579,nominatim,"Whitefield (Kadugodi), SH35, Belathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India",885,204,288,393,32840.6
+blr-l091,Bangalore,Wilson Garden,locality,12.9489,77.5968,nominatim,"Wilson Garden, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",50,2,13,35,879.9
+blr-l092,Bangalore,Yelahanka,locality,13.1007,77.5963,nominatim,"Yelahanka, Yelahanka Old Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",4,0,1,3,66.4
+blr-l093,Bangalore,Yeshwantpur,locality,13.0222,77.5531,nominatim,"Yeswanthpur, Yeshwanthpura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560022, India",69,12,31,26,2749.1
+aan-c000019,Al Ain,Batha al Ashkhar,grid,24.0302,55.8449,grid (1.5 km),,1,0,0,1,0
+aan-c002011,Al Ain,Shib al Ghaf,grid,24.0599,55.7262,grid (1.5 km),,2,0,0,2,0
+aan-c002015,Al Ain,Jabal Hafeet,grid,24.0585,55.7787,grid (1.5 km),,2,0,0,2,0
+aan-c003014,Al Ain,Jabal Hafeet (2),grid,24.0803,55.7664,grid (1.5 km),,5,0,0,5,0
+aan-c003019,Al Ain,Al Dhahir,grid,24.0791,55.8342,grid (1.5 km),,3,0,0,3,0
+aan-c004019,Al Ain,Al Dhahir (2),grid,24.0936,55.8467,grid (1.5 km),,1,0,0,1,0
+aan-c004023,Al Ain,004023,grid,24.0925,55.9032,grid (1.5 km),,1,0,0,1,0
+aan-c005010,Al Ain,Ni'mah,grid,24.1105,55.7014,grid (1.5 km),,2,1,1,0,142.9
+aan-c005012,Al Ain,Mbazzarah Al Khadra,grid,24.1068,55.7414,grid (1.5 km),,1,0,0,1,0
+aan-c005013,Al Ain,Mbazzarah Al Khadra (2),grid,24.1066,55.7507,grid (1.5 km),,4,0,0,4,0
+aan-c006010,Al Ain,Ni'mah (2),grid,24.1169,55.7106,grid (1.5 km),,3,0,0,3,0
+aan-c007010,Al Ain,Zakhir,grid,24.1375,55.7073,grid (1.5 km),,1,0,0,1,0
+aan-c008006,Al Ain,Al Rawdah Al Sharqiyah,grid,24.1443,55.6502,grid (1.5 km),,1,0,0,1,0
+aan-c008009,Al Ain,Zakhir (2),grid,24.1476,55.6957,grid (1.5 km),,3,2,0,1,162.9
+aan-c008010,Al Ain,Shiab Al Ashkhar,grid,24.1453,55.711,grid (1.5 km),,1,0,0,1,0
+aan-c009008,Al Ain,Al 'Iqabiyyah,grid,24.1646,55.6745,grid (1.5 km),,2,0,2,0,110
+aan-c009009,Al Ain,Zakhir (3),grid,24.156,55.6993,grid (1.5 km),,1,0,0,1,0
+aan-c009010,Al Ain,Shiab Al Ashkhar (2),grid,24.1586,55.7032,grid (1.5 km),,1,0,0,1,0
+aan-c009017,Al Ain,Al Noud,grid,24.159,55.8094,grid (1.5 km),,5,2,2,1,278.3
+aan-c010010,Al Ain,Shiab Al Ashkhar (3),grid,24.1705,55.7108,grid (1.5 km),,3,1,2,0,197.9
+aan-c010011,Al Ain,Shiab Al Ashkhar (4),grid,24.1751,55.7199,grid (1.5 km),,1,0,0,1,0
+aan-c010014,Al Ain,Industrial Area,grid,24.1769,55.7666,grid (1.5 km),,1,0,0,1,0
+aan-c011005,Al Ain,Al Maqam,grid,24.1854,55.63,grid (1.5 km),,6,1,1,4,141.7
+aan-c011012,Al Ain,Industrial Area (2),grid,24.1788,55.7392,grid (1.5 km),,3,1,0,2,75
+aan-c011013,Al Ain,Industrial Area (3),grid,24.1856,55.7535,grid (1.5 km),,1,0,0,1,0
+aan-c011016,Al Ain,Al Aflaj,grid,24.1887,55.7992,grid (1.5 km),,1,0,1,0,56.2
+aan-c012002,Al Ain,Al Salamat,grid,24.2041,55.589,grid (1.5 km),,2,0,1,1,62.5
+aan-c012007,Al Ain,'Asharij,grid,24.1997,55.664,grid (1.5 km),,4,0,1,3,55
+aan-c012013,Al Ain,Al Mutaw'ah,grid,24.2002,55.7528,grid (1.5 km),,2,0,0,2,0
+aan-c012014,Al Ain,Al Mutaw'ah (2),grid,24.1983,55.7613,grid (1.5 km),,2,1,0,1,79.2
+aan-c012016,Al Ain,012016,grid,24.1994,55.7965,grid (1.5 km),,4,0,0,4,0
+aan-c012020,Al Ain,Al Shuwaymah,grid,24.1988,55.8533,grid (1.5 km),,1,0,0,1,0
+aan-c013005,Al Ain,Al Bateen,grid,24.2179,55.6407,grid (1.5 km),,2,1,1,0,142.9
+aan-c013006,Al Ain,Al Bateen (2),grid,24.2186,55.6417,grid (1.5 km),,1,0,0,1,0
+aan-c013008,Al Ain,Al Markhaniyyah,grid,24.2182,55.6841,grid (1.5 km),,2,0,0,2,0
+aan-c013009,Al Ain,Al Muwaij'i,grid,24.2103,55.6932,grid (1.5 km),,2,0,2,0,110.4
+aan-c013011,Al Ain,Al Diwan Roundabout,grid,24.2136,55.7194,grid (1.5 km),,1,0,0,1,0
+aan-c013012,Al Ain,Al Mu'tarid,grid,24.2067,55.7339,grid (1.5 km),,1,0,0,1,0
+aan-c013013,Al Ain,Al Jahili,grid,24.2143,55.7519,grid (1.5 km),,5,0,0,5,0
+aan-c013014,Al Ain,Wadi Chich,grid,24.2168,55.7668,grid (1.5 km),,1,0,1,0,54.2
+aan-c013015,Al Ain,Wadi Chich (2),grid,24.2179,55.776,grid (1.5 km),,2,0,1,1,54.2
+aan-c014000,Al Ain,Al Aamerah,grid,24.2244,55.5528,grid (1.5 km),,1,0,0,1,0
+aan-c014006,Al Ain,Al Markhaniyyah (2),grid,24.2214,55.6552,grid (1.5 km),,1,0,0,1,0
+aan-c014011,Al Ain,Al Diwan Roundabout (2),grid,24.2248,55.7294,grid (1.5 km),,2,2,0,0,162.9
+aan-c014012,Al Ain,Dawar Jabel Roundabout,grid,24.2266,55.7388,grid (1.5 km),,10,0,1,9,55
+aan-c014013,Al Ain,Al Jahili (2),grid,24.2243,55.7554,grid (1.5 km),,10,1,1,8,138.8
+aan-c014014,Al Ain,Central District,grid,24.2243,55.765,grid (1.5 km),,25,1,3,21,241.2
+aan-c014015,Al Ain,Central District (2),grid,24.2211,55.7787,grid (1.5 km),,10,0,2,8,110.4
+aan-c015010,Al Ain,Al Khibeesi,grid,24.242,55.714,grid (1.5 km),,4,0,4,0,216.8
+aan-c015011,Al Ain,Al Buraym,grid,24.2402,55.7217,grid (1.5 km),,28,3,9,16,736
+aan-c015013,Al Ain,Wahat al Buraymi,grid,24.2393,55.7501,grid (1.5 km),,4,1,0,3,70.8
+aan-c015014,Al Ain,Hamasa,grid,24.2325,55.7733,grid (1.5 km),,1,0,0,1,0
+aan-c016011,Al Ain,Al Jimi,grid,24.2466,55.7253,grid (1.5 km),,9,0,6,3,346.8
+aan-c016012,Al Ain,Al Jimi (2),grid,24.2527,55.7358,grid (1.5 km),,2,0,1,1,54.2
+aan-c016013,Al Ain,Oman Gendarmerie Camp,grid,24.2504,55.754,grid (1.5 km),,1,0,0,1,0
+aan-c017010,Al Ain,Al Tiwayya,grid,24.2615,55.7008,grid (1.5 km),,1,0,0,1,0
+aan-c017011,Al Ain,Al Tiwayya (2),grid,24.2594,55.7183,grid (1.5 km),,2,0,0,2,0
+aan-c017012,Al Ain,Al Jimi (3),grid,24.267,55.731,grid (1.5 km),,2,0,1,1,55
+aan-c017013,Al Ain,Al Qattarah,grid,24.2686,55.7532,grid (1.5 km),,3,1,1,1,150.9
+aan-c017014,Al Ain,Harat al Qaramitah,grid,24.2667,55.7689,grid (1.5 km),,12,1,0,11,86.7
+aan-c018015,Al Ain,خضراء السلم,grid,24.2744,55.779,grid (1.5 km),,3,1,1,1,142.9
+aan-c019014,Al Ain,Al Hili,grid,24.2869,55.7691,grid (1.5 km),,1,0,0,1,0
+aan-c019015,Al Ain,Hili,grid,24.2891,55.7766,grid (1.5 km),,1,0,0,1,0
+aan-c020013,Al Ain,Hili (2),grid,24.31,55.7588,grid (1.5 km),,1,0,0,1,0
+aan-c022017,Al Ain,Al Fou'ah,grid,24.339,55.8043,grid (1.5 km),,2,0,0,2,0
+aan-c024012,Al Ain,024012,grid,24.3607,55.7305,grid (1.5 km),,1,0,0,1,0
+ajm-c000001,Ajman,Al Nuaimia,grid,25.3777,55.4552,grid (1.5 km),,1,0,0,1,0
+ajm-c000002,Ajman,Al Nuaimia (2),grid,25.3787,55.4607,grid (1.5 km),,11,1,2,8,193
+ajm-c000003,Ajman,New Industrial,grid,25.3751,55.4764,grid (1.5 km),,5,0,0,5,0
+ajm-c000004,Ajman,Al Muwaihat,grid,25.3709,55.487,grid (1.5 km),,1,0,1,0,54.2
+ajm-c000005,Ajman,Tallah 2,grid,25.377,55.5081,grid (1.5 km),,9,0,2,7,123.4
+ajm-c000008,Ajman,Al Yasmeen,grid,25.3686,55.5569,grid (1.5 km),,1,0,0,1,0
+ajm-c001000,Ajman,Al Sawan,grid,25.3927,55.4354,grid (1.5 km),,16,0,0,16,0
+ajm-c001001,Ajman,Al Nuaimia (3),grid,25.3896,55.4489,grid (1.5 km),,46,1,1,44,129.1
+ajm-c001002,Ajman,Al Nuaimia (4),grid,25.3902,55.4616,grid (1.5 km),,90,2,6,82,500.5
+ajm-c001003,Ajman,New Industrial (2),grid,25.3912,55.4784,grid (1.5 km),,5,0,1,4,56.2
+ajm-c001004,Ajman,New Industrial (3),grid,25.3953,55.4905,grid (1.5 km),,3,0,0,3,0
+ajm-c001005,Ajman,Al Zahraa,grid,25.3882,55.5062,grid (1.5 km),,35,0,3,32,168.8
+ajm-c001007,Ajman,Hamidiya,grid,25.3939,55.5376,grid (1.5 km),,2,0,0,2,0
+ajm-c001008,Ajman,Emirates City,grid,25.3869,55.5533,grid (1.5 km),,2,0,0,2,0
+ajm-c001009,Ajman,Emirates City (2),grid,25.3907,55.5718,grid (1.5 km),,4,0,0,4,0
+ajm-c002000,Ajman,Al Rumailah,grid,25.4032,55.4351,grid (1.5 km),,81,0,5,76,283.4
+ajm-c002001,Ajman,Al Rashidiya,grid,25.4029,55.4466,grid (1.5 km),,80,0,1,79,54.2
+ajm-c002002,Ajman,Meshairef,grid,25.3996,55.4633,grid (1.5 km),,5,0,1,4,56.2
+ajm-c002003,Ajman,Meshairef (2),grid,25.3993,55.4779,grid (1.5 km),,33,0,3,30,168
+ajm-c002004,Ajman,Al Zahraa (2),grid,25.3998,55.4965,grid (1.5 km),,22,0,1,21,55
+ajm-c002005,Ajman,Al Zahraa (3),grid,25.4027,55.5068,grid (1.5 km),,38,2,3,33,310.5
+ajm-c002006,Ajman,Hamidiya (2),grid,25.3997,55.5225,grid (1.5 km),,4,0,1,3,55
+ajm-c002007,Ajman,Hamidiya (3),grid,25.3969,55.5406,grid (1.5 km),,1,0,0,1,0
+ajm-c002008,Ajman,Ragayeb,grid,25.404,55.5529,grid (1.5 km),,1,0,0,1,0
+ajm-c003000,Ajman,Al Nakhil,grid,25.413,55.4384,grid (1.5 km),,34,0,0,34,0
+ajm-c003001,Ajman,Al Bustan,grid,25.4145,55.4459,grid (1.5 km),,69,0,3,66,181.2
+ajm-c003003,Ajman,Meshairef (3),grid,25.4157,55.4757,grid (1.5 km),,3,0,0,3,0
+ajm-c003004,Ajman,Humaidiya 1,grid,25.4155,55.495,grid (1.5 km),,5,0,1,4,56.2
+ajm-c003005,Ajman,Humaidiya 1 (2),grid,25.4136,55.507,grid (1.5 km),,5,0,1,4,56.2
+ajm-c003010,Ajman,Ragayeb (2),grid,25.4101,55.5886,grid (1.5 km),,1,0,0,1,0
+ajm-c004002,Ajman,Ajman Port,grid,25.4287,55.4651,grid (1.5 km),,6,0,1,5,54.2
+ajm-c004004,Ajman,Humaidiya 1 (3),grid,25.4255,55.4984,grid (1.5 km),,1,0,0,1,0
+ajm-c004005,Ajman,Al Jerf,grid,25.4284,55.5053,grid (1.5 km),,6,0,0,6,0
+ajm-c004007,Ajman,Al Jerf (2),grid,25.4322,55.5432,grid (1.5 km),,4,0,0,4,0
+ajm-c004008,Ajman,004008,grid,25.4313,55.5476,grid (1.5 km),,2,0,0,2,0
+ajm-c004009,Ajman,Ragayeb (3),grid,25.433,55.5636,grid (1.5 km),,1,0,0,1,0
+ajm-c005005,Ajman,Al Jerf (3),grid,25.438,55.5134,grid (1.5 km),,3,0,0,3,0
+ajm-c005006,Ajman,Al Jerf (4),grid,25.4391,55.5254,grid (1.5 km),,2,0,0,2,0
+ajm-c005008,Ajman,Al Ramlah,grid,25.439,55.548,grid (1.5 km),,1,0,0,1,0
+auh-c000024,Abu Dhabi,Al Wathba,grid,24.2218,54.6848,grid (1.5 km),,7,0,0,7,0
+auh-c002025,Abu Dhabi,Al Nahdah,grid,24.2608,54.6992,grid (1.5 km),,1,0,0,1,0
+auh-c002026,Abu Dhabi,Al Nahdah (2),grid,24.2604,54.7025,grid (1.5 km),,1,0,0,1,0
+auh-c003015,Abu Dhabi,Al Dhafra,grid,24.2625,54.5518,grid (1.5 km),,4,0,0,4,0
+auh-c004017,Abu Dhabi,Jarn Yafour,grid,24.2772,54.5807,grid (1.5 km),,1,0,0,1,0
+auh-c004021,Abu Dhabi,Bani Yas,grid,24.2872,54.6413,grid (1.5 km),,4,2,0,2,148
+auh-c004022,Abu Dhabi,Bani Yas (2),grid,24.284,54.6454,grid (1.5 km),,2,0,1,1,62.5
+auh-c004023,Abu Dhabi,004023,grid,24.2864,54.6637,grid (1.5 km),,1,1,0,0,68.8
+auh-c005015,Abu Dhabi,005015,grid,24.2964,54.5413,grid (1.5 km),,1,0,0,1,0
+auh-c005016,Abu Dhabi,005016,grid,24.2967,54.563,grid (1.5 km),,2,0,0,2,0
+auh-c005020,Abu Dhabi,Bani Yas (3),grid,24.2983,54.6231,grid (1.5 km),,3,0,1,2,54.2
+auh-c005021,Abu Dhabi,Bani Yas (4),grid,24.2955,54.6351,grid (1.5 km),,11,3,1,7,314.3
+auh-c006019,Abu Dhabi,Bani Yas (5),grid,24.3061,54.6115,grid (1.5 km),,1,0,0,1,0
+auh-c006020,Abu Dhabi,Bani Yas (6),grid,24.3111,54.6199,grid (1.5 km),,7,1,1,5,135.4
+auh-c006022,Abu Dhabi,Bani Yas (7),grid,24.3105,54.6545,grid (1.5 km),,1,0,0,1,0
+auh-c007013,Abu Dhabi,007013,grid,24.323,54.5205,grid (1.5 km),,1,0,0,1,0
+auh-c007014,Abu Dhabi,Mohammed Bin Zayed City,grid,24.3244,54.5348,grid (1.5 km),,68,0,1,67,61.7
+auh-c007015,Abu Dhabi,Mohammed Bin Zayed City (2),grid,24.3235,54.5395,grid (1.5 km),,14,0,2,12,110
+auh-c007018,Abu Dhabi,Al Mafraq,grid,24.3221,54.5887,grid (1.5 km),,2,1,0,1,79.2
+auh-c007020,Abu Dhabi,Al Mafraq (2),grid,24.3216,54.616,grid (1.5 km),,1,0,0,1,0
+auh-c007021,Abu Dhabi,Bani Yas (8),grid,24.3179,54.6291,grid (1.5 km),,2,0,1,1,62.5
+auh-c007024,Abu Dhabi,007024,grid,24.3158,54.6776,grid (1.5 km),,1,0,1,0,56.2
+auh-c008014,Abu Dhabi,Mohammed Bin Zayed City (3),grid,24.3348,54.5337,grid (1.5 km),,106,2,5,99,448.4
+auh-c008015,Abu Dhabi,Mohammed Bin Zayed City (4),grid,24.3332,54.5395,grid (1.5 km),,1,0,1,0,58.3
+auh-c008016,Abu Dhabi,Mohammed Bin Zayed City (5),grid,24.3329,54.567,grid (1.5 km),,1,0,0,1,0
+auh-c008017,Abu Dhabi,Mohammed Bin Zayed City (6),grid,24.3394,54.5798,grid (1.5 km),,1,0,1,0,56.2
+auh-c008020,Abu Dhabi,Al Mafraq (3),grid,24.3308,54.6234,grid (1.5 km),,5,0,0,5,0
+auh-c009010,Abu Dhabi,"NPCC, Mussafa, Abu DHabi",grid,24.3485,54.4742,grid (1.5 km),,5,0,1,4,61.7
+auh-c009011,Abu Dhabi,Musaffah,grid,24.3509,54.4855,grid (1.5 km),,7,0,0,7,0
+auh-c009012,Abu Dhabi,Musaffah (2),grid,24.3525,54.4996,grid (1.5 km),,5,0,0,5,0
+auh-c009013,Abu Dhabi,Musaffah (3),grid,24.3511,54.5148,grid (1.5 km),,9,0,0,9,0
+auh-c009014,Abu Dhabi,Mohammed Bin Zayed City (7),grid,24.3438,54.5341,grid (1.5 km),,18,3,1,14,308
+auh-c009015,Abu Dhabi,Mohammed Bin Zayed City (8),grid,24.3546,54.5388,grid (1.5 km),,1,1,0,0,70
+auh-c009020,Abu Dhabi,Al Mafraq (4),grid,24.3494,54.6257,grid (1.5 km),,1,0,0,1,0
+auh-c009021,Abu Dhabi,Al Shawamekh,grid,24.3465,54.6337,grid (1.5 km),,2,0,1,1,55
+auh-c009029,Abu Dhabi,Madinat Al Riyad,grid,24.3441,54.7575,grid (1.5 km),,1,0,0,1,0
+auh-c010010,Abu Dhabi,Musaffah (4),grid,24.3652,54.4736,grid (1.5 km),,4,0,0,4,0
+auh-c010011,Abu Dhabi,Musaffah (5),grid,24.3599,54.4875,grid (1.5 km),,6,0,0,6,0
+auh-c010013,Abu Dhabi,Musaffah (6),grid,24.364,54.5159,grid (1.5 km),,22,0,0,22,0
+auh-c010014,Abu Dhabi,Police Officers City,grid,24.3607,54.5236,grid (1.5 km),,1,0,0,1,0
+auh-c010015,Abu Dhabi,Police Officers City (2),grid,24.3677,54.5403,grid (1.5 km),,1,1,0,0,81.2
+auh-c010020,Abu Dhabi,Shakhbout City,grid,24.3627,54.6197,grid (1.5 km),,5,1,1,3,135.4
+auh-c010026,Abu Dhabi,Al Shamkha,grid,24.3675,54.7063,grid (1.5 km),,1,1,0,0,75
+auh-c011012,Abu Dhabi,Musaffah (7),grid,24.373,54.5008,grid (1.5 km),,6,0,0,6,0
+auh-c011013,Abu Dhabi,Mussafah Port,grid,24.3747,54.5162,grid (1.5 km),,13,1,0,12,84.2
+auh-c011014,Abu Dhabi,Police Officers City (3),grid,24.3729,54.5349,grid (1.5 km),,4,1,2,1,190.4
+auh-c011015,Abu Dhabi,Police Officers City (4),grid,24.3728,54.5384,grid (1.5 km),,2,0,2,0,118.7
+auh-c011027,Abu Dhabi,al shamkha 11,grid,24.3806,54.7192,grid (1.5 km),,1,0,0,1,0
+auh-c012011,Abu Dhabi,Abu Dhabi Gate,grid,24.3907,54.4928,grid (1.5 km),,2,0,0,2,0
+auh-c012012,Abu Dhabi,Rabdan,grid,24.3961,54.5077,grid (1.5 km),,1,0,1,0,55
+auh-c012013,Abu Dhabi,Rabdan (2),grid,24.396,54.5149,grid (1.5 km),,6,0,1,5,56.2
+auh-c012015,Abu Dhabi,Al Forsan Village,grid,24.395,54.5412,grid (1.5 km),,1,0,1,0,65.8
+auh-c012027,Abu Dhabi,al shamkha 11 (2),grid,24.3869,54.7225,grid (1.5 km),,6,0,0,6,0
+auh-c013010,Abu Dhabi,Officer's Club,grid,24.4082,54.4753,grid (1.5 km),,2,0,2,0,110
+auh-c013011,Abu Dhabi,Bain al Jisrain (Between the Bridges),grid,24.4076,54.4908,grid (1.5 km),,26,0,4,22,229.2
+auh-c013012,Abu Dhabi,Rabdan (3),grid,24.4057,54.5046,grid (1.5 km),,5,1,0,4,89.6
+auh-c013013,Abu Dhabi,Rabdan (4),grid,24.4028,54.5153,grid (1.5 km),,3,0,0,3,0
+auh-c013015,Abu Dhabi,Al Forsan Village (2),grid,24.4037,54.5492,grid (1.5 km),,1,0,0,1,0
+auh-c013016,Abu Dhabi,Al Forsan Village (3),grid,24.3984,54.5614,grid (1.5 km),,1,0,0,1,0
+auh-c013017,Abu Dhabi,Khalifa City,grid,24.4008,54.5764,grid (1.5 km),,9,0,2,7,109.2
+auh-c013019,Abu Dhabi,Zayed City,grid,24.4051,54.6059,grid (1.5 km),,3,0,1,2,56.2
+auh-c013025,Abu Dhabi,Al Shamkha (2),grid,24.3984,54.6903,grid (1.5 km),,2,0,1,1,62.5
+auh-c014000,Abu Dhabi,Al Hudayriat Island,grid,24.417,54.3307,grid (1.5 km),,2,0,0,2,0
+auh-c014002,Abu Dhabi,Al Hudayriat Island (2),grid,24.4127,54.3511,grid (1.5 km),,14,0,0,14,0
+auh-c014007,Abu Dhabi,Capital Centre,grid,24.4185,54.4346,grid (1.5 km),,2,0,0,2,0
+auh-c014008,Abu Dhabi,Capital Centre (2),grid,24.4197,54.4415,grid (1.5 km),,14,0,1,13,61.7
+auh-c014009,Abu Dhabi,Al Rawdah,grid,24.4185,54.4572,grid (1.5 km),,18,1,2,15,195.9
+auh-c014010,Abu Dhabi,Al Rawdhat,grid,24.4186,54.4657,grid (1.5 km),,5,0,1,4,66.7
+auh-c014011,Abu Dhabi,Fairmont Residences,grid,24.4138,54.49,grid (1.5 km),,12,0,2,10,124.2
+auh-c014012,Abu Dhabi,Rabdan (5),grid,24.4133,54.5028,grid (1.5 km),,7,0,0,7,0
+auh-c014016,Abu Dhabi,Khalifa City (2),grid,24.4189,54.5657,grid (1.5 km),,8,2,1,5,228.4
+auh-c014018,Abu Dhabi,Khalifa City (3),grid,24.4119,54.5907,grid (1.5 km),,1,0,1,0,56.2
+auh-c014022,Abu Dhabi,Khalifa City (4),grid,24.4178,54.6454,grid (1.5 km),,3,0,1,2,61.7
+auh-c015001,Abu Dhabi,Al Hudayriat Island (3),grid,24.4262,54.334,grid (1.5 km),,1,0,0,1,0
+auh-c015003,Abu Dhabi,Al Qurm,grid,24.4291,54.3737,grid (1.5 km),,1,0,0,1,0
+auh-c015004,Abu Dhabi,Al Qurm (2),grid,24.4271,54.3786,grid (1.5 km),,1,0,0,1,0
+auh-c015005,Abu Dhabi,Hadbat Al Za'faranah,grid,24.4366,54.4024,grid (1.5 km),,4,0,1,3,56.2
+auh-c015006,Abu Dhabi,Palms Oasis,grid,24.4315,54.4114,grid (1.5 km),,22,1,3,18,244.2
+auh-c015007,Abu Dhabi,Danat Abu Dhabi,grid,24.4326,54.4316,grid (1.5 km),,27,0,3,24,166.6
+auh-c015008,Abu Dhabi,Al Reehan,grid,24.4317,54.4369,grid (1.5 km),,49,0,3,46,174.2
+auh-c015009,Abu Dhabi,Al Maqtaa Village,grid,24.4328,54.4581,grid (1.5 km),,21,2,4,15,385.8
+auh-c015010,Abu Dhabi,Ministries Complex,grid,24.4274,54.4689,grid (1.5 km),,7,0,1,6,55
+auh-c015016,Abu Dhabi,Khalifa City (5),grid,24.4298,54.5662,grid (1.5 km),,5,0,1,4,55
+auh-c015019,Abu Dhabi,Khalifa City (6),grid,24.4272,54.6008,grid (1.5 km),,1,0,0,1,0
+auh-c015020,Abu Dhabi,Khalifa City (7),grid,24.4325,54.618,grid (1.5 km),,13,2,3,8,337.8
+auh-c015021,Abu Dhabi,Khalifa City (8),grid,24.4296,54.6416,grid (1.5 km),,4,0,1,3,59.2
+auh-c015022,Abu Dhabi,Khalifa City (9),grid,24.4285,54.6447,grid (1.5 km),,10,0,2,8,111.2
+auh-c015026,Abu Dhabi,Al Falah,grid,24.429,54.7134,grid (1.5 km),,1,0,0,1,0
+auh-c015028,Abu Dhabi,Al Falah (2),grid,24.4293,54.7352,grid (1.5 km),,1,0,1,0,56.2
+auh-c016000,Abu Dhabi,Al Khubeirah,grid,24.4495,54.3289,grid (1.5 km),,1,0,0,1,0
+auh-c016001,Abu Dhabi,Al Bateen,grid,24.448,54.3375,grid (1.5 km),,1,0,0,1,0
+auh-c016004,Abu Dhabi,Al Mushrif,grid,24.4415,54.3832,grid (1.5 km),,5,0,1,4,59.2
+auh-c016005,Abu Dhabi,Hadbat Al Za'faranah (2),grid,24.4471,54.4,grid (1.5 km),,33,1,2,30,192.5
+auh-c016006,Abu Dhabi,Al Rayhan,grid,24.4389,54.4145,grid (1.5 km),,10,2,0,8,164.6
+auh-c016007,Abu Dhabi,Al Sa' adah,grid,24.4412,54.4316,grid (1.5 km),,1,0,0,1,0
+auh-c016008,Abu Dhabi,Al Zahraa,grid,24.4464,54.4382,grid (1.5 km),,9,0,0,9,0
+auh-c016017,Abu Dhabi,Al Rumaila,grid,24.4386,54.5738,grid (1.5 km),,2,0,1,1,62.5
+auh-c016018,Abu Dhabi,Al Seef,grid,24.4388,54.5951,grid (1.5 km),,1,0,0,1,0
+auh-c016019,Abu Dhabi,Al Muneera Mainland,grid,24.4446,54.6062,grid (1.5 km),,10,0,3,7,164.2
+auh-c016020,Abu Dhabi,Al Muneera Mainland (2),grid,24.4449,54.614,grid (1.5 km),,1,0,0,1,0
+auh-c016024,Abu Dhabi,Rowdat Al Reef Palace,grid,24.4494,54.6762,grid (1.5 km),,2,1,0,1,70
+auh-c016026,Abu Dhabi,Al Falah (3),grid,24.4419,54.7115,grid (1.5 km),,1,0,0,1,0
+auh-c016027,Abu Dhabi,Al Falah (4),grid,24.4457,54.7166,grid (1.5 km),,1,0,1,0,54.2
+auh-c017000,Abu Dhabi,Al Khubeirah (2),grid,24.4591,54.3251,grid (1.5 km),,16,0,4,12,256.3
+auh-c017001,Abu Dhabi,Al Khubeirah (3),grid,24.4535,54.338,grid (1.5 km),,7,1,3,3,264.2
+auh-c017002,Abu Dhabi,Al Bateen (2),grid,24.4596,54.3517,grid (1.5 km),,11,1,2,8,199.1
+auh-c017003,Abu Dhabi,Al Rawdah (2),grid,24.4582,54.3676,grid (1.5 km),,3,0,1,2,55
+auh-c017004,Abu Dhabi,Al Musalla,grid,24.4571,54.3846,grid (1.5 km),,68,3,7,58,661.8
+auh-c017005,Abu Dhabi,Al Nahyan,grid,24.4554,54.3937,grid (1.5 km),,8,0,0,8,0
+auh-c017019,Abu Dhabi,Al Muneera Island,grid,24.4536,54.6034,grid (1.5 km),,20,0,3,17,187.6
+auh-c017020,Abu Dhabi,Al Zeina,grid,24.4558,54.6147,grid (1.5 km),,4,0,1,3,55.4
+auh-c017021,Abu Dhabi,Al Zeina (2),grid,24.4523,54.6409,grid (1.5 km),,4,0,0,4,0
+auh-c017022,Abu Dhabi,Al Zeina (3),grid,24.4525,54.6421,grid (1.5 km),,1,0,0,1,0
+auh-c017023,Abu Dhabi,Rowdat Al Reef Palace (2),grid,24.4561,54.6685,grid (1.5 km),,1,0,0,1,0
+auh-c017024,Abu Dhabi,Rowdat Al Reef Palace (3),grid,24.4575,54.6738,grid (1.5 km),,21,5,7,9,783.9
+auh-c017027,Abu Dhabi,Al Falah (5),grid,24.4555,54.7216,grid (1.5 km),,3,0,0,3,0
+auh-c017028,Abu Dhabi,Al Falah (6),grid,24.4521,54.7408,grid (1.5 km),,1,1,0,0,86.7
+auh-c018000,Abu Dhabi,Al Kasir,grid,24.471,54.3237,grid (1.5 km),,29,1,6,22,429.1
+auh-c018001,Abu Dhabi,Al Khalidiyah,grid,24.4699,54.3394,grid (1.5 km),,73,1,8,64,549.6
+auh-c018002,Abu Dhabi,Al Markaziyah West,grid,24.4735,54.3508,grid (1.5 km),,80,3,11,66,873.7
+auh-c018003,Abu Dhabi,Al Wahda,grid,24.4715,54.372,grid (1.5 km),,60,4,9,47,866.9
+auh-c018004,Abu Dhabi,Al Wahda (2),grid,24.4696,54.3812,grid (1.5 km),,57,3,7,47,639.7
+auh-c018018,Abu Dhabi,Al Muneera Island (2),grid,24.466,54.5974,grid (1.5 km),,1,0,0,1,0
+auh-c018019,Abu Dhabi,Al Zeina (4),grid,24.4672,54.6049,grid (1.5 km),,18,0,0,18,0
+auh-c019000,Abu Dhabi,Al Kasir (2),grid,24.4822,54.3208,grid (1.5 km),,1,0,0,1,0
+auh-c019002,Abu Dhabi,Al Hisn,grid,24.4837,54.3562,grid (1.5 km),,72,2,8,62,644.6
+auh-c019003,Abu Dhabi,Al Danah,grid,24.4848,54.3687,grid (1.5 km),,139,6,10,123,1013.2
+auh-c019004,Abu Dhabi,Al Danah (2),grid,24.4866,54.3819,grid (1.5 km),,60,2,3,55,335.7
+auh-c019005,Abu Dhabi,Marina Square,grid,24.488,54.4006,grid (1.5 km),,4,0,0,4,0
+auh-c019019,Abu Dhabi,Yas Island,grid,24.4876,54.6076,grid (1.5 km),,91,2,13,76,915.6
+auh-c019020,Abu Dhabi,Yas Island (2),grid,24.483,54.6177,grid (1.5 km),,4,0,0,4,0
+auh-c020002,Abu Dhabi,Al Danah (3),grid,24.4916,54.3584,grid (1.5 km),,10,0,1,9,55
+auh-c020003,Abu Dhabi,Al Danah (4),grid,24.495,54.371,grid (1.5 km),,214,2,15,197,1019.6
+auh-c020004,Abu Dhabi,Al Zahiyah,grid,24.4963,54.3806,grid (1.5 km),,125,5,13,107,1155
+auh-c020005,Abu Dhabi,Marina Square (2),grid,24.4951,54.3935,grid (1.5 km),,11,1,5,5,345.4
+auh-c020006,Abu Dhabi,Al Reem Island,grid,24.4986,54.4085,grid (1.5 km),,13,0,0,13,0
+auh-c020018,Abu Dhabi,Yas Island (3),grid,24.5004,54.5884,grid (1.5 km),,6,0,3,3,171.7
+auh-c021003,Abu Dhabi,Al Zahiyah (2),grid,24.509,54.3738,grid (1.5 km),,5,0,1,4,55
+auh-c021004,Abu Dhabi,Al Zahiyah (3),grid,24.5107,54.3792,grid (1.5 km),,9,1,2,6,203.4
+auh-c021023,Abu Dhabi,New Shahama,grid,24.5049,54.6598,grid (1.5 km),,1,0,0,1,0
+auh-c022003,Abu Dhabi,Zayed Port,grid,24.5274,54.3661,grid (1.5 km),,8,0,2,6,129.2
+auh-c022004,Abu Dhabi,Zayed Port (2),grid,24.5276,54.3795,grid (1.5 km),,30,0,4,26,224.8
+auh-c022005,Abu Dhabi,Culture District,grid,24.53,54.4032,grid (1.5 km),,2,0,0,2,0
+auh-c022007,Abu Dhabi,Al Saadiyat Island,grid,24.5245,54.4335,grid (1.5 km),,13,1,2,10,196.3
+auh-c022008,Abu Dhabi,Al Saadiyat Island (2),grid,24.5216,54.4357,grid (1.5 km),,4,0,1,3,52.1
+auh-c022023,Abu Dhabi,Al Shahamah,grid,24.5238,54.671,grid (1.5 km),,15,0,1,14,56.2
+auh-c022024,Abu Dhabi,Al Shahamah (2),grid,24.5248,54.6739,grid (1.5 km),,18,0,1,17,56.2
+auh-c022025,Abu Dhabi,Al Shahamah (3),grid,24.5264,54.691,grid (1.5 km),,6,0,2,4,120.8
+auh-c023005,Abu Dhabi,Culture District (2),grid,24.5333,54.4006,grid (1.5 km),,5,0,1,4,65.8
+auh-c023006,Abu Dhabi,Culture District (3),grid,24.5385,54.4094,grid (1.5 km),,20,2,11,7,818.1
+auh-c023007,Abu Dhabi,St. Regis Saadiyat Island,grid,24.5386,54.4245,grid (1.5 km),,3,1,1,1,134.1
+auh-c023008,Abu Dhabi,Saadiyat Beach,grid,24.5428,54.439,grid (1.5 km),,1,0,0,1,0
+auh-c023025,Abu Dhabi,Al Shahamah (4),grid,24.5343,54.6917,grid (1.5 km),,5,2,0,3,173.4
+auh-c024007,Abu Dhabi,Saadiyat Beach (2),grid,24.546,54.4343,grid (1.5 km),,1,0,0,1,0
+auh-c024009,Abu Dhabi,Saadiyat Beach (3),grid,24.5484,54.4517,grid (1.5 km),,3,0,1,2,56.2
+auh-c024011,Abu Dhabi,Al Jubail Island,grid,24.5452,54.4857,grid (1.5 km),,1,0,1,0,61.7
+auh-c024024,Abu Dhabi,Shahamah,grid,24.547,54.6748,grid (1.5 km),,8,0,0,8,0
+auh-c024025,Abu Dhabi,Shahamah (2),grid,24.5513,54.6905,grid (1.5 km),,2,0,0,2,0
+auh-c025009,Abu Dhabi,Saadiyat Beach (4),grid,24.562,54.4601,grid (1.5 km),,2,0,1,1,57.5
+auh-c025025,Abu Dhabi,Hydra Village,grid,24.5589,54.6947,grid (1.5 km),,1,0,0,1,0
+auh-c026025,Abu Dhabi,Al Rahba,grid,24.5827,54.6873,grid (1.5 km),,1,0,0,1,0
+auh-c027026,Abu Dhabi,Al Rahba (2),grid,24.5975,54.7032,grid (1.5 km),,1,0,0,1,0
+auh-c028026,Abu Dhabi,Al Rahba (3),grid,24.5988,54.7037,grid (1.5 km),,3,0,0,3,0
+auh-c029027,Abu Dhabi,029027,grid,24.6236,54.7192,grid (1.5 km),,1,0,0,1,0
+auh-c030026,Abu Dhabi,030026,grid,24.6258,54.7136,grid (1.5 km),,5,0,0,5,0
+rak-c000006,Ras Al Khaimah,000006,grid,25.5835,55.834,grid (1.5 km),,1,0,0,1,0
+rak-c003004,Ras Al Khaimah,003004,grid,25.6257,55.8084,grid (1.5 km),,1,0,0,1,0
+rak-c005003,Ras Al Khaimah,Al Hamra Industrial Area,grid,25.6601,55.7978,grid (1.5 km),,1,0,0,1,0
+rak-c006000,Ras Al Khaimah,Al Marjan Island,grid,25.6688,55.7435,grid (1.5 km),,5,0,1,4,52.1
+rak-c007002,Ras Al Khaimah,Al Hamra Free Zone,grid,25.6845,55.7811,grid (1.5 km),,10,1,1,8,130.4
+rak-c008002,Ras Al Khaimah,Al jazeera heritage village,grid,25.6954,55.7777,grid (1.5 km),,3,0,0,3,0
+rak-c008003,Ras Al Khaimah,Al jazeera heritage village (2),grid,25.6942,55.7975,grid (1.5 km),,5,1,1,3,125
+rak-c008004,Ras Al Khaimah,Al Jazeera Al Hamra,grid,25.7045,55.8073,grid (1.5 km),,1,0,0,1,0
+rak-c009004,Ras Al Khaimah,Al Jazeera Al Hamra (2),grid,25.7068,55.8082,grid (1.5 km),,7,0,0,7,0
+rak-c009006,Ras Al Khaimah,Mina Al arab,grid,25.7143,55.8359,grid (1.5 km),,7,0,1,6,67.5
+rak-c009007,Ras Al Khaimah,Ar Rafā'ah,grid,25.7153,55.8548,grid (1.5 km),,1,0,1,0,59.2
+rak-c010011,Ras Al Khaimah,Al Dhait South,grid,25.7276,55.9191,grid (1.5 km),,3,0,2,1,110.4
+rak-c010014,Ras Al Khaimah,Al Kharran,grid,25.7242,55.9631,grid (1.5 km),,1,0,0,1,0
+rak-c011009,Ras Al Khaimah,011009,grid,25.7374,55.8876,grid (1.5 km),,1,0,0,1,0
+rak-c011010,Ras Al Khaimah,Al Nadiyah,grid,25.7428,55.8993,grid (1.5 km),,4,0,2,2,108.4
+rak-c012011,Ras Al Khaimah,Al Nadiyah (2),grid,25.7535,55.9104,grid (1.5 km),,3,0,0,3,0
+rak-c012012,Ras Al Khaimah,Khuzam,grid,25.7495,55.9235,grid (1.5 km),,4,0,4,0,233.8
+rak-c013011,Ras Al Khaimah,Al Nadiyah (3),grid,25.762,55.9151,grid (1.5 km),,3,1,1,1,125
+rak-c013012,Ras Al Khaimah,Dahan,grid,25.7691,55.9225,grid (1.5 km),,1,0,0,1,0
+rak-c013013,Ras Al Khaimah,Dafan Al Khor,grid,25.7707,55.9392,grid (1.5 km),,2,1,0,1,75
+rak-c013014,Ras Al Khaimah,Al Gurum Resort,grid,25.7676,55.9572,grid (1.5 km),,2,0,1,1,56.2
+rak-c013015,Ras Al Khaimah,Al Tharfah,grid,25.765,55.9704,grid (1.5 km),,2,0,0,2,0
+rak-c014012,Ras Al Khaimah,Dafan Al Khor (2),grid,25.7804,55.9353,grid (1.5 km),,1,0,0,1,0
+rak-c014013,Ras Al Khaimah,Dafan Al Khor (3),grid,25.7792,55.9398,grid (1.5 km),,7,0,0,7,0
+rak-c014014,Ras Al Khaimah,Suhaim,grid,25.785,55.9659,grid (1.5 km),,3,0,1,2,66.7
+rak-c014015,Ras Al Khaimah,Al Araibi,grid,25.7768,55.9681,grid (1.5 km),,2,0,1,1,56.2
+rak-c014017,Ras Al Khaimah,Az Zahrah,grid,25.7807,56.0099,grid (1.5 km),,1,0,0,1,0
+rak-c015013,Ras Al Khaimah,RAK City,grid,25.7932,55.9469,grid (1.5 km),,5,0,1,4,55
+rak-c015014,Ras Al Khaimah,Suhaim (2),grid,25.7899,55.9642,grid (1.5 km),,6,0,3,3,173.6
+rak-c015015,Ras Al Khaimah,Dafan Al Nakheel,grid,25.7947,55.9714,grid (1.5 km),,10,0,0,10,0
+rak-c015017,Ras Al Khaimah,Saih Al Hudiabah,grid,25.7886,55.997,grid (1.5 km),,1,0,0,1,0
+rak-c016013,Ras Al Khaimah,RAK City (2),grid,25.8006,55.949,grid (1.5 km),,2,0,1,1,65.8
+rak-c016014,Ras Al Khaimah,Al Mahatah,grid,25.8052,55.9616,grid (1.5 km),,5,0,0,5,0
+rak-c016015,Ras Al Khaimah,Dafan Al Nakheel (2),grid,25.8019,55.9756,grid (1.5 km),,5,0,1,4,54.2
+rak-c017014,Ras Al Khaimah,Al Mairid,grid,25.8158,55.96,grid (1.5 km),,6,0,2,4,119.2
+rak-c017015,Ras Al Khaimah,Al Mairid (2),grid,25.8169,55.9686,grid (1.5 km),,2,0,0,2,0
+rak-c018016,Ras Al Khaimah,Al Mataf,grid,25.8344,55.9917,grid (1.5 km),,2,0,1,1,55
+rak-c019018,Ras Al Khaimah,Shabiat Rashed,grid,25.845,56.0187,grid (1.5 km),,1,0,1,0,54.2
+rak-c020018,Ras Al Khaimah,Shabiat Rashed (2),grid,25.8589,56.0191,grid (1.5 km),,2,0,0,2,0
+rak-c021018,Ras Al Khaimah,Rams,grid,25.8706,56.0228,grid (1.5 km),,1,0,0,1,0
+rak-c022019,Ras Al Khaimah,Rams (2),grid,25.8836,56.0365,grid (1.5 km),,1,0,0,1,0
+ruh-c000000,Riyadh,Al Muzahimiyah,grid,24.4697,46.2728,grid (1.5 km),,1,1,0,0,74.3
+ruh-c003025,Riyadh,`Ukaz,grid,24.5208,46.6529,grid (1.5 km),,2,0,0,2,0
+ruh-c003026,Riyadh,`Ukaz (2),grid,24.5191,46.6703,grid (1.5 km),,3,0,0,3,0
+ruh-c003039,Riyadh,Al Misfah,grid,24.5205,46.8584,grid (1.5 km),,1,0,0,1,0
+ruh-c003040,Riyadh,Al Misfah (2),grid,24.5228,46.878,grid (1.5 km),,1,0,0,1,0
+ruh-c003042,Riyadh,003042,grid,24.5222,46.9071,grid (1.5 km),,1,0,0,1,0
+ruh-c004010,Riyadh,قلتة القدية,grid,24.525,46.4338,grid (1.5 km),,10,0,4,6,245.8
+ruh-c004023,Riyadh,Dhrat Nemar,grid,24.5352,46.6149,grid (1.5 km),,1,0,1,0,52.2
+ruh-c004024,Riyadh,Al Hazm,grid,24.5324,46.6372,grid (1.5 km),,7,0,1,6,60.8
+ruh-c004025,Riyadh,Al Hazm (2),grid,24.5336,46.6519,grid (1.5 km),,6,0,2,4,105.5
+ruh-c004026,Riyadh,`Ukaz (3),grid,24.5258,46.6664,grid (1.5 km),,5,0,0,5,0
+ruh-c004027,Riyadh,Al Marwah,grid,24.5302,46.6852,grid (1.5 km),,4,0,1,3,64.8
+ruh-c004028,Riyadh,Al Marwah (2),grid,24.5345,46.6935,grid (1.5 km),,30,2,8,20,623.7
+ruh-c004029,Riyadh,Badr,grid,24.5337,46.7104,grid (1.5 km),,4,0,1,3,54.8
+ruh-c004030,Riyadh,Badr (2),grid,24.531,46.7265,grid (1.5 km),,2,0,0,2,0
+ruh-c004033,Riyadh,004033,grid,24.5351,46.7731,grid (1.5 km),,2,0,1,1,62.9
+ruh-c004042,Riyadh,Al Madinah as Sina`iyah ath Thaniyah,grid,24.5328,46.9033,grid (1.5 km),,2,0,0,2,0
+ruh-c005013,Riyadh,طويق,grid,24.5443,46.4677,grid (1.5 km),,2,1,1,0,142.1
+ruh-c005015,Riyadh,Sunset district,grid,24.5485,46.5052,grid (1.5 km),,1,0,0,1,0
+ruh-c005024,Riyadh,Al Hazm (3),grid,24.539,46.6408,grid (1.5 km),,3,0,1,2,58.3
+ruh-c005025,Riyadh,Al Hazm (4),grid,24.5438,46.6518,grid (1.5 km),,78,5,19,54,1485.2
+ruh-c005026,Riyadh,Al Hazm (5),grid,24.5421,46.6624,grid (1.5 km),,34,1,11,22,760
+ruh-c005027,Riyadh,Al Marwah (3),grid,24.5453,46.6781,grid (1.5 km),,2,0,1,1,67.5
+ruh-c005028,Riyadh,Ash Shifa,grid,24.5449,46.6946,grid (1.5 km),,71,7,21,43,1781
+ruh-c005029,Riyadh,Badr (3),grid,24.5435,46.7101,grid (1.5 km),,36,2,6,28,482.3
+ruh-c005030,Riyadh,Badr (4),grid,24.5459,46.7217,grid (1.5 km),,12,0,1,11,60.3
+ruh-c005033,Riyadh,Al Jazah,grid,24.5497,46.7644,grid (1.5 km),,1,0,0,1,0
+ruh-c005040,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (2),grid,24.5443,46.8721,grid (1.5 km),,2,0,1,1,52.9
+ruh-c005041,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (3),grid,24.5467,46.8889,grid (1.5 km),,5,0,1,4,64.8
+ruh-c005042,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (4),grid,24.5448,46.9044,grid (1.5 km),,4,0,0,4,0
+ruh-c006014,Riyadh,طويق (2),grid,24.5516,46.4838,grid (1.5 km),,5,0,0,5,0
+ruh-c006015,Riyadh,Sunset district (2),grid,24.556,46.5021,grid (1.5 km),,4,0,1,3,58.5
+ruh-c006016,Riyadh,Sunset district (3),grid,24.5582,46.5139,grid (1.5 km),,16,1,5,10,382.2
+ruh-c006017,Riyadh,Tuwayq,grid,24.5619,46.5339,grid (1.5 km),,2,0,2,0,108.2
+ruh-c006018,Riyadh,Al `Awali,grid,24.5585,46.548,grid (1.5 km),,21,1,3,17,230.3
+ruh-c006019,Riyadh,Al `Awali (2),grid,24.5553,46.5605,grid (1.5 km),,14,1,6,7,415.4
+ruh-c006020,Riyadh,Al `Awali (3),grid,24.5541,46.5727,grid (1.5 km),,7,0,1,6,59.5
+ruh-c006021,Riyadh,Al-Awali District,grid,24.5575,46.5891,grid (1.5 km),,9,0,2,7,114.8
+ruh-c006022,Riyadh,Dhrat Nemar (2),grid,24.5563,46.6078,grid (1.5 km),,13,2,1,10,212
+ruh-c006023,Riyadh,Dhrat Nemar (3),grid,24.5573,46.618,grid (1.5 km),,8,1,1,6,144.5
+ruh-c006024,Riyadh,As Suwaydi al Gharbi,grid,24.559,46.6362,grid (1.5 km),,47,3,16,28,1163.5
+ruh-c006025,Riyadh,Al Hazm (6),grid,24.5604,46.6485,grid (1.5 km),,4,0,3,1,172.9
+ruh-c006026,Riyadh,Al Marwah (4),grid,24.5523,46.6713,grid (1.5 km),,7,2,1,4,202.4
+ruh-c006027,Riyadh,Ash Shifa (2),grid,24.5581,46.6789,grid (1.5 km),,24,1,9,14,602.6
+ruh-c006028,Riyadh,Ash Shifa (3),grid,24.5558,46.6999,grid (1.5 km),,57,8,20,29,1743.4
+ruh-c006029,Riyadh,Ash Shifa (4),grid,24.5592,46.7065,grid (1.5 km),,69,6,18,45,1491.9
+ruh-c006030,Riyadh,Al Masani`,grid,24.5556,46.7265,grid (1.5 km),,3,1,0,2,86
+ruh-c006032,Riyadh,Al Jazah (2),grid,24.5574,46.7586,grid (1.5 km),,5,0,1,4,54.9
+ruh-c006033,Riyadh,Al Jazah (3),grid,24.5591,46.7664,grid (1.5 km),,4,0,0,4,0
+ruh-c006034,Riyadh,Ad Dar al Bayda',grid,24.5606,46.7831,grid (1.5 km),,4,0,1,3,52.4
+ruh-c006035,Riyadh,Ad Dar al Bayda' (2),grid,24.5602,46.7934,grid (1.5 km),,3,0,0,3,0
+ruh-c006038,Riyadh,006038,grid,24.5616,46.8464,grid (1.5 km),,6,0,3,3,169
+ruh-c006039,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (5),grid,24.5569,46.865,grid (1.5 km),,2,0,1,1,62.5
+ruh-c006040,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (6),grid,24.5588,46.8723,grid (1.5 km),,3,0,0,3,0
+ruh-c006041,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (7),grid,24.5556,46.8898,grid (1.5 km),,37,0,13,24,786.2
+ruh-c006042,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (8),grid,24.5629,46.8959,grid (1.5 km),,1,0,1,0,60.4
+ruh-c007015,Riyadh,Sunset district (4),grid,24.5698,46.5078,grid (1.5 km),,1,0,1,0,61.2
+ruh-c007016,Riyadh,Tuwayq (2),grid,24.5719,46.524,grid (1.5 km),,1,0,0,1,0
+ruh-c007017,Riyadh,Tuwayq (3),grid,24.5717,46.5343,grid (1.5 km),,3,0,2,1,115
+ruh-c007018,Riyadh,Tuwayq (4),grid,24.5685,46.5463,grid (1.5 km),,25,1,6,18,417.8
+ruh-c007020,Riyadh,Al-Awali District (2),grid,24.575,46.5794,grid (1.5 km),,6,0,0,6,0
+ruh-c007021,Riyadh,Al-Awali District (3),grid,24.5696,46.5944,grid (1.5 km),,4,0,0,4,0
+ruh-c007022,Riyadh,As Suwaydi al Gharbi (2),grid,24.5742,46.608,grid (1.5 km),,32,5,8,19,883.9
+ruh-c007023,Riyadh,As Suwaydi al Gharbi (3),grid,24.5694,46.6222,grid (1.5 km),,99,18,32,49,3259
+ruh-c007024,Riyadh,As Suwaydi al Gharbi (4),grid,24.5696,46.6354,grid (1.5 km),,102,12,27,63,2470.7
+ruh-c007025,Riyadh,Al Zahrah,grid,24.5716,46.6517,grid (1.5 km),,68,6,15,47,1329.5
+ruh-c007026,Riyadh,Shubra,grid,24.5723,46.6641,grid (1.5 km),,67,9,24,34,2169.4
+ruh-c007027,Riyadh,Shubra (2),grid,24.5704,46.6814,grid (1.5 km),,32,5,11,16,1056.7
+ruh-c007028,Riyadh,Ash Shifa (5),grid,24.5716,46.6951,grid (1.5 km),,92,16,21,55,2405.7
+ruh-c007029,Riyadh,Ash Shifa (6),grid,24.5692,46.7071,grid (1.5 km),,18,0,3,15,173.9
+ruh-c007031,Riyadh,Al Jazah (4),grid,24.5653,46.7421,grid (1.5 km),,1,0,0,1,0
+ruh-c007032,Riyadh,Al Jazah (5),grid,24.5725,46.7542,grid (1.5 km),,5,0,3,2,164.2
+ruh-c007033,Riyadh,Ad Dar al Bayda' (3),grid,24.5704,46.7711,grid (1.5 km),,42,0,12,30,693.2
+ruh-c007034,Riyadh,Ad Dar al Bayda' (4),grid,24.5715,46.7837,grid (1.5 km),,28,1,8,19,532.4
+ruh-c007036,Riyadh,مطار جنوب الرياض,grid,24.5763,46.8214,grid (1.5 km),,1,0,0,1,0
+ruh-c007037,Riyadh,مطار جنوب الرياض (2),grid,24.5716,46.8324,grid (1.5 km),,12,0,3,9,164.9
+ruh-c007038,Riyadh,مطار جنوب الرياض (3),grid,24.5707,46.8385,grid (1.5 km),,10,0,2,8,110.7
+ruh-c007040,Riyadh,Al Madinah as Sina`iyah ath Thaniyah (9),grid,24.5685,46.8756,grid (1.5 km),,3,0,0,3,0
+ruh-c007041,Riyadh,Al Barriyah,grid,24.5727,46.8832,grid (1.5 km),,3,1,0,2,72.6
+ruh-c007042,Riyadh,Al Barriyah (2),grid,24.5762,46.8997,grid (1.5 km),,1,0,0,1,0
+ruh-c008017,Riyadh,Tuwayq (5),grid,24.5833,46.5361,grid (1.5 km),,4,0,2,2,119.8
+ruh-c008018,Riyadh,Tuwayq (6),grid,24.583,46.5469,grid (1.5 km),,13,0,3,10,172.7
+ruh-c008019,Riyadh,Al `Awali (4),grid,24.5836,46.562,grid (1.5 km),,9,0,2,7,125.7
+ruh-c008020,Riyadh,Al-Awali District (4),grid,24.5822,46.5778,grid (1.5 km),,30,2,10,18,725.7
+ruh-c008021,Riyadh,Al `Urayja' al Gharbiyah,grid,24.5832,46.5925,grid (1.5 km),,28,3,5,20,489.7
+ruh-c008022,Riyadh,Al `Urayja' al Gharbiyah (2),grid,24.5814,46.6076,grid (1.5 km),,63,6,16,41,1404.2
+ruh-c008023,Riyadh,As Suwaydi al Gharbi (5),grid,24.5858,46.6221,grid (1.5 km),,79,15,23,41,2503.6
+ruh-c008024,Riyadh,Al Zahrah (2),grid,24.5844,46.6362,grid (1.5 km),,63,6,21,36,1661.4
+ruh-c008025,Riyadh,Zahrat al Badi`ah,grid,24.5858,46.653,grid (1.5 km),,62,9,14,39,1510.4
+ruh-c008026,Riyadh,Shubra (3),grid,24.5837,46.6633,grid (1.5 km),,72,7,23,42,1916.5
+ruh-c008027,Riyadh,As Suwaydi,grid,24.5845,46.6821,grid (1.5 km),,62,4,13,45,1067.6
+ruh-c008028,Riyadh,`Utayqah,grid,24.5837,46.6935,grid (1.5 km),,24,0,8,16,478.7
+ruh-c008029,Riyadh,Al Yamamah,grid,24.5867,46.712,grid (1.5 km),,4,0,0,4,0
+ruh-c008030,Riyadh,Al Masani` (2),grid,24.5868,46.7259,grid (1.5 km),,3,0,0,3,0
+ruh-c008031,Riyadh,Al Masani` (3),grid,24.5845,46.7437,grid (1.5 km),,6,0,1,5,54.1
+ruh-c008032,Riyadh,Al `Aziziyah,grid,24.5866,46.7599,grid (1.5 km),,44,3,15,26,1101.9
+ruh-c008033,Riyadh,Al `Aziziyah (2),grid,24.5867,46.767,grid (1.5 km),,53,2,15,36,1017.2
+ruh-c008034,Riyadh,Al `Aziziyah (3),grid,24.5857,46.7806,grid (1.5 km),,37,1,9,27,602.1
+ruh-c008035,Riyadh,Ad Dar al Bayda' (5),grid,24.583,46.8026,grid (1.5 km),,4,1,0,3,70.4
+ruh-c008037,Riyadh,مطار جنوب الرياض (4),grid,24.5778,46.8294,grid (1.5 km),,1,0,0,1,0
+ruh-c008039,Riyadh,مطار جنوب الرياض (5),grid,24.5829,46.8628,grid (1.5 km),,1,0,0,1,0
+ruh-c008042,Riyadh,Al Barriyah (3),grid,24.5797,46.9025,grid (1.5 km),,2,0,1,1,55.8
+ruh-c009016,Riyadh,009016,grid,24.6037,46.5102,grid (1.5 km),,1,0,0,1,0
+ruh-c009018,Riyadh,009018,grid,24.5933,46.5472,grid (1.5 km),,1,1,0,0,69.1
+ruh-c009019,Riyadh,009019,grid,24.5944,46.5593,grid (1.5 km),,3,0,1,2,57.1
+ruh-c009020,Riyadh,Al `Urayja' al Gharbiyah (3),grid,24.5956,46.5834,grid (1.5 km),,3,0,0,3,0
+ruh-c009021,Riyadh,Al `Urayja' al Gharbiyah (4),grid,24.5949,46.589,grid (1.5 km),,9,1,1,7,124.6
+ruh-c009022,Riyadh,Al `Urayja' al Gharbiyah (5),grid,24.5963,46.6039,grid (1.5 km),,12,0,2,10,109.5
+ruh-c009023,Riyadh,Al `Urayja' al Wusta,grid,24.5941,46.6209,grid (1.5 km),,60,8,14,38,1452.7
+ruh-c009024,Riyadh,Al `Urayja' al Wusta (2),grid,24.5971,46.6374,grid (1.5 km),,56,5,19,32,1522.2
+ruh-c009025,Riyadh,Zahrat al Badi`ah (2),grid,24.5986,46.6487,grid (1.5 km),,87,15,28,44,2846
+ruh-c009026,Riyadh,المدينة الصناعية,grid,24.5945,46.6665,grid (1.5 km),,26,1,3,22,241.5
+ruh-c009027,Riyadh,Sultanah,grid,24.5964,46.6822,grid (1.5 km),,45,4,10,31,891.1
+ruh-c009028,Riyadh,Sultanah (2),grid,24.5993,46.6966,grid (1.5 km),,77,5,23,49,1723.3
+ruh-c009029,Riyadh,`Utayqah (2),grid,24.6009,46.7089,grid (1.5 km),,27,1,10,16,644.9
+ruh-c009030,Riyadh,Manfuhah,grid,24.6017,46.7297,grid (1.5 km),,10,0,2,8,128.5
+ruh-c009031,Riyadh,Manfuhah (2),grid,24.5967,46.7407,grid (1.5 km),,34,0,7,27,381.3
+ruh-c009032,Riyadh,Al Mansurah,grid,24.5973,46.7556,grid (1.5 km),,30,2,7,21,579.2
+ruh-c009033,Riyadh,Al `Aziziyah (4),grid,24.5948,46.7729,grid (1.5 km),,14,0,5,9,299.5
+ruh-c009034,Riyadh,Al `Aziziyah (5),grid,24.5948,46.7795,grid (1.5 km),,5,1,0,4,84.4
+ruh-c009035,Riyadh,Al Manakh,grid,24.5984,46.7983,grid (1.5 km),,3,0,1,2,57.4
+ruh-c009036,Riyadh,Al Manakh (2),grid,24.5964,46.8144,grid (1.5 km),,1,0,0,1,0
+ruh-c009037,Riyadh,مطار جنوب الرياض (6),grid,24.5971,46.8226,grid (1.5 km),,1,0,0,1,0
+ruh-c010015,Riyadh,010015,grid,24.6133,46.5049,grid (1.5 km),,2,0,0,2,0
+ruh-c010016,Riyadh,010016,grid,24.6089,46.5169,grid (1.5 km),,6,1,0,5,82.1
+ruh-c010021,Riyadh,Al `Urayja' al Gharbiyah (6),grid,24.6071,46.5974,grid (1.5 km),,1,0,1,0,53.3
+ruh-c010022,Riyadh,Al `Urayja' al Gharbiyah (7),grid,24.6103,46.6073,grid (1.5 km),,3,0,0,3,0
+ruh-c010023,Riyadh,Al `Urayja' al Wusta (3),grid,24.6082,46.6242,grid (1.5 km),,7,0,4,3,225.2
+ruh-c010024,Riyadh,Al `Urayja' al Wusta (4),grid,24.6094,46.6371,grid (1.5 km),,19,1,5,13,355.8
+ruh-c010025,Riyadh,Zahrat al Badi`ah (3),grid,24.6076,46.6548,grid (1.5 km),,30,2,5,23,447.1
+ruh-c010026,Riyadh,المدينة الصناعية (2),grid,24.6095,46.6642,grid (1.5 km),,7,3,1,3,278.5
+ruh-c010027,Riyadh,Al Badi`ah,grid,24.6131,46.6792,grid (1.5 km),,23,3,2,18,348.7
+ruh-c010028,Riyadh,Al Jarradiyah,grid,24.6144,46.6941,grid (1.5 km),,22,1,0,21,70.5
+ruh-c010029,Riyadh,Siyah,grid,24.6097,46.7094,grid (1.5 km),,23,3,2,18,322.8
+ruh-c010030,Riyadh,Manfuhah al Jadidah,grid,24.61,46.7259,grid (1.5 km),,37,2,9,26,686.1
+ruh-c010031,Riyadh,Al Mansurah (2),grid,24.6119,46.7416,grid (1.5 km),,38,2,6,30,508.5
+ruh-c010032,Riyadh,Al Mansurah (3),grid,24.612,46.7542,grid (1.5 km),,84,6,26,52,1996.3
+ruh-c010033,Riyadh,Al Khalidiyah,grid,24.6088,46.7704,grid (1.5 km),,5,0,0,5,0
+ruh-c010036,Riyadh,Al Manakh (3),grid,24.6159,46.8174,grid (1.5 km),,1,0,0,1,0
+ruh-c010037,Riyadh,مطار جنوب الرياض (7),grid,24.6089,46.8279,grid (1.5 km),,2,0,0,2,0
+ruh-c011016,Riyadh,011016,grid,24.625,46.5205,grid (1.5 km),,5,0,2,3,111.3
+ruh-c011017,Riyadh,Dhahrat Laban,grid,24.6254,46.537,grid (1.5 km),,17,2,4,11,388.1
+ruh-c011018,Riyadh,Dhahrat Laban (2),grid,24.6249,46.5492,grid (1.5 km),,26,3,8,15,696.3
+ruh-c011019,Riyadh,Dhahrat Laban (3),grid,24.6278,46.5595,grid (1.5 km),,66,8,18,40,1706.9
+ruh-c011020,Riyadh,Dhahrat Laban (4),grid,24.6259,46.5708,grid (1.5 km),,1,0,1,0,59.5
+ruh-c011022,Riyadh,Hijrat Laban,grid,24.6301,46.6041,grid (1.5 km),,25,1,9,15,610.8
+ruh-c011025,Riyadh,Al `Urayja' al Wusta (5),grid,24.6213,46.6477,grid (1.5 km),,3,0,0,3,0
+ruh-c011026,Riyadh,Ar Rafi`ah,grid,24.6267,46.6657,grid (1.5 km),,8,0,0,8,0
+ruh-c011027,Riyadh,`Ulayshah,grid,24.6243,46.6821,grid (1.5 km),,25,0,3,22,171.7
+ruh-c011028,Riyadh,Ash Shumaysi,grid,24.6272,46.6926,grid (1.5 km),,61,2,12,47,856.8
+ruh-c011029,Riyadh,Ad Dahu,grid,24.6278,46.7099,grid (1.5 km),,42,2,8,32,628.2
+ruh-c011030,Riyadh,Jabrah,grid,24.6254,46.7223,grid (1.5 km),,33,3,4,26,477.3
+ruh-c011031,Riyadh,Ghubayra,grid,24.6237,46.7418,grid (1.5 km),,37,3,7,27,644.9
+ruh-c011032,Riyadh,Al Khalidiyah (2),grid,24.6226,46.7513,grid (1.5 km),,64,5,16,43,1333.5
+ruh-c011033,Riyadh,Al Faysaliyah,grid,24.6246,46.7679,grid (1.5 km),,2,0,0,2,0
+ruh-c011034,Riyadh,Al Faysaliyah (2),grid,24.6269,46.7835,grid (1.5 km),,3,0,0,3,0
+ruh-c011035,Riyadh,An Nur,grid,24.6263,46.7999,grid (1.5 km),,11,0,3,8,172.5
+ruh-c011036,Riyadh,An Nur (2),grid,24.6189,46.8158,grid (1.5 km),,1,0,0,1,0
+ruh-c012017,Riyadh,Dhahrat Laban (5),grid,24.6359,46.5354,grid (1.5 km),,11,1,3,7,238.1
+ruh-c012018,Riyadh,Dhahrat Laban (6),grid,24.6386,46.5488,grid (1.5 km),,38,1,8,29,542.9
+ruh-c012019,Riyadh,Dhahrat Laban (7),grid,24.6361,46.5617,grid (1.5 km),,113,11,39,63,3161.7
+ruh-c012020,Riyadh,Dhahrat Laban (8),grid,24.6373,46.5725,grid (1.5 km),,37,9,7,21,1076.7
+ruh-c012021,Riyadh,Hijrat Laban (2),grid,24.6358,46.5896,grid (1.5 km),,19,1,4,14,306.3
+ruh-c012022,Riyadh,Hijrat Laban (3),grid,24.6379,46.6086,grid (1.5 km),,11,1,2,8,190.6
+ruh-c012023,Riyadh,Hijrat Laban (4),grid,24.634,46.6187,grid (1.5 km),,14,1,6,7,422.3
+ruh-c012024,Riyadh,Al Hada,grid,24.6405,46.6349,grid (1.5 km),,2,0,0,2,0
+ruh-c012025,Riyadh,Ar Rafi`ah (2),grid,24.6393,46.6543,grid (1.5 km),,10,0,3,7,172.3
+ruh-c012026,Riyadh,Ar Rafi`ah (3),grid,24.6387,46.6628,grid (1.5 km),,5,0,1,4,52.6
+ruh-c012027,Riyadh,`Ulayshah (2),grid,24.6347,46.6783,grid (1.5 km),,47,2,8,37,611.9
+ruh-c012028,Riyadh,Al Wisham,grid,24.6392,46.6969,grid (1.5 km),,28,2,7,19,570.2
+ruh-c012029,Riyadh,Al Futah,grid,24.6386,46.7115,grid (1.5 km),,66,1,18,47,1110.2
+ruh-c012030,Riyadh,Al Marqab,grid,24.6396,46.7207,grid (1.5 km),,28,0,5,23,278.7
+ruh-c012031,Riyadh,As Salihiyah,grid,24.6386,46.7371,grid (1.5 km),,10,1,3,6,252.8
+ruh-c012032,Riyadh,As Sina`iyah,grid,24.6333,46.7513,grid (1.5 km),,12,0,1,11,60.9
+ruh-c012033,Riyadh,Al Faysaliyah (3),grid,24.6405,46.7687,grid (1.5 km),,2,0,0,2,0
+ruh-c012035,Riyadh,An Nur (3),grid,24.6362,46.7991,grid (1.5 km),,6,0,1,5,57.4
+ruh-c012037,Riyadh,An Nur (4),grid,24.6398,46.8258,grid (1.5 km),,1,0,1,0,59.1
+ruh-c012038,Riyadh,As Sulayy,grid,24.6406,46.8443,grid (1.5 km),,1,0,0,1,0
+ruh-c012041,Riyadh,012041,grid,24.6439,46.8931,grid (1.5 km),,1,0,0,1,0
+ruh-c013015,Riyadh,Al Mahdiyah,grid,24.6489,46.4965,grid (1.5 km),,1,0,0,1,0
+ruh-c013018,Riyadh,قلتة لبن,grid,24.6466,46.5514,grid (1.5 km),,27,0,10,17,596.6
+ruh-c013019,Riyadh,قلتة لبن (2),grid,24.65,46.5607,grid (1.5 km),,31,2,8,21,620.1
+ruh-c013020,Riyadh,Hijrat Laban (5),grid,24.6537,46.5774,grid (1.5 km),,18,3,4,11,464.2
+ruh-c013021,Riyadh,Hijrat Laban (6),grid,24.6535,46.5903,grid (1.5 km),,18,4,4,10,526.7
+ruh-c013023,Riyadh,Al Hada (2),grid,24.6563,46.6266,grid (1.5 km),,2,0,0,2,0
+ruh-c013024,Riyadh,Al Hada (3),grid,24.6479,46.6348,grid (1.5 km),,2,0,1,1,53.1
+ruh-c013025,Riyadh,Ar Rafi`ah (4),grid,24.6491,46.6511,grid (1.5 km),,8,0,2,6,115.9
+ruh-c013026,Riyadh,Ash Sharafiyah,grid,24.6524,46.6695,grid (1.5 km),,45,1,10,34,675
+ruh-c013027,Riyadh,An Nasiriyah,grid,24.6543,46.6796,grid (1.5 km),,17,1,3,13,252.9
+ruh-c013028,Riyadh,An Namudhajiyah,grid,24.6513,46.6972,grid (1.5 km),,33,0,5,28,288.3
+ruh-c013029,Riyadh,Al Futah (2),grid,24.6507,46.7109,grid (1.5 km),,115,14,27,74,2652.6
+ruh-c013030,Riyadh,Al `Amal,grid,24.6492,46.7221,grid (1.5 km),,26,1,8,17,537.8
+ruh-c013031,Riyadh,As Sina`iyah (2),grid,24.6537,46.7424,grid (1.5 km),,30,1,6,23,429.7
+ruh-c013032,Riyadh,As Sina`iyah (3),grid,24.6537,46.7508,grid (1.5 km),,7,1,2,4,195.3
+ruh-c013033,Riyadh,Al Faruq,grid,24.6513,46.7648,grid (1.5 km),,1,0,0,1,0
+ruh-c013034,Riyadh,Al Jazirah,grid,24.6559,46.7907,grid (1.5 km),,2,0,1,1,65.5
+ruh-c013035,Riyadh,Al Jazirah (2),grid,24.6524,46.7972,grid (1.5 km),,10,1,1,8,130.9
+ruh-c013036,Riyadh,As Sulayy (2),grid,24.6535,46.8147,grid (1.5 km),,2,0,1,1,55.5
+ruh-c013037,Riyadh,As Sulayy (3),grid,24.6569,46.833,grid (1.5 km),,4,0,0,4,0
+ruh-c013038,Riyadh,As Sulayy (4),grid,24.6504,46.843,grid (1.5 km),,2,0,0,2,0
+ruh-c014017,Riyadh,قلتة لبن (3),grid,24.6676,46.5389,grid (1.5 km),,1,0,0,1,0
+ruh-c014018,Riyadh,قلتة لبن (4),grid,24.6698,46.5468,grid (1.5 km),,2,0,0,2,0
+ruh-c014019,Riyadh,`Irqah,grid,24.6681,46.5671,grid (1.5 km),,1,0,1,0,58.6
+ruh-c014022,Riyadh,Hijrat Laban (7),grid,24.6609,46.6031,grid (1.5 km),,2,0,0,2,0
+ruh-c014023,Riyadh,Al Hada (4),grid,24.6648,46.6234,grid (1.5 km),,11,1,4,6,319.9
+ruh-c014024,Riyadh,Al Hada (5),grid,24.6655,46.631,grid (1.5 km),,10,5,5,0,681.1
+ruh-c014025,Riyadh,Al Hada (6),grid,24.6663,46.6507,grid (1.5 km),,1,1,0,0,71.8
+ruh-c014026,Riyadh,Ash Sharafiyah (2),grid,24.6677,46.6669,grid (1.5 km),,19,0,7,12,407.8
+ruh-c014027,Riyadh,Al Mu'tamarat,grid,24.6657,46.6806,grid (1.5 km),,105,22,24,59,3176.4
+ruh-c014028,Riyadh,An Namudhajiyah (2),grid,24.6653,46.6963,grid (1.5 km),,64,10,16,38,1698
+ruh-c014029,Riyadh,Al Murabba`,grid,24.6651,46.709,grid (1.5 km),,107,13,24,70,2453.9
+ruh-c014030,Riyadh,Al Malazz,grid,24.6668,46.7267,grid (1.5 km),,121,17,36,68,3442.3
+ruh-c014031,Riyadh,Al Malazz (2),grid,24.6654,46.7377,grid (1.5 km),,45,5,14,26,1237
+ruh-c014032,Riyadh,Jarir,grid,24.6694,46.7518,grid (1.5 km),,20,3,6,11,571.7
+ruh-c014033,Riyadh,As Safa,grid,24.669,46.7625,grid (1.5 km),,1,0,0,1,0
+ruh-c014034,Riyadh,Al Jazirah (3),grid,24.6614,46.7841,grid (1.5 km),,23,2,4,17,407.1
+ruh-c014035,Riyadh,Al Jazirah (4),grid,24.668,46.8045,grid (1.5 km),,12,1,5,6,369.1
+ruh-c014036,Riyadh,Al Jazirah (5),grid,24.6678,46.8105,grid (1.5 km),,23,2,8,13,609.4
+ruh-c014038,Riyadh,As Sulayy (5),grid,24.6679,46.8457,grid (1.5 km),,5,0,0,5,0
+ruh-c014039,Riyadh,Khashm al `An,grid,24.6649,46.861,grid (1.5 km),,3,0,0,3,0
+ruh-c014040,Riyadh,Khashm al `An (2),grid,24.666,46.8755,grid (1.5 km),,1,0,0,1,0
+ruh-c015018,Riyadh,قلتة لبن (5),grid,24.6775,46.5537,grid (1.5 km),,2,0,0,2,0
+ruh-c015019,Riyadh,`Irqah (2),grid,24.6816,46.5597,grid (1.5 km),,2,0,0,2,0
+ruh-c015020,Riyadh,`Irqah (3),grid,24.6808,46.5789,grid (1.5 km),,3,0,0,3,0
+ruh-c015021,Riyadh,`Irqah (4),grid,24.68,46.5888,grid (1.5 km),,7,0,1,6,55.6
+ruh-c015023,Riyadh,Hayy as Sifarat (Embassy Quarter),grid,24.6777,46.6238,grid (1.5 km),,75,18,17,40,2392.5
+ruh-c015024,Riyadh,Hayy as Sifarat (Embassy Quarter) (2),grid,24.6809,46.6333,grid (1.5 km),,8,0,4,4,234
+ruh-c015025,Riyadh,Umm al Hamam,grid,24.6815,46.6528,grid (1.5 km),,26,5,3,18,540.9
+ruh-c015026,Riyadh,Ash Sharafiyah (3),grid,24.6777,46.6676,grid (1.5 km),,81,23,17,41,2869.5
+ruh-c015027,Riyadh,Al Mu'tamarat (2),grid,24.6785,46.6789,grid (1.5 km),,88,27,22,39,3447.6
+ruh-c015028,Riyadh,As Salamah,grid,24.6791,46.6955,grid (1.5 km),,98,25,32,41,3743.2
+ruh-c015029,Riyadh,Al Wizarat,grid,24.6787,46.7097,grid (1.5 km),,86,10,20,56,1950.8
+ruh-c015030,Riyadh,Ad Dhubbat,grid,24.6793,46.7241,grid (1.5 km),,74,10,16,48,1714.7
+ruh-c015031,Riyadh,Jarir (2),grid,24.6782,46.7417,grid (1.5 km),,75,9,16,50,1611.7
+ruh-c015032,Riyadh,Jarir (3),grid,24.6781,46.7545,grid (1.5 km),,24,1,4,19,306.5
+ruh-c015033,Riyadh,As Safa (2),grid,24.681,46.7709,grid (1.5 km),,62,7,19,36,1695.7
+ruh-c015034,Riyadh,As Safa (3),grid,24.6809,46.7842,grid (1.5 km),,85,28,32,25,4051.7
+ruh-c015035,Riyadh,Al Fayha',grid,24.682,46.7978,grid (1.5 km),,41,7,16,18,1486.5
+ruh-c015036,Riyadh,Al Fayha' (2),grid,24.6804,46.8154,grid (1.5 km),,49,2,15,32,1022
+ruh-c015037,Riyadh,As Sulayy (6),grid,24.6792,46.8272,grid (1.5 km),,9,0,2,7,115.1
+ruh-c015038,Riyadh,As Sulayy (7),grid,24.6842,46.8399,grid (1.5 km),,6,0,1,5,66.4
+ruh-c015039,Riyadh,Khashm al `An (3),grid,24.6787,46.8539,grid (1.5 km),,4,0,3,1,170.6
+ruh-c016020,Riyadh,`Irqah (5),grid,24.6867,46.5821,grid (1.5 km),,26,6,6,14,837.1
+ruh-c016021,Riyadh,`Irqah (6),grid,24.6895,46.5905,grid (1.5 km),,25,0,10,15,577.8
+ruh-c016022,Riyadh,Hayy as Sifarat (Embassy Quarter) (3),grid,24.6932,46.6051,grid (1.5 km),,61,14,23,24,2507.9
+ruh-c016023,Riyadh,Hayy as Sifarat (Embassy Quarter) (4),grid,24.6878,46.6238,grid (1.5 km),,22,4,4,14,570.8
+ruh-c016024,Riyadh,Umm al Hamam (2),grid,24.691,46.6391,grid (1.5 km),,45,3,10,32,808.3
+ruh-c016025,Riyadh,Umm al Hamam (3),grid,24.6913,46.6493,grid (1.5 km),,66,5,12,49,1074.7
+ruh-c016026,Riyadh,Al `Ulayya,grid,24.6926,46.669,grid (1.5 km),,82,27,20,35,3343.3
+ruh-c016027,Riyadh,Al `Ulayya (2),grid,24.6916,46.6817,grid (1.5 km),,140,87,32,21,9174.9
+ruh-c016028,Riyadh,Al `Ulayya (3),grid,24.6927,46.6968,grid (1.5 km),,81,39,27,15,4703.9
+ruh-c016029,Riyadh,As Salamah (2),grid,24.6916,46.7107,grid (1.5 km),,97,19,33,45,3445.6
+ruh-c016030,Riyadh,Az Zahra',grid,24.692,46.7266,grid (1.5 km),,70,8,19,43,1738.5
+ruh-c016031,Riyadh,Az Zahra' (2),grid,24.6887,46.7396,grid (1.5 km),,79,13,23,43,2378.2
+ruh-c016032,Riyadh,Ar Rabwah,grid,24.6921,46.7562,grid (1.5 km),,94,11,25,58,2337.6
+ruh-c016033,Riyadh,Ar Rabwah (2),grid,24.6907,46.7688,grid (1.5 km),,108,21,50,37,4663.6
+ruh-c016034,Riyadh,Ar Rawabi,grid,24.6928,46.7843,grid (1.5 km),,81,20,24,37,2985.4
+ruh-c016035,Riyadh,Al Fayha' (3),grid,24.6898,46.7978,grid (1.5 km),,78,14,23,41,2501.2
+ruh-c016036,Riyadh,Al Fayha' (4),grid,24.693,46.8115,grid (1.5 km),,40,3,12,25,947.4
+ruh-c016037,Riyadh,Al Fayha' (5),grid,24.6901,46.8302,grid (1.5 km),,11,0,1,10,64.5
+ruh-c016038,Riyadh,Khashm al `An (4),grid,24.6891,46.8463,grid (1.5 km),,53,5,7,41,776.8
+ruh-c016039,Riyadh,Khashm al `An (5),grid,24.6895,46.8534,grid (1.5 km),,22,0,7,15,394.8
+ruh-c016043,Riyadh,016043,grid,24.696,46.9131,grid (1.5 km),,1,0,0,1,0
+ruh-c017020,Riyadh,Al Khuzama,grid,24.708,46.5759,grid (1.5 km),,18,1,0,17,85.6
+ruh-c017021,Riyadh,Al Khuzama (2),grid,24.7088,46.5906,grid (1.5 km),,26,0,4,22,236.9
+ruh-c017022,Riyadh,Al Khuzama (3),grid,24.7056,46.6055,grid (1.5 km),,14,1,2,11,205.2
+ruh-c017023,Riyadh,Umm al Hamam (4),grid,24.7091,46.6238,grid (1.5 km),,23,1,4,18,331.4
+ruh-c017024,Riyadh,Umm al Hamam (5),grid,24.7085,46.6332,grid (1.5 km),,40,9,10,21,1248
+ruh-c017025,Riyadh,Umm al Hamam (6),grid,24.7041,46.6508,grid (1.5 km),,63,21,12,30,2332.4
+ruh-c017026,Riyadh,Ar Rahmaniyah,grid,24.7067,46.6655,grid (1.5 km),,99,32,27,40,4044.1
+ruh-c017027,Riyadh,Al `Ulayya (4),grid,24.7061,46.6788,grid (1.5 km),,82,32,34,16,4502.5
+ruh-c017028,Riyadh,As Sulaymaniyah,grid,24.706,46.6958,grid (1.5 km),,144,91,32,21,9205.4
+ruh-c017029,Riyadh,As Sulaymaniyah (2),grid,24.7044,46.708,grid (1.5 km),,74,34,13,27,3511.3
+ruh-c017030,Riyadh,Az Zahra' (3),grid,24.7056,46.7242,grid (1.5 km),,8,1,0,7,71.9
+ruh-c017031,Riyadh,Ar Rabwah (3),grid,24.7025,46.7433,grid (1.5 km),,17,5,3,9,539
+ruh-c017032,Riyadh,Ar Rabwah (4),grid,24.7022,46.7501,grid (1.5 km),,21,3,4,14,470
+ruh-c017033,Riyadh,Ar Rayyan,grid,24.7058,46.7714,grid (1.5 km),,84,23,17,44,2760.6
+ruh-c017034,Riyadh,Ar Rayyan (2),grid,24.7054,46.7838,grid (1.5 km),,91,23,27,41,3421.6
+ruh-c017035,Riyadh,Ar Rawabi (2),grid,24.7043,46.8001,grid (1.5 km),,75,9,24,42,2094.1
+ruh-c017036,Riyadh,An Nasim,grid,24.7064,46.812,grid (1.5 km),,58,3,16,39,1185.6
+ruh-c017037,Riyadh,An Nasim (2),grid,24.7064,46.8334,grid (1.5 km),,16,1,2,13,201.1
+ruh-c017038,Riyadh,An Nasim (3),grid,24.7075,46.8437,grid (1.5 km),,12,0,2,10,111.2
+ruh-c017039,Riyadh,Khashm al `An (6),grid,24.7012,46.86,grid (1.5 km),,1,0,0,1,0
+ruh-c018017,Riyadh,018017,grid,24.7129,46.5336,grid (1.5 km),,1,0,0,1,0
+ruh-c018018,Riyadh,Turayfah,grid,24.7253,46.554,grid (1.5 km),,1,0,0,1,0
+ruh-c018019,Riyadh,Turayfah (2),grid,24.7197,46.5622,grid (1.5 km),,2,1,0,1,76
+ruh-c018020,Riyadh,Al Khuzama (4),grid,24.7166,46.5735,grid (1.5 km),,7,0,0,7,0
+ruh-c018021,Riyadh,Al Khuzama (5),grid,24.7194,46.5933,grid (1.5 km),,2,0,0,2,0
+ruh-c018022,Riyadh,Al Khuzama (6),grid,24.7196,46.6053,grid (1.5 km),,19,4,5,10,563
+ruh-c018023,Riyadh,An Nakhil,grid,24.7187,46.6201,grid (1.5 km),,86,3,24,59,1623.5
+ruh-c018024,Riyadh,Al Muhammadiyah,grid,24.7183,46.6356,grid (1.5 km),,70,4,17,49,1360.1
+ruh-c018025,Riyadh,Ar Rahmaniyah (2),grid,24.7209,46.6514,grid (1.5 km),,150,44,45,61,6157.1
+ruh-c018026,Riyadh,Ar Rahmaniyah (3),grid,24.719,46.6658,grid (1.5 km),,69,23,16,30,2773.5
+ruh-c018027,Riyadh,Al Wurud,grid,24.7185,46.6792,grid (1.5 km),,114,28,30,56,3991.7
+ruh-c018028,Riyadh,As Sulaymaniyah (3),grid,24.7192,46.696,grid (1.5 km),,67,17,17,33,2374.1
+ruh-c018030,Riyadh,018030,grid,24.7146,46.7311,grid (1.5 km),,2,0,0,2,0
+ruh-c018031,Riyadh,018031,grid,24.7186,46.7387,grid (1.5 km),,4,1,0,3,69.2
+ruh-c018032,Riyadh,Ar Rawdah,grid,24.7203,46.7531,grid (1.5 km),,17,0,2,15,123.9
+ruh-c018033,Riyadh,Ar Rayyan (3),grid,24.7213,46.7715,grid (1.5 km),,68,19,16,33,2483.3
+ruh-c018034,Riyadh,Ar Rayyan (4),grid,24.72,46.7857,grid (1.5 km),,96,25,30,41,3707.9
+ruh-c018035,Riyadh,Ar Rayyan (5),grid,24.7177,46.7976,grid (1.5 km),,43,3,12,28,937.5
+ruh-c018036,Riyadh,An Nasim al Gharbi,grid,24.7223,46.8159,grid (1.5 km),,30,1,12,17,752.3
+ruh-c018037,Riyadh,An Nasim (4),grid,24.7183,46.8278,grid (1.5 km),,21,2,1,18,224.4
+ruh-c018038,Riyadh,An Nasim (5),grid,24.7193,46.8445,grid (1.5 km),,11,0,2,9,107.2
+ruh-c018039,Riyadh,An Nasim ash Sharqi,grid,24.7182,46.8553,grid (1.5 km),,5,0,1,4,67.1
+ruh-c018041,Riyadh,018041,grid,24.7253,46.8874,grid (1.5 km),,1,0,0,1,0
+ruh-c018042,Riyadh,018042,grid,24.7143,46.8983,grid (1.5 km),,1,0,0,1,0
+ruh-c019014,Riyadh,019014,grid,24.7303,46.4867,grid (1.5 km),,2,0,1,1,52.3
+ruh-c019019,Riyadh,Turayfah (3),grid,24.7317,46.5623,grid (1.5 km),,2,0,0,2,0
+ruh-c019020,Riyadh,Turayfah (4),grid,24.7339,46.5778,grid (1.5 km),,86,23,27,36,3304.7
+ruh-c019021,Riyadh,HayyalFaysaliyah,grid,24.7333,46.5892,grid (1.5 km),,14,1,3,10,232.1
+ruh-c019022,Riyadh,An Nakhil (2),grid,24.7348,46.609,grid (1.5 km),,42,16,3,23,1398.8
+ruh-c019023,Riyadh,An Nakhil (3),grid,24.7322,46.6234,grid (1.5 km),,21,2,2,17,273.5
+ruh-c019024,Riyadh,Al Muhammadiyah (2),grid,24.732,46.6356,grid (1.5 km),,132,31,32,69,4249.4
+ruh-c019025,Riyadh,Al Muhammadiyah (3),grid,24.7325,46.6489,grid (1.5 km),,81,52,9,20,4641.5
+ruh-c019026,Riyadh,Al Malik Fahd,grid,24.7328,46.6657,grid (1.5 km),,82,16,18,48,2292.5
+ruh-c019027,Riyadh,Al Wurud (2),grid,24.7332,46.6818,grid (1.5 km),,85,23,31,31,3693.8
+ruh-c019028,Riyadh,Salah ad Din,grid,24.7327,46.6955,grid (1.5 km),,95,15,26,54,2733.4
+ruh-c019029,Riyadh,Salah ad Din (2),grid,24.7349,46.7073,grid (1.5 km),,34,7,9,18,1060.1
+ruh-c019030,Riyadh,Al Wahah,grid,24.7348,46.7204,grid (1.5 km),,5,0,1,4,58.7
+ruh-c019031,Riyadh,Ar Rawdah (2),grid,24.733,46.7433,grid (1.5 km),,5,0,2,3,123.7
+ruh-c019032,Riyadh,Ar Rawdah (3),grid,24.7336,46.7571,grid (1.5 km),,30,9,8,13,1197.3
+ruh-c019033,Riyadh,Ar Rawdah (4),grid,24.7317,46.7677,grid (1.5 km),,111,32,41,38,4846.2
+ruh-c019034,Riyadh,Al Andalus,grid,24.7318,46.7832,grid (1.5 km),,93,26,36,31,4215.7
+ruh-c019035,Riyadh,Al Andalus (2),grid,24.736,46.7982,grid (1.5 km),,45,4,12,29,977.6
+ruh-c019036,Riyadh,An Nasim al Gharbi (2),grid,24.7318,46.8145,grid (1.5 km),,40,4,7,29,716.7
+ruh-c019037,Riyadh,An Nasim al Gharbi (3),grid,24.7325,46.8296,grid (1.5 km),,20,0,6,14,352.7
+ruh-c019038,Riyadh,An Nasim ash Sharqi (2),grid,24.7326,46.843,grid (1.5 km),,30,2,5,23,450.5
+ruh-c019039,Riyadh,An Nasim ash Sharqi (3),grid,24.7262,46.8555,grid (1.5 km),,1,0,0,1,0
+ruh-c019040,Riyadh,019040,grid,24.7356,46.878,grid (1.5 km),,1,0,0,1,0
+ruh-c019041,Riyadh,019041,grid,24.7366,46.8884,grid (1.5 km),,1,0,0,1,0
+ruh-c020015,Riyadh,020015,grid,24.7462,46.5094,grid (1.5 km),,1,0,0,1,0
+ruh-c020016,Riyadh,020016,grid,24.7466,46.5192,grid (1.5 km),,3,1,0,2,68.4
+ruh-c020017,Riyadh,`Ilb,grid,24.7471,46.5331,grid (1.5 km),,14,0,3,11,158.6
+ruh-c020018,Riyadh,`Awdah,grid,24.7475,46.546,grid (1.5 km),,6,0,0,6,0
+ruh-c020019,Riyadh,Ad Dir`iyah,grid,24.7452,46.5654,grid (1.5 km),,27,6,3,18,620.3
+ruh-c020020,Riyadh,Ad Dir`iyah (2),grid,24.7485,46.5747,grid (1.5 km),,88,9,32,47,2567
+ruh-c020021,Riyadh,HayyalFaysaliyah (2),grid,24.7476,46.5889,grid (1.5 km),,11,0,2,9,110
+ruh-c020022,Riyadh,An Nakhil (4),grid,24.7442,46.6078,grid (1.5 km),,61,33,13,15,3422.7
+ruh-c020023,Riyadh,An Nakhil (5),grid,24.7455,46.6217,grid (1.5 km),,110,49,22,39,5169
+ruh-c020024,Riyadh,Al Muhammadiyah (4),grid,24.7455,46.6379,grid (1.5 km),,81,11,18,52,1897.8
+ruh-c020025,Riyadh,Al Muhammadiyah (5),grid,24.7444,46.6529,grid (1.5 km),,103,35,27,41,4256.7
+ruh-c020026,Riyadh,Al Malik Fahd (2),grid,24.7452,46.6663,grid (1.5 km),,81,15,28,38,2839.8
+ruh-c020027,Riyadh,Al Malik Fahd (3),grid,24.7446,46.6805,grid (1.5 km),,116,48,19,49,4909.8
+ruh-c020028,Riyadh,An Nuzhah,grid,24.7467,46.6994,grid (1.5 km),,68,5,22,41,1668.4
+ruh-c020029,Riyadh,Al Wahah (2),grid,24.7466,46.7101,grid (1.5 km),,47,8,12,27,1346
+ruh-c020030,Riyadh,Al Wahah (3),grid,24.7485,46.7244,grid (1.5 km),,84,22,17,45,2737.3
+ruh-c020031,Riyadh,Al Quds,grid,24.7468,46.7453,grid (1.5 km),,10,3,2,5,363
+ruh-c020032,Riyadh,Al Quds (2),grid,24.7438,46.7553,grid (1.5 km),,102,21,36,45,3741.5
+ruh-c020033,Riyadh,Al Andalus (3),grid,24.7476,46.7697,grid (1.5 km),,101,20,34,47,3626.2
+ruh-c020034,Riyadh,Al Andalus (4),grid,24.7463,46.7839,grid (1.5 km),,87,9,25,53,2220.1
+ruh-c020035,Riyadh,Al Andalus (5),grid,24.7454,46.7987,grid (1.5 km),,28,2,10,16,717.8
+ruh-c020036,Riyadh,An Nahdah,grid,24.7441,46.812,grid (1.5 km),,58,4,20,34,1505
+ruh-c020037,Riyadh,An Nasim ash Sharqi (4),grid,24.7477,46.8258,grid (1.5 km),,48,2,11,35,779.2
+ruh-c020038,Riyadh,An Nasim ash Sharqi (5),grid,24.7453,46.8423,grid (1.5 km),,28,3,5,20,512.7
+ruh-c020039,Riyadh,An Nasim ash Sharqi (6),grid,24.749,46.8573,grid (1.5 km),,50,4,15,31,1179.6
+ruh-c020040,Riyadh,Ar Rimayah,grid,24.7451,46.8742,grid (1.5 km),,4,0,1,3,55
+ruh-c021011,Riyadh,021011,grid,24.7601,46.4385,grid (1.5 km),,13,0,3,10,178.5
+ruh-c021017,Riyadh,`Ilb (2),grid,24.7557,46.5382,grid (1.5 km),,2,0,1,1,60.8
+ruh-c021018,Riyadh,`Awdah (2),grid,24.7559,46.5484,grid (1.5 km),,17,0,5,12,269.8
+ruh-c021019,Riyadh,Al Khalidiyah (3),grid,24.7541,46.5644,grid (1.5 km),,14,2,3,9,331.8
+ruh-c021020,Riyadh,Al Khalidiyah (4),grid,24.7555,46.579,grid (1.5 km),,42,6,4,32,744.2
+ruh-c021021,Riyadh,Hittin,grid,24.7572,46.5907,grid (1.5 km),,85,15,19,51,2290.9
+ruh-c021022,Riyadh,Hittin (2),grid,24.7586,46.6068,grid (1.5 km),,126,39,29,58,4907.5
+ruh-c021023,Riyadh,Al Aqiq,grid,24.7597,46.6237,grid (1.5 km),,66,29,16,21,3202.5
+ruh-c021024,Riyadh,Al Aqiq (2),grid,24.7569,46.6332,grid (1.5 km),,112,58,23,31,5910.8
+ruh-c021025,Riyadh,Al Muruj,grid,24.7577,46.655,grid (1.5 km),,52,10,10,32,1380.9
+ruh-c021026,Riyadh,Al Muruj (2),grid,24.7596,46.6648,grid (1.5 km),,91,34,28,29,4382.6
+ruh-c021027,Riyadh,Al Masif,grid,24.7591,46.6799,grid (1.5 km),,118,26,40,52,4440.8
+ruh-c021028,Riyadh,An Nuzhah (2),grid,24.759,46.6952,grid (1.5 km),,85,10,26,49,2309
+ruh-c021029,Riyadh,An Nuzhah (3),grid,24.7587,46.7126,grid (1.5 km),,111,47,29,35,5344.7
+ruh-c021030,Riyadh,Mugharrzat,grid,24.7587,46.7225,grid (1.5 km),,80,29,23,28,3655.7
+ruh-c021031,Riyadh,Al Quds (3),grid,24.7594,46.7426,grid (1.5 km),,97,28,25,44,3654.6
+ruh-c021032,Riyadh,Al Quds (4),grid,24.7604,46.7556,grid (1.5 km),,70,13,16,41,2056.6
+ruh-c021033,Riyadh,Al Malik Faysal,grid,24.7582,46.7697,grid (1.5 km),,41,8,12,21,1303.4
+ruh-c021034,Riyadh,Al Malik Faysal (2),grid,24.759,46.7857,grid (1.5 km),,56,4,12,40,1037.9
+ruh-c021035,Riyadh,An Nahdah (2),grid,24.7598,46.7987,grid (1.5 km),,71,4,22,45,1640.5
+ruh-c021036,Riyadh,An Nahdah (3),grid,24.7588,46.8143,grid (1.5 km),,90,10,32,48,2623.5
+ruh-c021037,Riyadh,An Nahdah (4),grid,24.758,46.8265,grid (1.5 km),,38,2,8,28,643.4
+ruh-c021038,Riyadh,An Nasim ash Sharqi (7),grid,24.7601,46.8424,grid (1.5 km),,5,0,0,5,0
+ruh-c021039,Riyadh,Ar Rimayah (2),grid,24.7558,46.8577,grid (1.5 km),,25,4,5,16,590.4
+ruh-c021040,Riyadh,Ar Rimayah (3),grid,24.7548,46.8663,grid (1.5 km),,4,0,1,3,67.9
+ruh-c021041,Riyadh,Ar Rimayah (4),grid,24.7545,46.8821,grid (1.5 km),,1,0,0,1,0
+ruh-c022017,Riyadh,Al Mughaydir,grid,24.7791,46.5303,grid (1.5 km),,1,0,0,1,0
+ruh-c022019,Riyadh,`Awdah (3),grid,24.7772,46.566,grid (1.5 km),,2,0,1,1,58.3
+ruh-c022020,Riyadh,Al Khalidiyah (5),grid,24.7701,46.5775,grid (1.5 km),,32,10,5,17,1031.6
+ruh-c022021,Riyadh,Hittin (3),grid,24.7748,46.5959,grid (1.5 km),,70,9,9,52,1222.3
+ruh-c022022,Riyadh,Hittin (4),grid,24.7684,46.6066,grid (1.5 km),,55,8,11,36,1240.9
+ruh-c022023,Riyadh,Al Aqiq (3),grid,24.7722,46.621,grid (1.5 km),,110,40,21,49,4302.8
+ruh-c022024,Riyadh,Al Aqiq (4),grid,24.7755,46.6335,grid (1.5 km),,55,6,11,38,1129.8
+ruh-c022025,Riyadh,Al Ghadir,grid,24.7719,46.6509,grid (1.5 km),,65,4,24,37,1761.8
+ruh-c022026,Riyadh,Al Ghadir (2),grid,24.772,46.6659,grid (1.5 km),,105,37,30,38,4743.2
+ruh-c022027,Riyadh,Al Masif (2),grid,24.7733,46.6818,grid (1.5 km),,59,15,15,29,2070
+ruh-c022028,Riyadh,Al Masif (3),grid,24.7718,46.6934,grid (1.5 km),,65,15,15,35,2040.6
+ruh-c022029,Riyadh,Al Izdihar,grid,24.773,46.7112,grid (1.5 km),,139,59,47,33,7428.2
+ruh-c022030,Riyadh,Al Izdihar (2),grid,24.7745,46.723,grid (1.5 km),,87,14,32,41,3003.5
+ruh-c022031,Riyadh,Al Hamra',grid,24.7734,46.7395,grid (1.5 km),,88,18,16,54,2375.2
+ruh-c022032,Riyadh,Al Hamra' (2),grid,24.7709,46.7568,grid (1.5 km),,94,29,25,40,3841.9
+ruh-c022033,Riyadh,Al Malik Faysal (3),grid,24.7738,46.7717,grid (1.5 km),,81,21,29,31,3374.9
+ruh-c022034,Riyadh,Al Malik Faysal (4),grid,24.7731,46.7843,grid (1.5 km),,70,8,17,45,1615.1
+ruh-c022035,Riyadh,Al Khalij,grid,24.7713,46.8009,grid (1.5 km),,44,0,12,32,681.8
+ruh-c022036,Riyadh,Al Khalij (2),grid,24.7712,46.8127,grid (1.5 km),,61,5,10,46,987.2
+ruh-c022037,Riyadh,Al Muayzilah,grid,24.7746,46.8271,grid (1.5 km),,29,1,5,23,361.7
+ruh-c022038,Riyadh,Al Muayzilah (2),grid,24.773,46.8427,grid (1.5 km),,3,0,0,3,0
+ruh-c022040,Riyadh,Ar Rimayah (5),grid,24.7662,46.8768,grid (1.5 km),,1,0,0,1,0
+ruh-c023019,Riyadh,`Ilb (3),grid,24.7854,46.5678,grid (1.5 km),,16,1,5,10,364.2
+ruh-c023020,Riyadh,023020,grid,24.786,46.577,grid (1.5 km),,7,1,0,6,69.2
+ruh-c023021,Riyadh,023021,grid,24.7866,46.5916,grid (1.5 km),,25,4,5,16,632
+ruh-c023022,Riyadh,Mugharrizat,grid,24.7875,46.6108,grid (1.5 km),,58,14,15,29,2012.7
+ruh-c023023,Riyadh,Mugharrizat (2),grid,24.7858,46.6209,grid (1.5 km),,96,22,24,50,3070.9
+ruh-c023024,Riyadh,Mugharrizat (3),grid,24.7854,46.6357,grid (1.5 km),,122,31,30,61,4192.6
+ruh-c023025,Riyadh,Al Ghadir (3),grid,24.7878,46.6502,grid (1.5 km),,75,34,14,27,3484.6
+ruh-c023026,Riyadh,An Nafal,grid,24.7853,46.6635,grid (1.5 km),,122,46,27,49,5264.4
+ruh-c023027,Riyadh,An Nafal (2),grid,24.7868,46.6812,grid (1.5 km),,111,30,29,52,4032.7
+ruh-c023028,Riyadh,Al Wadi,grid,24.7869,46.6965,grid (1.5 km),,106,28,20,58,3442.1
+ruh-c023029,Riyadh,Al Izdihar (3),grid,24.7845,46.7075,grid (1.5 km),,48,13,6,29,1352.3
+ruh-c023030,Riyadh,Al Izdihar (4),grid,24.7836,46.7278,grid (1.5 km),,87,24,26,37,3416.8
+ruh-c023031,Riyadh,Ghirnatah,grid,24.7858,46.7419,grid (1.5 km),,76,19,24,33,2863.5
+ruh-c023032,Riyadh,Al Hamra' (3),grid,24.7851,46.7537,grid (1.5 km),,57,16,17,24,2267.3
+ruh-c023033,Riyadh,Al Hamra' (4),grid,24.7867,46.77,grid (1.5 km),,108,13,29,66,2767
+ruh-c023034,Riyadh,Al Khalij (3),grid,24.7846,46.7846,grid (1.5 km),,40,3,9,28,744.2
+ruh-c023035,Riyadh,Al Khalij (4),grid,24.7861,46.7995,grid (1.5 km),,39,4,13,22,1030.1
+ruh-c023036,Riyadh,Al Khalij (5),grid,24.7859,46.813,grid (1.5 km),,31,2,11,18,781.8
+ruh-c023037,Riyadh,Al Muayzilah (3),grid,24.7822,46.8271,grid (1.5 km),,16,2,7,7,573.7
+ruh-c023038,Riyadh,Al Muayzilah (4),grid,24.7891,46.8488,grid (1.5 km),,2,0,0,2,0
+ruh-c023039,Riyadh,Al Muayzilah (5),grid,24.7911,46.8618,grid (1.5 km),,18,1,4,13,313.9
+ruh-c023040,Riyadh,Ar Rimayah (6),grid,24.7894,46.8743,grid (1.5 km),,15,1,2,12,198.8
+ruh-c024010,Riyadh,Aba al Kibash,grid,24.8062,46.4287,grid (1.5 km),,1,0,0,1,0
+ruh-c024019,Riyadh,024019,grid,24.7936,46.5654,grid (1.5 km),,1,0,0,1,0
+ruh-c024020,Riyadh,024020,grid,24.8031,46.5804,grid (1.5 km),,40,4,5,31,613.5
+ruh-c024021,Riyadh,024021,grid,24.7983,46.5924,grid (1.5 km),,51,10,9,32,1303.1
+ruh-c024022,Riyadh,024022,grid,24.8015,46.6061,grid (1.5 km),,115,36,29,50,4637
+ruh-c024023,Riyadh,Al Yasamin,grid,24.8006,46.6249,grid (1.5 km),,47,6,16,25,1403
+ruh-c024024,Riyadh,Mugharrizat (4),grid,24.799,46.6362,grid (1.5 km),,90,26,23,41,3427.1
+ruh-c024025,Riyadh,Ar Rabi`,grid,24.7982,46.653,grid (1.5 km),,121,56,28,37,6070.7
+ruh-c024026,Riyadh,Ar Rabi` (2),grid,24.8016,46.6656,grid (1.5 km),,27,4,5,18,615.7
+ruh-c024027,Riyadh,An Nada,grid,24.799,46.6777,grid (1.5 km),,62,13,17,32,2002
+ruh-c024028,Riyadh,Al Wadi (2),grid,24.8008,46.696,grid (1.5 km),,117,41,38,38,5495.1
+ruh-c024029,Riyadh,Al Falah,grid,24.8007,46.7094,grid (1.5 km),,78,2,16,60,1111.4
+ruh-c024030,Riyadh,Al Falah (2),grid,24.7994,46.7243,grid (1.5 km),,18,1,5,12,376.2
+ruh-c024031,Riyadh,Ghirnatah (2),grid,24.7994,46.7409,grid (1.5 km),,98,24,29,45,3501.5
+ruh-c024032,Riyadh,Ghirnatah (3),grid,24.8036,46.7544,grid (1.5 km),,60,12,16,32,1881.7
+ruh-c024033,Riyadh,Al Yarmouk District,grid,24.7958,46.7718,grid (1.5 km),,40,5,13,22,1185.1
+ruh-c024034,Riyadh,Al Yarmouk District (2),grid,24.7991,46.7851,grid (1.5 km),,44,6,14,24,1274.9
+ruh-c024035,Riyadh,Al Yarmouk District (3),grid,24.8024,46.8001,grid (1.5 km),,61,6,12,43,1143.3
+ruh-c024036,Riyadh,Al Qadisiyah,grid,24.7997,46.8149,grid (1.5 km),,8,0,3,5,188.6
+ruh-c024037,Riyadh,شعيب عقلة,grid,24.8002,46.8277,grid (1.5 km),,3,0,0,3,0
+ruh-c024038,Riyadh,Al Muayzilah (6),grid,24.7969,46.8478,grid (1.5 km),,11,1,1,9,124.2
+ruh-c024039,Riyadh,Al Muayzilah (7),grid,24.7983,46.8613,grid (1.5 km),,14,0,3,11,173.1
+ruh-c024040,Riyadh,An Nazim,grid,24.7991,46.8713,grid (1.5 km),,9,0,1,8,57.9
+ruh-c024041,Riyadh,An Nazim (2),grid,24.7969,46.8881,grid (1.5 km),,6,0,0,6,0
+ruh-c025008,Riyadh,025008,grid,24.8096,46.3984,grid (1.5 km),,1,1,0,0,75.2
+ruh-c025010,Riyadh,Aba al Kibash (2),grid,24.8159,46.4345,grid (1.5 km),,1,0,1,0,52.9
+ruh-c025016,Riyadh,Al Wusayl,grid,24.8087,46.5184,grid (1.5 km),,1,0,0,1,0
+ruh-c025018,Riyadh,Al Wusayl (2),grid,24.819,46.5407,grid (1.5 km),,1,0,1,0,57.1
+ruh-c025020,Riyadh,025020,grid,24.8117,46.578,grid (1.5 km),,24,5,3,16,533.7
+ruh-c025021,Riyadh,025021,grid,24.817,46.595,grid (1.5 km),,51,12,13,26,1699.7
+ruh-c025022,Riyadh,025022,grid,24.8115,46.6055,grid (1.5 km),,42,5,8,29,861.6
+ruh-c025023,Riyadh,Al Yasamin (2),grid,24.8094,46.6204,grid (1.5 km),,93,47,18,28,4752.8
+ruh-c025024,Riyadh,Al Yasamin (3),grid,24.8142,46.6357,grid (1.5 km),,106,32,30,44,4301.5
+ruh-c025025,Riyadh,Al Yasamin (4),grid,24.8133,46.6498,grid (1.5 km),,88,28,30,30,3976.1
+ruh-c025026,Riyadh,Ar Rabi` (3),grid,24.8109,46.6673,grid (1.5 km),,97,36,23,38,4144.1
+ruh-c025027,Riyadh,An Nada (2),grid,24.8167,46.6852,grid (1.5 km),,55,15,16,24,2107.3
+ruh-c025028,Riyadh,An Nada (3),grid,24.8124,46.6926,grid (1.5 km),,67,8,15,44,1499.7
+ruh-c025029,Riyadh,Fal Compound,grid,24.8118,46.7107,grid (1.5 km),,39,6,4,29,711.6
+ruh-c025030,Riyadh,Qurtubah,grid,24.8147,46.7272,grid (1.5 km),,60,14,20,26,2291.2
+ruh-c025031,Riyadh,Qurtubah (2),grid,24.8107,46.7369,grid (1.5 km),,69,24,19,26,3070.6
+ruh-c025032,Riyadh,Qurtubah (3),grid,24.8138,46.7547,grid (1.5 km),,83,12,27,44,2468.9
+ruh-c025033,Riyadh,Al Yarmouk District (4),grid,24.8124,46.7693,grid (1.5 km),,95,19,33,43,3411.2
+ruh-c025034,Riyadh,Al Yarmouk District (5),grid,24.8155,46.7826,grid (1.5 km),,78,12,22,44,2290.4
+ruh-c025035,Riyadh,Al Yarmouk District (6),grid,24.8128,46.8008,grid (1.5 km),,86,5,20,61,1552.3
+ruh-c025036,Riyadh,Al Qadisiyah (2),grid,24.8129,46.8115,grid (1.5 km),,21,3,2,16,345.1
+ruh-c025037,Riyadh,شعيب عقلة (2),grid,24.8167,46.8332,grid (1.5 km),,18,0,1,17,65.1
+ruh-c025038,Riyadh,Al Janadiriyah,grid,24.8166,46.8446,grid (1.5 km),,2,0,0,2,0
+ruh-c025039,Riyadh,Al Janadiriyah (2),grid,24.8073,46.8611,grid (1.5 km),,3,0,1,2,57.1
+ruh-c025040,Riyadh,An Nazim (3),grid,24.8124,46.8761,grid (1.5 km),,23,1,4,18,305.8
+ruh-c025041,Riyadh,An Nazim (4),grid,24.8121,46.8906,grid (1.5 km),,10,0,0,10,0
+ruh-c025042,Riyadh,An Nazim (5),grid,24.812,46.8996,grid (1.5 km),,7,0,0,7,0
+ruh-c026018,Riyadh,Al Wusayl (3),grid,24.8219,46.5401,grid (1.5 km),,2,1,0,1,77.6
+ruh-c026019,Riyadh,026019,grid,24.8244,46.5606,grid (1.5 km),,3,0,1,2,64.6
+ruh-c026020,Riyadh,026020,grid,24.8295,46.5705,grid (1.5 km),,1,0,0,1,0
+ruh-c026021,Riyadh,026021,grid,24.824,46.5934,grid (1.5 km),,18,0,3,15,180.8
+ruh-c026022,Riyadh,026022,grid,24.8235,46.6046,grid (1.5 km),,14,3,2,9,369.9
+ruh-c026023,Riyadh,Al Yasamin (5),grid,24.827,46.6222,grid (1.5 km),,17,2,8,7,627.3
+ruh-c026024,Riyadh,Al Yasamin (6),grid,24.8266,46.6375,grid (1.5 km),,61,13,17,31,2010.6
+ruh-c026025,Riyadh,Al Yasamin (7),grid,24.8242,46.6527,grid (1.5 km),,110,39,27,44,4710.9
+ruh-c026026,Riyadh,An Narjis,grid,24.8279,46.6624,grid (1.5 km),,21,3,10,8,809.9
+ruh-c026027,Riyadh,An Narjis (2),grid,24.8296,46.6818,grid (1.5 km),,38,8,10,20,1174.5
+ruh-c026028,Riyadh,An Narjis (3),grid,24.8286,46.6934,grid (1.5 km),,6,1,1,4,124.1
+ruh-c026029,Riyadh,Fal Compound (2),grid,24.8229,46.7132,grid (1.5 km),,4,0,0,4,0
+ruh-c026030,Riyadh,Qurtubah (4),grid,24.828,46.7293,grid (1.5 km),,33,7,8,18,1006.3
+ruh-c026031,Riyadh,Qurtubah (5),grid,24.8292,46.7395,grid (1.5 km),,32,6,10,16,1093.5
+ruh-c026032,Riyadh,Al Muwanisiyah,grid,24.826,46.7536,grid (1.5 km),,42,2,8,32,599.2
+ruh-c026033,Riyadh,Al Muwanisiyah (2),grid,24.8255,46.7715,grid (1.5 km),,38,3,2,33,355.6
+ruh-c026034,Riyadh,Al Muwanisiyah (3),grid,24.8261,46.7826,grid (1.5 km),,55,4,15,36,1198
+ruh-c026035,Riyadh,Al Yarmouk District (7),grid,24.8239,46.7983,grid (1.5 km),,67,4,17,46,1325.2
+ruh-c026036,Riyadh,Al Qadisiyah (3),grid,24.8278,46.8123,grid (1.5 km),,14,2,4,8,387.8
+ruh-c026037,Riyadh,Al Qadisiyah (4),grid,24.8306,46.8278,grid (1.5 km),,3,0,2,1,116
+ruh-c026041,Riyadh,An Nazim (6),grid,24.8218,46.8928,grid (1.5 km),,1,0,0,1,0
+ruh-c027022,Riyadh,027022,grid,24.8394,46.6073,grid (1.5 km),,36,3,13,20,1017.7
+ruh-c027024,Riyadh,Al Yasamin (8),grid,24.8423,46.6389,grid (1.5 km),,1,0,0,1,0
+ruh-c027025,Riyadh,An Narjis (4),grid,24.8355,46.6538,grid (1.5 km),,7,0,1,6,52.3
+ruh-c027026,Riyadh,An Narjis (5),grid,24.8399,46.6666,grid (1.5 km),,4,0,1,3,57.1
+ruh-c027027,Riyadh,An Narjis (6),grid,24.8368,46.6799,grid (1.5 km),,57,8,14,35,1427
+ruh-c027029,Riyadh,027029,grid,24.8411,46.717,grid (1.5 km),,1,0,0,1,0
+ruh-c027030,Riyadh,027030,grid,24.8405,46.7259,grid (1.5 km),,66,10,18,38,1866.6
+ruh-c027031,Riyadh,Qurtubah (6),grid,24.8395,46.7376,grid (1.5 km),,99,28,27,44,3821.3
+ruh-c027032,Riyadh,Al Muwanisiyah (4),grid,24.8419,46.7519,grid (1.5 km),,59,10,26,23,2333.4
+ruh-c027033,Riyadh,Al Muwanisiyah (5),grid,24.8365,46.7664,grid (1.5 km),,18,0,3,15,171.3
+ruh-c027034,Riyadh,Al Muwanisiyah (6),grid,24.8396,46.7853,grid (1.5 km),,16,2,5,9,445.5
+ruh-c027035,Riyadh,Al Butayn,grid,24.8407,46.803,grid (1.5 km),,9,0,4,5,224.7
+ruh-c027036,Riyadh,Al Butayn (2),grid,24.8358,46.8095,grid (1.5 km),,23,2,8,13,610
+ruh-c027037,Riyadh,Al Butayn (3),grid,24.8416,46.8295,grid (1.5 km),,8,0,3,5,161.6
+ruh-c027039,Riyadh,شعيب بريش,grid,24.8454,46.866,grid (1.5 km),,1,0,0,1,0
+ruh-c027041,Riyadh,شعيب بريش (2),grid,24.8395,46.8845,grid (1.5 km),,2,1,0,1,80.7
+ruh-c028013,Riyadh,Khayalat Abu Suwaytif,grid,24.8471,46.4696,grid (1.5 km),,1,1,0,0,75.7
+ruh-c028021,Riyadh,028021,grid,24.8557,46.5983,grid (1.5 km),,11,1,3,7,260.5
+ruh-c028022,Riyadh,028022,grid,24.8506,46.6029,grid (1.5 km),,23,4,9,10,820.9
+ruh-c028023,Riyadh,028023,grid,24.8559,46.6252,grid (1.5 km),,18,0,5,13,294.2
+ruh-c028024,Riyadh,028024,grid,24.8524,46.6352,grid (1.5 km),,18,0,7,11,425.1
+ruh-c028025,Riyadh,028025,grid,24.8575,46.6474,grid (1.5 km),,58,7,17,34,1484.7
+ruh-c028026,Riyadh,An Narjis (7),grid,24.8526,46.6665,grid (1.5 km),,9,1,2,6,185.8
+ruh-c028027,Riyadh,An Narjis (8),grid,24.8518,46.6772,grid (1.5 km),,19,3,5,11,543.5
+ruh-c028028,Riyadh,028028,grid,24.8601,46.6895,grid (1.5 km),,1,0,0,1,0
+ruh-c028029,Riyadh,028029,grid,24.8568,46.7115,grid (1.5 km),,39,2,8,29,618.3
+ruh-c028030,Riyadh,028030,grid,24.8555,46.7189,grid (1.5 km),,55,2,19,34,1217.3
+ruh-c028031,Riyadh,028031,grid,24.8484,46.7342,grid (1.5 km),,31,9,11,11,1317.6
+ruh-c028032,Riyadh,Al Muwanisiyah (7),grid,24.8487,46.7577,grid (1.5 km),,3,0,1,2,57.1
+ruh-c028033,Riyadh,Al Muwanisiyah (8),grid,24.8518,46.7685,grid (1.5 km),,35,3,7,25,635.1
+ruh-c028034,Riyadh,Al Muwanisiyah (9),grid,24.8544,46.7807,grid (1.5 km),,17,1,4,12,317.1
+ruh-c028035,Riyadh,Al Butayn (4),grid,24.8527,46.8028,grid (1.5 km),,1,0,0,1,0
+ruh-c028036,Riyadh,Al Butayn (5),grid,24.8504,46.8149,grid (1.5 km),,4,0,0,4,0
+ruh-c028037,Riyadh,Al Butayn (6),grid,24.851,46.8253,grid (1.5 km),,8,1,1,6,127.2
+ruh-c028038,Riyadh,شعيب بريش (3),grid,24.8517,46.8459,grid (1.5 km),,2,0,0,2,0
+ruh-c028039,Riyadh,شعيب بريش (4),grid,24.8569,46.8604,grid (1.5 km),,2,0,0,2,0
+ruh-c028040,Riyadh,شعيب بريش (5),grid,24.8555,46.8663,grid (1.5 km),,1,0,0,1,0
+ruh-c029020,Riyadh,029020,grid,24.8685,46.5788,grid (1.5 km),,2,1,0,1,69.1
+ruh-c029021,Riyadh,029021,grid,24.8639,46.5909,grid (1.5 km),,17,2,3,12,315.1
+ruh-c029022,Riyadh,029022,grid,24.8661,46.6092,grid (1.5 km),,2,0,1,1,60.8
+ruh-c029023,Riyadh,029023,grid,24.8677,46.6189,grid (1.5 km),,13,0,4,9,240.4
+ruh-c029024,Riyadh,029024,grid,24.8684,46.6415,grid (1.5 km),,32,2,11,19,792.8
+ruh-c029025,Riyadh,029025,grid,24.8655,46.646,grid (1.5 km),,18,3,7,8,652.5
+ruh-c029026,Riyadh,029026,grid,24.8665,46.6592,grid (1.5 km),,1,0,0,1,0
+ruh-c029028,Riyadh,029028,grid,24.8686,46.6979,grid (1.5 km),,2,0,0,2,0
+ruh-c029029,Riyadh,029029,grid,24.8672,46.7128,grid (1.5 km),,7,1,1,5,122.7
+ruh-c029030,Riyadh,029030,grid,24.8625,46.7246,grid (1.5 km),,4,0,3,1,185.9
+ruh-c029031,Riyadh,029031,grid,24.8697,46.7334,grid (1.5 km),,1,0,0,1,0
+ruh-c029033,Riyadh,029033,grid,24.8623,46.7638,grid (1.5 km),,1,0,0,1,0
+ruh-c029034,Riyadh,Al Butayn (7),grid,24.8615,46.7874,grid (1.5 km),,1,0,0,1,0
+ruh-c029035,Riyadh,Al Butayn (8),grid,24.8663,46.8004,grid (1.5 km),,14,2,3,9,316.1
+ruh-c029036,Riyadh,Al Butayn (9),grid,24.8676,46.8134,grid (1.5 km),,2,0,0,2,0
+ruh-c029037,Riyadh,Al Butayn (10),grid,24.8676,46.8281,grid (1.5 km),,6,0,1,5,61
+ruh-c029038,Riyadh,شعيب بريش (6),grid,24.8642,46.8406,grid (1.5 km),,4,0,0,4,0
+ruh-c029040,Riyadh,شعيب بريش (7),grid,24.8702,46.8712,grid (1.5 km),,1,0,0,1,0
+ruh-c030019,Riyadh,030019,grid,24.8755,46.5607,grid (1.5 km),,1,0,1,0,58.6
+ruh-c030020,Riyadh,Al `Arid,grid,24.8798,46.5815,grid (1.5 km),,1,0,0,1,0
+ruh-c030021,Riyadh,Al `Arid (2),grid,24.8765,46.5924,grid (1.5 km),,12,1,1,10,146.9
+ruh-c030022,Riyadh,Al `Arid (3),grid,24.8825,46.6095,grid (1.5 km),,10,0,3,7,174.3
+ruh-c030023,Riyadh,Al `Arid (4),grid,24.8781,46.6168,grid (1.5 km),,5,0,0,5,0
+ruh-c030024,Riyadh,030024,grid,24.8769,46.6365,grid (1.5 km),,7,1,1,5,149.2
+ruh-c030025,Riyadh,030025,grid,24.8753,46.6508,grid (1.5 km),,2,0,1,1,56.9
+ruh-c030026,Riyadh,030026,grid,24.8783,46.6615,grid (1.5 km),,1,0,0,1,0
+ruh-c030027,Riyadh,030027,grid,24.8775,46.6867,grid (1.5 km),,1,0,0,1,0
+ruh-c030029,Riyadh,030029,grid,24.8824,46.7155,grid (1.5 km),,1,0,0,1,0
+ruh-c030030,Riyadh,030030,grid,24.8786,46.7219,grid (1.5 km),,2,0,0,2,0
+ruh-c030035,Riyadh,030035,grid,24.8836,46.8041,grid (1.5 km),,3,1,2,0,197.7
+ruh-c030036,Riyadh,Al Butayn (11),grid,24.8751,46.8136,grid (1.5 km),,1,0,0,1,0
+ruh-c030040,Riyadh,030040,grid,24.8809,46.8716,grid (1.5 km),,2,0,0,2,0
+ruh-c031011,Riyadh,Al Jubaylah,grid,24.8958,46.4429,grid (1.5 km),,3,0,0,3,0
+ruh-c031021,Riyadh,Al `Arid (5),grid,24.8954,46.595,grid (1.5 km),,1,0,0,1,0
+ruh-c031022,Riyadh,Al `Arid (6),grid,24.8921,46.6055,grid (1.5 km),,9,0,3,6,169.6
+ruh-c031023,Riyadh,Al `Arid (7),grid,24.8918,46.6188,grid (1.5 km),,6,0,2,4,114.3
+ruh-c031025,Riyadh,Murcia 2,grid,24.9006,46.6503,grid (1.5 km),,1,0,0,1,0
+ruh-c031028,Riyadh,031028,grid,24.8891,46.6957,grid (1.5 km),,50,14,16,20,2001.9
+ruh-c031029,Riyadh,031029,grid,24.8881,46.7139,grid (1.5 km),,1,0,0,1,0
+ruh-c031031,Riyadh,031031,grid,24.8889,46.7342,grid (1.5 km),,2,0,1,1,54.8
+ruh-c031042,Riyadh,Al Wisam,grid,24.8966,46.9076,grid (1.5 km),,20,1,9,10,593.2
+ruh-c031043,Riyadh,Al Wisam (2),grid,24.889,46.9161,grid (1.5 km),,1,0,0,1,0
+ruh-c032013,Riyadh,Al Jubaylah (2),grid,24.9082,46.4678,grid (1.5 km),,1,0,1,0,53.1
+ruh-c032020,Riyadh,032020,grid,24.9024,46.5761,grid (1.5 km),,1,0,0,1,0
+ruh-c032023,Riyadh,Al `Arid (8),grid,24.9099,46.6191,grid (1.5 km),,1,0,0,1,0
+ruh-c032024,Riyadh,Murcia 2 (2),grid,24.9138,46.6305,grid (1.5 km),,1,0,0,1,0
+ruh-c032029,Riyadh,032029,grid,24.9018,46.7083,grid (1.5 km),,1,0,0,1,0
+ruh-c032033,Riyadh,032033,grid,24.911,46.7767,grid (1.5 km),,1,0,0,1,0
+ruh-c032043,Riyadh,Al Wisam (3),grid,24.9028,46.9159,grid (1.5 km),,2,0,0,2,0
+ruh-c032044,Riyadh,As Sahab,grid,24.9099,46.9282,grid (1.5 km),,8,2,1,5,225
+ruh-c033011,Riyadh,Al Jubaylah (3),grid,24.9204,46.4403,grid (1.5 km),,1,0,0,1,0
+ruh-c033019,Riyadh,033019,grid,24.9228,46.566,grid (1.5 km),,2,0,0,2,0
+ruh-c033022,Riyadh,Al `Arid (9),grid,24.9145,46.6129,grid (1.5 km),,2,0,1,1,59.5
+ruh-c033029,Riyadh,033029,grid,24.9236,46.7132,grid (1.5 km),,5,0,2,3,107.3
+ruh-c033030,Riyadh,033030,grid,24.9231,46.7218,grid (1.5 km),,1,0,1,0,65.9
+ruh-c033035,Riyadh,033035,grid,24.9206,46.8027,grid (1.5 km),,2,0,1,1,54.1
+ruh-c033037,Riyadh,033037,grid,24.9245,46.8257,grid (1.5 km),,1,0,0,1,0
+ruh-c033044,Riyadh,As Sahab (2),grid,24.9192,46.9401,grid (1.5 km),,1,0,1,0,56.9
+ruh-c033045,Riyadh,As Sahab (3),grid,24.9195,46.9407,grid (1.5 km),,2,0,0,2,0
+ruh-c034011,Riyadh,Al Jubaylah (4),grid,24.9351,46.4429,grid (1.5 km),,1,0,0,1,0
+ruh-c034019,Riyadh,034019,grid,24.9408,46.557,grid (1.5 km),,1,0,1,0,56.8
+ruh-c034021,Riyadh,034021,grid,24.9286,46.59,grid (1.5 km),,1,0,0,1,0
+ruh-c034027,Riyadh,034027,grid,24.9317,46.6815,grid (1.5 km),,1,0,0,1,0
+ruh-c034028,Riyadh,034028,grid,24.9331,46.7004,grid (1.5 km),,1,0,0,1,0
+ruh-c034029,Riyadh,034029,grid,24.9333,46.7145,grid (1.5 km),,6,1,2,3,198.1
+ruh-c034030,Riyadh,034030,grid,24.9371,46.7312,grid (1.5 km),,1,0,0,1,0
+ruh-c034033,Riyadh,034033,grid,24.9395,46.7649,grid (1.5 km),,1,0,1,0,57.5
+ruh-c035019,Riyadh,035019,grid,24.9413,46.5565,grid (1.5 km),,1,0,1,0,65
+ruh-c035020,Riyadh,035020,grid,24.9434,46.5818,grid (1.5 km),,1,0,0,1,0
+ruh-c035029,Riyadh,035029,grid,24.9423,46.7121,grid (1.5 km),,19,2,8,9,620.8
+shj-c000019,Sharjah,Qatah,grid,25.2057,55.6543,grid (1.5 km),,1,0,0,1,0
+shj-c001017,Sharjah,Al Seyouh Suburb,grid,25.2227,55.6144,grid (1.5 km),,4,0,1,3,56.2
+shj-c003014,Sharjah,Al Badaia,grid,25.2555,55.5726,grid (1.5 km),,3,0,1,2,61.2
+shj-c006000,Sharjah,Al Nahda,grid,25.2984,55.3695,grid (1.5 km),,25,1,3,21,254.2
+shj-c006001,Sharjah,Al Nahda (2),grid,25.2979,55.3733,grid (1.5 km),,46,0,4,42,215.4
+shj-c006003,Sharjah,Al Qusais Ind 4,grid,25.2973,55.4099,grid (1.5 km),,3,0,0,3,0
+shj-c006004,Sharjah,Muhaisanah 5,grid,25.2901,55.4304,grid (1.5 km),,1,0,0,1,0
+shj-c006005,Sharjah,Muhaisanah 5 (2),grid,25.2955,55.4389,grid (1.5 km),,7,1,1,5,130
+shj-c006006,Sharjah,الجادة,grid,25.2934,55.4603,grid (1.5 km),,1,0,0,1,0
+shj-c006008,Sharjah,Muwailih,grid,25.2965,55.4895,grid (1.5 km),,2,1,1,0,142.9
+shj-c006018,Sharjah,006018,grid,25.2989,55.6264,grid (1.5 km),,1,0,0,1,0
+shj-c007000,Sharjah,Al Nahda (3),grid,25.3042,55.3688,grid (1.5 km),,29,1,5,23,365
+shj-c007001,Sharjah,Al Nahda (4),grid,25.3043,55.377,grid (1.5 km),,86,3,3,80,412.4
+shj-c007002,Sharjah,Al Qusais Ind 3,grid,25.3042,55.3932,grid (1.5 km),,4,0,0,4,0
+shj-c007003,Sharjah,Al Qusais Ind 4 (2),grid,25.3067,55.41,grid (1.5 km),,9,0,0,9,0
+shj-c007004,Sharjah,Al Qusais Ind 5,grid,25.3099,55.4212,grid (1.5 km),,4,0,0,4,0
+shj-c007005,Sharjah,Muhaisanah 5 (3),grid,25.3019,55.4423,grid (1.5 km),,6,0,2,4,110
+shj-c007006,Sharjah,الجادة (2),grid,25.3095,55.4554,grid (1.5 km),,14,1,4,9,315.1
+shj-c007007,Sharjah,الجادة (3),grid,25.3061,55.4673,grid (1.5 km),,7,3,2,2,340
+shj-c008000,Sharjah,Al Khan,grid,25.3198,55.3632,grid (1.5 km),,1,0,0,1,0
+shj-c008001,Sharjah,Al Khan (2),grid,25.321,55.3807,grid (1.5 km),,85,2,4,79,385.9
+shj-c008002,Sharjah,Al Majaz,grid,25.3234,55.3894,grid (1.5 km),,25,2,3,20,332.1
+shj-c008003,Sharjah,Al Majaz (2),grid,25.3197,55.4107,grid (1.5 km),,8,0,0,8,0
+shj-c008004,Sharjah,Mughaidir,grid,25.3197,55.4257,grid (1.5 km),,5,0,0,5,0
+shj-c008005,Sharjah,Mughaidir (2),grid,25.3252,55.433,grid (1.5 km),,1,0,0,1,0
+shj-c008006,Sharjah,الجادة (4),grid,25.3169,55.4553,grid (1.5 km),,14,0,1,13,56.2
+shj-c008007,Sharjah,الجادة (5),grid,25.3179,55.4736,grid (1.5 km),,5,1,1,3,131.2
+shj-c008008,Sharjah,الجادة (6),grid,25.3194,55.482,grid (1.5 km),,1,0,0,1,0
+shj-c008010,Sharjah,Sharjah International Airport,grid,25.321,55.516,grid (1.5 km),,6,0,5,1,281.9
+shj-c008011,Sharjah,Sharjah International Airport (2),grid,25.3216,55.5215,grid (1.5 km),,12,0,1,11,56.2
+shj-c009000,Sharjah,Al Khalidiyah,grid,25.3323,55.3651,grid (1.5 km),,15,0,0,15,0
+shj-c009001,Sharjah,Al Khalidiyah (2),grid,25.3328,55.3754,grid (1.5 km),,39,2,1,36,207.1
+shj-c009002,Sharjah,Al Majaz (3),grid,25.3348,55.3926,grid (1.5 km),,116,3,6,107,596.4
+shj-c009003,Sharjah,Halwan,grid,25.3325,55.4118,grid (1.5 km),,5,0,0,5,0
+shj-c009004,Sharjah,Halwan (2),grid,25.3348,55.4249,grid (1.5 km),,12,1,0,11,83.3
+shj-c009006,Sharjah,Mughaidir (3),grid,25.3296,55.45,grid (1.5 km),,1,0,0,1,0
+shj-c009007,Sharjah,Mughaidir (4),grid,25.328,55.4619,grid (1.5 km),,1,0,0,1,0
+shj-c009016,Sharjah,Al Rahmaniya,grid,25.33,55.6019,grid (1.5 km),,4,1,0,3,68.8
+shj-c009017,Sharjah,Al Saja'a Industrial,grid,25.3319,55.6242,grid (1.5 km),,1,0,0,1,0
+shj-c010000,Sharjah,Al Layyah,grid,25.3471,55.3686,grid (1.5 km),,1,0,0,1,0
+shj-c010001,Sharjah,Al Soor,grid,25.3463,55.3848,grid (1.5 km),,20,1,0,19,70.8
+shj-c010002,Sharjah,Al Qasimia,grid,25.3466,55.395,grid (1.5 km),,138,0,3,135,171.6
+shj-c010003,Sharjah,Al Qasimia (2),grid,25.3482,55.4049,grid (1.5 km),,39,1,1,37,126.2
+shj-c010004,Sharjah,Halwan (3),grid,25.3428,55.4243,grid (1.5 km),,7,3,1,3,300.3
+shj-c010005,Sharjah,Halwan (4),grid,25.3484,55.4349,grid (1.5 km),,5,0,1,4,54.2
+shj-c010006,Sharjah,Wasit,grid,25.352,55.4519,grid (1.5 km),,4,0,1,3,56.2
+shj-c010007,Sharjah,Wasit (2),grid,25.3475,55.4692,grid (1.5 km),,2,0,0,2,0
+shj-c010017,Sharjah,010017,grid,25.3481,55.6223,grid (1.5 km),,1,0,0,1,0
+shj-c010018,Sharjah,010018,grid,25.3496,55.6319,grid (1.5 km),,1,0,0,1,0
+shj-c011001,Sharjah,Al Jubail,grid,25.3561,55.3833,grid (1.5 km),,26,1,2,23,197.9
+shj-c011002,Sharjah,Al Gharb,grid,25.3586,55.3917,grid (1.5 km),,81,1,2,78,190.5
+shj-c011003,Sharjah,Al Sharq,grid,25.36,55.406,grid (1.5 km),,17,0,2,15,112.4
+shj-c011004,Sharjah,Halwan (5),grid,25.3556,55.4242,grid (1.5 km),,1,1,0,0,79.2
+shj-c011005,Sharjah,Wasit (3),grid,25.3569,55.4457,grid (1.5 km),,1,0,0,1,0
+shj-c011006,Sharjah,Al Riqqa,grid,25.3666,55.4497,grid (1.5 km),,1,0,0,1,0
+shj-c011007,Sharjah,Wasit (4),grid,25.3618,55.4719,grid (1.5 km),,1,0,0,1,0
+shj-c011017,Sharjah,Al Zubair,grid,25.3611,55.6236,grid (1.5 km),,1,0,0,1,0
+shj-c012002,Sharjah,Al Sharq (2),grid,25.3708,55.3972,grid (1.5 km),,14,1,1,12,133.4
+shj-c012003,Sharjah,Al Sharq (3),grid,25.3717,55.4064,grid (1.5 km),,16,0,0,16,0
+shj-c012004,Sharjah,Al Riqqa (2),grid,25.3731,55.4281,grid (1.5 km),,3,0,0,3,0
+shj-c012006,Sharjah,Al Riqqa (3),grid,25.3694,55.4507,grid (1.5 km),,1,0,0,1,0
+shj-c012016,Sharjah,Al Helio,grid,25.3768,55.6012,grid (1.5 km),,1,0,0,1,0
+shj-c013002,Sharjah,Al Seef,grid,25.3824,55.4015,grid (1.5 km),,4,0,4,0,250
+shj-c013003,Sharjah,Al Seef (2),grid,25.3844,55.4075,grid (1.5 km),,16,1,5,10,342.9
+shj-c013004,Sharjah,Al Heera,grid,25.3905,55.423,grid (1.5 km),,16,0,1,15,56.2
+shj-c013005,Sharjah,Al Nuaimia,grid,25.3853,55.4411,grid (1.5 km),,1,0,0,1,0
+shj-c013006,Sharjah,Al Nuaimia (2),grid,25.3819,55.447,grid (1.5 km),,1,0,0,1,0

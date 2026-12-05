@@ -1,0 +1,4986 @@
+{
+ "BTM, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "park",
+   "boundingbox": [
+    "12.9110435",
+    "12.9115332",
+    "77.6039147",
+    "77.6052181"
+   ],
+   "category": "leisure",
+   "display_name": "BTM, BTM Layout 2nd Stage, Viswamanava Kuvempu Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9112758",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6045654",
+   "name": "BTM",
+   "osm_id": 125860879,
+   "osm_type": "way",
+   "place_id": 252326062,
+   "place_rank": 24,
+   "type": "park"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.8940008",
+    "12.9340008",
+    "77.5902821",
+    "77.6302821"
+   ],
+   "category": "place",
+   "display_name": "BTM Layout, Viswamanava Kuvempu Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560076, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9140008",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6102821",
+   "name": "BTM Layout",
+   "osm_id": 447032046,
+   "osm_type": "node",
+   "place_id": 252546615,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9090004",
+    "12.9290004",
+    "77.6012906",
+    "77.6212906"
+   ],
+   "category": "place",
+   "display_name": "BTM Layout 1st Stage, New Tavarekere, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560029, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9190004",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6112906",
+   "name": "BTM Layout 1st Stage",
+   "osm_id": 2941483809,
+   "osm_type": "node",
+   "place_id": 249658283,
+   "place_rank": 20,
+   "type": "quarter"
+  }
+ ],
+ "Banashankari, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9078196",
+    "12.9478196",
+    "77.5366210",
+    "77.5766210"
+   ],
+   "category": "place",
+   "display_name": "Banashankari, Kathriguppe, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560050, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9278196",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5566210",
+   "name": "Banashankari",
+   "osm_id": 12816045429,
+   "osm_type": "node",
+   "place_id": 252800358,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9151686",
+    "12.9152686",
+    "77.5735705",
+    "77.5736705"
+   ],
+   "category": "railway",
+   "display_name": "Banashankari, Kanakapura Road, Shakambari Nagar, Shakambarinagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9152186",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5736205",
+   "name": "Banashankari",
+   "osm_id": 1070314237,
+   "osm_type": "node",
+   "place_id": 253221637,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9176880",
+    "12.9177880",
+    "77.5740495",
+    "77.5741495"
+   ],
+   "category": "highway",
+   "display_name": "Banashankari, Marenahalli Road, Pattabhirama Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560070, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9177380",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5740995",
+   "name": "Banashankari",
+   "osm_id": 14098502906,
+   "osm_type": "node",
+   "place_id": 425043913,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Banaswadi, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0058152",
+    "13.0234719",
+    "77.6448369",
+    "77.6623278"
+   ],
+   "category": "boundary",
+   "display_name": "Banaswadi, Bengaluru North City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.3583819294050449,
+   "lat": "13.0141618",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6518539",
+   "name": "Banaswadi",
+   "osm_id": 19883482,
+   "osm_type": "relation",
+   "place_id": 253089138,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0008357",
+    "13.0108357",
+    "77.6231321",
+    "77.6331321"
+   ],
+   "category": "railway",
+   "display_name": "Banaswadi, Banaswadi Railway Station Road, Vivekananda Nagar, Lingarajapuram, Maruthi Seva Nagara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560033, India",
+   "importance": 0.3466613603637845,
+   "lat": "13.0058357",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6281321",
+   "name": "Banaswadi",
+   "osm_id": 443807288,
+   "osm_type": "node",
+   "place_id": 253413570,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.0061008",
+    "13.0068668",
+    "77.6267381",
+    "77.6285076"
+   ],
+   "category": "landuse",
+   "display_name": "Banaswadi, Kammanahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0064598",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6276843",
+   "name": "Banaswadi",
+   "osm_id": 1573699472,
+   "osm_type": "way",
+   "place_id": 431142012,
+   "place_rank": 24,
+   "type": "construction"
+  }
+ ],
+ "Bannerghatta Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9421532",
+    "12.9431523",
+    "77.6025929",
+    "77.6028379"
+   ],
+   "category": "highway",
+   "display_name": "Bannerghatta Road, Eramma Layout, Adugodi, Someshwara Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9426506",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6027253",
+   "name": "Bannerghatta Road",
+   "osm_id": 1165599556,
+   "osm_type": "way",
+   "place_id": 252438921,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9421162",
+    "12.9429440",
+    "77.6026972",
+    "77.6028836"
+   ],
+   "category": "highway",
+   "display_name": "Bannerghatta Road, Lakkasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9425312",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6027848",
+   "name": "Bannerghatta Road",
+   "osm_id": 1528051387,
+   "osm_type": "way",
+   "place_id": 420136877,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9464648",
+    "12.9471991",
+    "77.6024026",
+    "77.6024662"
+   ],
+   "category": "highway",
+   "display_name": "Bannerghatta Road, Eramma Layout, Adugodi, Someshwara Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560027, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9468316",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6024304",
+   "name": "Bannerghatta Road",
+   "osm_id": 1375664185,
+   "osm_type": "way",
+   "place_id": 252077127,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "Basavanagudi, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9217261",
+    "12.9617261",
+    "77.5555021",
+    "77.5955021"
+   ],
+   "category": "place",
+   "display_name": "Basavanagudi, Sunkenahalli, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9417261",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5755021",
+   "name": "Basavanagudi",
+   "osm_id": 429937956,
+   "osm_type": "node",
+   "place_id": 251001046,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9406186",
+    "12.9407186",
+    "77.5750639",
+    "77.5751639"
+   ],
+   "category": "highway",
+   "display_name": "Gunasheela Hospital, Krishna Rao Park, Kanakapura Road, Yediyuru, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9406686",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5751139",
+   "name": "Gunasheela Hospital, Krishna Rao Park",
+   "osm_id": 2393706648,
+   "osm_type": "node",
+   "place_id": 250553702,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Basaveshwara Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9912070",
+    "12.9913070",
+    "77.5383596",
+    "77.5384596"
+   ],
+   "category": "amenity",
+   "display_name": "Karnataka Bank Money Plant, Siddhaiah Puranik Road, Sharada Colony, Basaveshwara Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9912570",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5384096",
+   "name": "Karnataka Bank Money Plant",
+   "osm_id": 2027517361,
+   "osm_type": "node",
+   "place_id": 252023562,
+   "place_rank": 30,
+   "type": "atm"
+  },
+  {
+   "addresstype": "shop",
+   "boundingbox": [
+    "12.9931736",
+    "12.9932736",
+    "77.5391079",
+    "77.5392079"
+   ],
+   "category": "shop",
+   "display_name": "Kalasangam, Siddhaiah Puranik Road, Sharada Colony, Basaveshwara Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9932236",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5391579",
+   "name": "Kalasangam",
+   "osm_id": 2505742902,
+   "osm_type": "node",
+   "place_id": 253148595,
+   "place_rank": 30,
+   "type": "clothes"
+  },
+  {
+   "addresstype": "shop",
+   "boundingbox": [
+    "12.9933329",
+    "12.9934329",
+    "77.5388967",
+    "77.5389967"
+   ],
+   "category": "shop",
+   "display_name": "The Planet Fashion, Siddhaiah Puranik Road, Kirloskar Colony, Basaveshwaranagar, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9933829",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5389467",
+   "name": "The Planet Fashion",
+   "osm_id": 2504573699,
+   "osm_type": "node",
+   "place_id": 251808251,
+   "place_rank": 30,
+   "type": "clothes"
+  }
+ ],
+ "Bellandur, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9225853",
+    "12.9414258",
+    "77.6677817",
+    "77.6904750"
+   ],
+   "category": "boundary",
+   "display_name": "Bellandur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9320495",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6842915",
+   "name": "Bellandur",
+   "osm_id": 19884585,
+   "osm_type": "relation",
+   "place_id": 252925405,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "12.9362257",
+    "12.9380684",
+    "77.7066575",
+    "77.7069661"
+   ],
+   "category": "landuse",
+   "display_name": "Bellandur, Panathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9371471",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7068118",
+   "name": "Bellandur",
+   "osm_id": 1573762904,
+   "osm_type": "way",
+   "place_id": 431719995,
+   "place_rank": 24,
+   "type": "construction"
+  },
+  {
+   "addresstype": "lake",
+   "boundingbox": [
+    "12.9278660",
+    "12.9445961",
+    "77.6430676",
+    "77.6799066"
+   ],
+   "category": "water",
+   "display_name": "Bellandur Lake, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.4294069168155019,
+   "lat": "12.9371445",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6720227",
+   "name": "Bellandur Lake",
+   "osm_id": 19751547,
+   "osm_type": "relation",
+   "place_id": 252076040,
+   "place_rank": 20,
+   "type": "lake"
+  }
+ ],
+ "Bommanahalli, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.8963290",
+    "12.9105698",
+    "77.6195324",
+    "77.6311381"
+   ],
+   "category": "boundary",
+   "display_name": "Bommanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9034581",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6230028",
+   "name": "Bommanahalli",
+   "osm_id": 19883267,
+   "osm_type": "relation",
+   "place_id": 252592888,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.8989453",
+    "12.9189453",
+    "77.6139038",
+    "77.6339038"
+   ],
+   "category": "place",
+   "display_name": "Bommanahalli, Kodi Chikkanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9089453",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6239038",
+   "name": "Bommanahalli",
+   "osm_id": 447032045,
+   "osm_type": "node",
+   "place_id": 249158604,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9048120",
+    "12.9049120",
+    "77.6300151",
+    "77.6301151"
+   ],
+   "category": "highway",
+   "display_name": "Bommanahalli, Service Road, Hongasandra, Bommanahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9048620",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6300651",
+   "name": "Bommanahalli",
+   "osm_id": 1471687832,
+   "osm_type": "node",
+   "place_id": 250681426,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Brigade Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9684742",
+    "12.9713033",
+    "77.6062418",
+    "77.6069998"
+   ],
+   "category": "highway",
+   "display_name": "Brigade Road, Arab Lines, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9698993",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6065710",
+   "name": "Brigade Road",
+   "osm_id": 23029284,
+   "osm_type": "way",
+   "place_id": 252655836,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "Brookefield, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9552094",
+    "12.9752094",
+    "77.7079360",
+    "77.7279360"
+   ],
+   "category": "place",
+   "display_name": "Brookefield, Priyadarshini Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9652094",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7179360",
+   "name": "Brookefield",
+   "osm_id": 378717492,
+   "osm_type": "node",
+   "place_id": 253245425,
+   "place_rank": 20,
+   "type": "quarter"
+  }
+ ],
+ "CV Raman Nagar, Bangalore": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9849487",
+    "12.9852486",
+    "77.6629763",
+    "77.6632584"
+   ],
+   "category": "amenity",
+   "display_name": "DRDO Shopping complex / CV Raman Nagar PO, SH3 Approach Road, DRDO Phase 1, C V Raman Nagar, Nagavarapalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9850987",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6631173",
+   "name": "DRDO Shopping complex / CV Raman Nagar PO",
+   "osm_id": 346775300,
+   "osm_type": "way",
+   "place_id": 250523182,
+   "place_rank": 30,
+   "type": "post_office"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9855009",
+    "12.9856009",
+    "77.6680220",
+    "77.6681220"
+   ],
+   "category": "amenity",
+   "display_name": "HDFC Bank, Kaggadasapura Main Road, Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9855509",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6680720",
+   "name": "HDFC Bank",
+   "osm_id": 4686183789,
+   "osm_type": "node",
+   "place_id": 250523330,
+   "place_rank": 30,
+   "type": "bank"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9854392",
+    "12.9855392",
+    "77.6679309",
+    "77.6680309"
+   ],
+   "category": "amenity",
+   "display_name": "ICICI Bank, Kaggadasapura Main Road, Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9854892",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6679809",
+   "name": "ICICI Bank",
+   "osm_id": 4686864295,
+   "osm_type": "node",
+   "place_id": 250526350,
+   "place_rank": 30,
+   "type": "bank"
+  }
+ ],
+ "CV Raman Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9849487",
+    "12.9852486",
+    "77.6629763",
+    "77.6632584"
+   ],
+   "category": "amenity",
+   "display_name": "DRDO Shopping complex / CV Raman Nagar PO, SH3 Approach Road, DRDO Phase 1, C V Raman Nagar, Nagavarapalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9850987",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6631173",
+   "name": "DRDO Shopping complex / CV Raman Nagar PO",
+   "osm_id": 346775300,
+   "osm_type": "way",
+   "place_id": 250523182,
+   "place_rank": 30,
+   "type": "post_office"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9855009",
+    "12.9856009",
+    "77.6680220",
+    "77.6681220"
+   ],
+   "category": "amenity",
+   "display_name": "HDFC Bank, Kaggadasapura Main Road, Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9855509",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6680720",
+   "name": "HDFC Bank",
+   "osm_id": 4686183789,
+   "osm_type": "node",
+   "place_id": 250523330,
+   "place_rank": 30,
+   "type": "bank"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9854392",
+    "12.9855392",
+    "77.6679309",
+    "77.6680309"
+   ],
+   "category": "amenity",
+   "display_name": "ICICI Bank, Kaggadasapura Main Road, Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9854892",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6679809",
+   "name": "ICICI Bank",
+   "osm_id": 4686864295,
+   "osm_type": "node",
+   "place_id": 250526350,
+   "place_rank": 30,
+   "type": "bank"
+  }
+ ],
+ "Central Bangalore, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "building",
+   "boundingbox": [
+    "12.9728376",
+    "12.9731799",
+    "77.5802343",
+    "77.5807079"
+   ],
+   "category": "building",
+   "display_name": "State Bank of India, Kempegowda Road, Balepet, Chikkapete, Chickpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+   "importance": 0.3876315200642101,
+   "lat": "12.9730088",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5804711",
+   "name": "State Bank of India",
+   "osm_id": 372986141,
+   "osm_type": "way",
+   "place_id": 253284533,
+   "place_rank": 30,
+   "type": "bank"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "12.9824026",
+    "12.9840167",
+    "77.5635287",
+    "77.5648981"
+   ],
+   "category": "landuse",
+   "display_name": "Reshme Bhavan (u/c), Okalipuram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9831877",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5643007",
+   "name": "Reshme Bhavan (u/c)",
+   "osm_id": 1482106795,
+   "osm_type": "way",
+   "place_id": 252810817,
+   "place_rank": 24,
+   "type": "construction"
+  },
+  {
+   "addresstype": "industrial",
+   "boundingbox": [
+    "12.9823552",
+    "12.9837381",
+    "77.5924130",
+    "77.5939538"
+   ],
+   "category": "landuse",
+   "display_name": "All India Radio, Bengaluru, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9830691",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5931824",
+   "name": "All India Radio, Bengaluru",
+   "osm_id": 396853229,
+   "osm_type": "way",
+   "place_id": 253285624,
+   "place_rank": 24,
+   "type": "industrial"
+  }
+ ],
+ "Church Street, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "unclassified",
+   "boundingbox": [
+    "12.9743274",
+    "12.9755262",
+    "77.6027863",
+    "77.6077326"
+   ],
+   "category": "highway",
+   "display_name": "Church Street, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9749116",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6052558",
+   "name": "Church Street",
+   "osm_id": 48166762,
+   "osm_type": "way",
+   "place_id": 252330738,
+   "place_rank": 26,
+   "type": "unclassified"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9733221",
+    "12.9760655",
+    "77.6523100",
+    "77.6527992"
+   ],
+   "category": "highway",
+   "display_name": "Church Street, New Thippasandra, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9746938",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6525547",
+   "name": "Church Street",
+   "osm_id": 98192938,
+   "osm_type": "way",
+   "place_id": 252274029,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "unclassified",
+   "boundingbox": [
+    "12.9755790",
+    "12.9757991",
+    "77.6016681",
+    "77.6025567"
+   ],
+   "category": "highway",
+   "display_name": "Church Street, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9756865",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6021118",
+   "name": "Church Street",
+   "osm_id": 1049316087,
+   "osm_type": "way",
+   "place_id": 252418354,
+   "place_rank": 26,
+   "type": "unclassified"
+  }
+ ],
+ "City Market, Bangalore": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9651315",
+    "12.9662824",
+    "77.5756734",
+    "77.5768574"
+   ],
+   "category": "amenity",
+   "display_name": "City Market, ಸೇತುರಾವ ರಸ್ತೆ, K.R Market, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9657070",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5762654",
+   "name": "City Market",
+   "osm_id": 23494413,
+   "osm_type": "way",
+   "place_id": 252160989,
+   "place_rank": 30,
+   "type": "marketplace"
+  }
+ ],
+ "City Market, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9651315",
+    "12.9662824",
+    "77.5756734",
+    "77.5768574"
+   ],
+   "category": "amenity",
+   "display_name": "City Market, ಸೇತುರಾವ ರಸ್ತೆ, K.R Market, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560002, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9657070",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5762654",
+   "name": "City Market",
+   "osm_id": 23494413,
+   "osm_type": "way",
+   "place_id": 252462646,
+   "place_rank": 30,
+   "type": "marketplace"
+  }
+ ],
+ "Commercial Street, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "unclassified",
+   "boundingbox": [
+    "12.9815371",
+    "12.9829181",
+    "77.6062389",
+    "77.6102719"
+   ],
+   "category": "highway",
+   "display_name": "Commercial Street, Commercial Street Shopping Area, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9822157",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6082513",
+   "name": "Commercial Street",
+   "osm_id": 143240402,
+   "osm_type": "way",
+   "place_id": 252514109,
+   "place_rank": 26,
+   "type": "unclassified"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9804653",
+    "12.9805653",
+    "77.6097618",
+    "77.6098618"
+   ],
+   "category": "highway",
+   "display_name": "Commercial Street, Kamaraj Road, Commercial Street Market, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9805153",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6098118",
+   "name": "Commercial Street",
+   "osm_id": 7108562603,
+   "osm_type": "node",
+   "place_id": 252386045,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Cunningham Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9871321",
+    "12.9896577",
+    "77.5928227",
+    "77.5949282"
+   ],
+   "category": "highway",
+   "display_name": "Cunningham Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+   "importance": 0.09078915819201436,
+   "lat": "12.9884215",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5939051",
+   "name": "Cunningham Road",
+   "osm_id": 1158656974,
+   "osm_type": "way",
+   "place_id": 253014348,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9896577",
+    "12.9904658",
+    "77.5886072",
+    "77.5928227"
+   ],
+   "category": "highway",
+   "display_name": "Cunningham Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+   "importance": 0.09078915819201436,
+   "lat": "12.9904340",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5908272",
+   "name": "Cunningham Road",
+   "osm_id": 36912471,
+   "osm_type": "way",
+   "place_id": 253153049,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9904658",
+    "12.9909861",
+    "77.5863173",
+    "77.5886072"
+   ],
+   "category": "highway",
+   "display_name": "Cunningham Road, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+   "importance": 0.09078915819201436,
+   "lat": "12.9907797",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5874757",
+   "name": "Cunningham Road",
+   "osm_id": 143364227,
+   "osm_type": "way",
+   "place_id": 253154284,
+   "place_rank": 26,
+   "type": "tertiary"
+  }
+ ],
+ "Domlur, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9524669",
+    "12.9724669",
+    "77.6281958",
+    "77.6481958"
+   ],
+   "category": "place",
+   "display_name": "Domlur, Domluru, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560071, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9624669",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6381958",
+   "name": "Domlur",
+   "osm_id": 347261886,
+   "osm_type": "node",
+   "place_id": 253279338,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9610794",
+    "12.9611794",
+    "77.6368918",
+    "77.6369918"
+   ],
+   "category": "highway",
+   "display_name": "Domlur, HAL Old Airport Road, Domlur Village, Domlur, Domluru, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560071, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9611294",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6369418",
+   "name": "Domlur",
+   "osm_id": 13913736294,
+   "osm_type": "node",
+   "place_id": 419268093,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9611161",
+    "12.9612161",
+    "77.6379262",
+    "77.6380262"
+   ],
+   "category": "highway",
+   "display_name": "Domlur (Towards HAL), Domlur Water Tank Road, Domlur 1st Stage, Domlur, Domluru, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560071, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9611661",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6379762",
+   "name": "Domlur (Towards HAL)",
+   "osm_id": 3299039166,
+   "osm_type": "node",
+   "place_id": 253111440,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "East Bangalore, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "office",
+   "boundingbox": [
+    "12.9287096",
+    "12.9288096",
+    "77.6286622",
+    "77.6287622"
+   ],
+   "category": "office",
+   "display_name": "Thoughtworks Technologies (India) Pvt. Ltd., 147/F, ACR Mansion, 8th Main Road, Jakkasandra Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.24782860043147328,
+   "lat": "12.9287596",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6287122",
+   "name": "Thoughtworks Technologies (India) Pvt. Ltd.",
+   "osm_id": 1605300900,
+   "osm_type": "node",
+   "place_id": 252004380,
+   "place_rank": 30,
+   "type": "company"
+  },
+  {
+   "addresstype": "commercial",
+   "boundingbox": [
+    "12.9224646",
+    "12.9294845",
+    "77.6830240",
+    "77.6858376"
+   ],
+   "category": "landuse",
+   "display_name": "Intel, Devarabeesanahalli, Shivanasamudra Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560103, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9259605",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6844746",
+   "name": "Intel",
+   "osm_id": 1558462294,
+   "osm_type": "way",
+   "place_id": 427272438,
+   "place_rank": 24,
+   "type": "commercial"
+  },
+  {
+   "addresstype": "industrial",
+   "boundingbox": [
+    "12.9821089",
+    "12.9848074",
+    "77.7257153",
+    "77.7283204"
+   ],
+   "category": "landuse",
+   "display_name": "Makino India Private Limited, 11, Hoodi, Kaveri Nagara, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560048, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9835039",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7270197",
+   "name": "Makino India Private Limited",
+   "osm_id": 122668452,
+   "osm_type": "way",
+   "place_id": 252964662,
+   "place_rank": 24,
+   "type": "industrial"
+  }
+ ],
+ "Ejipura, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9352450",
+    "12.9552450",
+    "77.6174776",
+    "77.6374776"
+   ],
+   "category": "place",
+   "display_name": "Ejipura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+   "importance": 0.354703308323595,
+   "lat": "12.9452450",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6274776",
+   "name": "Ejipura",
+   "osm_id": 429921855,
+   "osm_type": "node",
+   "place_id": 252454864,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9416647",
+    "12.9516637",
+    "77.6203020",
+    "77.6305669"
+   ],
+   "category": "boundary",
+   "display_name": "Ejipura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9466302",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6261902",
+   "name": "Ejipura",
+   "osm_id": 19883295,
+   "osm_type": "relation",
+   "place_id": 249180736,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Electronic City, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.8482126",
+    "12.8493770",
+    "77.6471775",
+    "77.6504105"
+   ],
+   "category": "landuse",
+   "display_name": "Prime City Apartments, Electronic City, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 0.08004832761120009,
+   "lat": "12.8487599",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6482530",
+   "name": "Prime City Apartments",
+   "osm_id": 287685707,
+   "osm_type": "way",
+   "place_id": 252042125,
+   "place_rank": 24,
+   "type": "residential"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.8567484",
+    "12.8568484",
+    "77.6631879",
+    "77.6632879"
+   ],
+   "category": "railway",
+   "display_name": "Electronic City, Hosur Road, Chikkathoguru, Bengaluru South City Corporation, Electronic City, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.0000762951049326e-05,
+   "lat": "12.8567984",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6632379",
+   "name": "Electronic City",
+   "osm_id": 13046007556,
+   "osm_type": "node",
+   "place_id": 251997227,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "town",
+   "boundingbox": [
+    "12.8036448",
+    "12.8836448",
+    "77.6286835",
+    "77.7086835"
+   ],
+   "category": "place",
+   "display_name": "Electronic City, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 0.37310569550553185,
+   "lat": "12.8436448",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6686835",
+   "name": "Electronic City",
+   "osm_id": 12123440858,
+   "osm_type": "node",
+   "place_id": 251915237,
+   "place_rank": 18,
+   "type": "town"
+  }
+ ],
+ "Frazer Town, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9775851",
+    "13.0175851",
+    "77.5936744",
+    "77.6336744"
+   ],
+   "category": "place",
+   "display_name": "Frazer Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9975851",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6136744",
+   "name": "Frazer Town",
+   "osm_id": 430051517,
+   "osm_type": "node",
+   "place_id": 249730079,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0011311",
+    "13.0012311",
+    "77.6120818",
+    "77.6121818"
+   ],
+   "category": "highway",
+   "display_name": "Frazer Town, Haines Road, Pottery Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0011811",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6121318",
+   "name": "Frazer Town",
+   "osm_id": 7255929465,
+   "osm_type": "node",
+   "place_id": 253211039,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0009156",
+    "13.0010156",
+    "77.6129328",
+    "77.6130328"
+   ],
+   "category": "highway",
+   "display_name": "Frazer Town, MM Road, Lazar Layout, Frazer Town, Pulakeshi Nagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560005, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0009656",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6129828",
+   "name": "Frazer Town",
+   "osm_id": 7106320864,
+   "osm_type": "node",
+   "place_id": 254953923,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "HBR Layout, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0211652",
+    "13.0395111",
+    "77.6200556",
+    "77.6449397"
+   ],
+   "category": "boundary",
+   "display_name": "HBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0319920",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6280789",
+   "name": "HBR Layout",
+   "osm_id": 19883455,
+   "osm_type": "relation",
+   "place_id": 252220082,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0351527",
+    "13.0352527",
+    "77.6282701",
+    "77.6283701"
+   ],
+   "category": "highway",
+   "display_name": "HBR Layout, Service Road, Grace Town, HBR Layout 3rd Block, HBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0352027",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6283201",
+   "name": "HBR Layout",
+   "osm_id": 7216399002,
+   "osm_type": "node",
+   "place_id": 253441689,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0345667",
+    "13.0346667",
+    "77.6288383",
+    "77.6289383"
+   ],
+   "category": "highway",
+   "display_name": "HBR Layout, Outer Ring Road, Telecom Layout 10th Block, HBR Layout 5th Block, Hennur, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0346167",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6288883",
+   "name": "HBR Layout",
+   "osm_id": 7216399000,
+   "osm_type": "node",
+   "place_id": 253577491,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "HSR, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9011320",
+    "12.9262660",
+    "77.6236224",
+    "77.6610760"
+   ],
+   "category": "place",
+   "display_name": "HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560102, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9116225",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6388622",
+   "name": "HSR Layout",
+   "osm_id": 17168010,
+   "osm_type": "relation",
+   "place_id": 252244730,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9021994",
+    "12.9246948",
+    "77.6227426",
+    "77.6501916"
+   ],
+   "category": "boundary",
+   "display_name": "HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9136118",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6347849",
+   "name": "HSR Layout",
+   "osm_id": 19883285,
+   "osm_type": "relation",
+   "place_id": 252520340,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "industrial",
+   "boundingbox": [
+    "12.9197233",
+    "12.9212477",
+    "77.6437052",
+    "77.6449394"
+   ],
+   "category": "landuse",
+   "display_name": "BMTC Depot 25 (HSR Layout), Sector 4, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9204560",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6444991",
+   "name": "BMTC Depot 25 (HSR Layout)",
+   "osm_id": 232239393,
+   "osm_type": "way",
+   "place_id": 252514264,
+   "place_rank": 24,
+   "type": "industrial"
+  }
+ ],
+ "Hebbal, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0280860",
+    "13.0416335",
+    "77.5861820",
+    "77.5982606"
+   ],
+   "category": "boundary",
+   "display_name": "Hebbal, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1570394422394589,
+   "lat": "13.0382184",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5919000",
+   "name": "Hebbal",
+   "osm_id": 19883365,
+   "osm_type": "relation",
+   "place_id": 252346258,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.0412459",
+    "13.0416657",
+    "77.5907647",
+    "77.5926295"
+   ],
+   "category": "landuse",
+   "display_name": "Hebbal, Kempapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0414248",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5918614",
+   "name": "Hebbal",
+   "osm_id": 1573699487,
+   "osm_type": "way",
+   "place_id": 431706951,
+   "place_rank": 24,
+   "type": "construction"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0423824",
+    "13.0424824",
+    "77.5861362",
+    "77.5862362"
+   ],
+   "category": "railway",
+   "display_name": "Hebbal, Outer Ring Road, Central Excise Layout, Bhoopasandra, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560024, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0424324",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5861862",
+   "name": "Hebbal",
+   "osm_id": 430127627,
+   "osm_type": "node",
+   "place_id": 252098304,
+   "place_rank": 30,
+   "type": "stop"
+  }
+ ],
+ "Hennur, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0170770",
+    "13.0570770",
+    "77.6213572",
+    "77.6613572"
+   ],
+   "category": "place",
+   "display_name": "Hennur, HBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0370770",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6413572",
+   "name": "Hennur",
+   "osm_id": 12468364695,
+   "osm_type": "node",
+   "place_id": 252120011,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0308457",
+    "13.0455085",
+    "77.6212086",
+    "77.6414719"
+   ],
+   "category": "boundary",
+   "display_name": "Hennur, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "13.0381482",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6324299",
+   "name": "Hennur",
+   "osm_id": 19883360,
+   "osm_type": "relation",
+   "place_id": 252328138,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.0365014",
+    "13.0379789",
+    "77.6486956",
+    "77.6499247"
+   ],
+   "category": "landuse",
+   "display_name": "Hennur, Chellakere, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0373062",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6492511",
+   "name": "Hennur",
+   "osm_id": 1573762910,
+   "osm_type": "way",
+   "place_id": 431720001,
+   "place_rank": 24,
+   "type": "construction"
+  }
+ ],
+ "Hosur Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.8698659",
+    "12.8890840",
+    "77.6398727",
+    "77.6532651"
+   ],
+   "category": "highway",
+   "display_name": "Hosur Road, Wellington Paradise Layout, Singasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8790739",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6460141",
+   "name": "Hosur Road",
+   "osm_id": 312055529,
+   "osm_type": "way",
+   "place_id": 249207769,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9047195",
+    "12.9071733",
+    "77.6289631",
+    "77.6304618"
+   ],
+   "category": "highway",
+   "display_name": "Hosur Road, Mangamannapalya, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9059457",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6297113",
+   "name": "Hosur Road",
+   "osm_id": 1196514119,
+   "osm_type": "way",
+   "place_id": 249173652,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9615707",
+    "12.9643955",
+    "77.6066262",
+    "77.6067522"
+   ],
+   "category": "highway",
+   "display_name": "Hosur Road, Vinayakanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9629792",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6067410",
+   "name": "Hosur Road",
+   "osm_id": 764329020,
+   "osm_type": "way",
+   "place_id": 252118689,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "ITPL Main Road, Whitefield, Bangalore": [],
+ "ITPL Main Road, Whitefield, Bengaluru, Karnataka, India": [],
+ "Indiranagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9532913",
+    "12.9932913",
+    "77.6204672",
+    "77.6604672"
+   ],
+   "category": "place",
+   "display_name": "Indiranagar, Jogpalya, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9732913",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6404672",
+   "name": "Indiranagar",
+   "osm_id": 448991617,
+   "osm_type": "node",
+   "place_id": 252514834,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9684181",
+    "12.9938145",
+    "77.6308356",
+    "77.6567723"
+   ],
+   "category": "boundary",
+   "display_name": "Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560038, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9810684",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6443636",
+   "name": "Indiranagar",
+   "osm_id": 19883335,
+   "osm_type": "relation",
+   "place_id": 252485955,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9733325",
+    "12.9833325",
+    "77.6336612",
+    "77.6436612"
+   ],
+   "category": "railway",
+   "display_name": "Indiranagar, Chinmaya Mission Hospital Road, Indiranagar 1st Stage, Hoysala Nagara Central, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560038, India",
+   "importance": 0.09078915819201436,
+   "lat": "12.9783325",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6386612",
+   "name": "Indiranagar",
+   "osm_id": 6400857551,
+   "osm_type": "node",
+   "place_id": 250391133,
+   "place_rank": 30,
+   "type": "station"
+  }
+ ],
+ "Infantry Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9798629",
+    "12.9807434",
+    "77.6029061",
+    "77.6054319"
+   ],
+   "category": "highway",
+   "display_name": "Infantry Road, Tasker Town, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9802993",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6041676",
+   "name": "Infantry Road",
+   "osm_id": 107215077,
+   "osm_type": "way",
+   "place_id": 251840970,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9831919",
+    "12.9832483",
+    "77.5957465",
+    "77.5958611"
+   ],
+   "category": "highway",
+   "display_name": "Infantry Road, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9832201",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5958038",
+   "name": "Infantry Road",
+   "osm_id": 1110178940,
+   "osm_type": "way",
+   "place_id": 251999740,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "JP Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.8975486",
+    "12.9175497",
+    "77.5730508",
+    "77.6018204"
+   ],
+   "category": "place",
+   "display_name": "JP Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9096941",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5866067",
+   "name": "JP Nagar",
+   "osm_id": 17205864,
+   "osm_type": "relation",
+   "place_id": 252205978,
+   "place_rank": 19,
+   "type": "suburb"
+  }
+ ],
+ "Jakkur, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0519901",
+    "13.0944525",
+    "77.6012822",
+    "77.6336318"
+   ],
+   "category": "boundary",
+   "display_name": "Jakkur, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0784743",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6068938",
+   "name": "Jakkur",
+   "osm_id": 19883249,
+   "osm_type": "relation",
+   "place_id": 252705689,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.0771303",
+    "13.0784347",
+    "77.6107563",
+    "77.6121765"
+   ],
+   "category": "landuse",
+   "display_name": "Jakkur, Arkavathy Layout, Jakkur, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0777826",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6114664",
+   "name": "Jakkur",
+   "osm_id": 1573762921,
+   "osm_type": "way",
+   "place_id": 432097263,
+   "place_rank": 24,
+   "type": "construction"
+  }
+ ],
+ "Jalahalli, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0344104",
+    "13.0444104",
+    "77.5147351",
+    "77.5247351"
+   ],
+   "category": "railway",
+   "display_name": "Jalahalli, Tumkur Road, Peenya Industrial Area, Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+   "importance": 0.23648094285300414,
+   "lat": "13.0394104",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5197351",
+   "name": "Jalahalli",
+   "osm_id": 5960788725,
+   "osm_type": "node",
+   "place_id": 252159100,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0416788",
+    "13.0548820",
+    "77.5221922",
+    "77.5523024"
+   ],
+   "category": "boundary",
+   "display_name": "Jalahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0464531",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5483803",
+   "name": "Jalahalli",
+   "osm_id": 19883444,
+   "osm_type": "relation",
+   "place_id": 252350953,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Jayanagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9092731",
+    "12.9492731",
+    "77.5624229",
+    "77.6024229"
+   ],
+   "category": "place",
+   "display_name": "Jayanagar, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9292731",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5824229",
+   "name": "Jayanagar",
+   "osm_id": 429853334,
+   "osm_type": "node",
+   "place_id": 253043585,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9245069",
+    "12.9345069",
+    "77.5751439",
+    "77.5851439"
+   ],
+   "category": "railway",
+   "display_name": "Jayanagar, Rashtriya Vidyalaya Road, Byrasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9295069",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5801439",
+   "name": "Jayanagar",
+   "osm_id": 6432710296,
+   "osm_type": "node",
+   "place_id": 253216541,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9294569",
+    "12.9295569",
+    "77.5801153",
+    "77.5802153"
+   ],
+   "category": "railway",
+   "display_name": "Jayanagar, Rashtriya Vidyalaya Road, Byrasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9295069",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5801653",
+   "name": "Jayanagar",
+   "osm_id": 1565099131,
+   "osm_type": "node",
+   "place_id": 251928137,
+   "place_rank": 30,
+   "type": "stop"
+  }
+ ],
+ "Jeevan Bhima Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9578074",
+    "12.9778074",
+    "77.6468367",
+    "77.6668367"
+   ],
+   "category": "place",
+   "display_name": "Jeevan Bhima Nagar, Jeevan Bhimanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+   "importance": 0.10540294855860563,
+   "lat": "12.9678074",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6568367",
+   "name": "Jeevan Bhima Nagar",
+   "osm_id": 513600981,
+   "osm_type": "node",
+   "place_id": 251639403,
+   "place_rank": 20,
+   "type": "quarter"
+  }
+ ],
+ "KR Puram, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9875160",
+    "13.0275160",
+    "77.6759350",
+    "77.7159350"
+   ],
+   "category": "place",
+   "display_name": "KR Puram, K.R Pura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 573201, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0075160",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6959350",
+   "name": "KR Puram",
+   "osm_id": 442134548,
+   "osm_type": "node",
+   "place_id": 255156321,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0003356",
+    "13.0004356",
+    "77.6761986",
+    "77.6762986"
+   ],
+   "category": "highway",
+   "display_name": "KR Puram Railway Station, Outer Ring Road, Darga Mohalla, K.S. Nissar Ahmed Ward, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0003856",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6762486",
+   "name": "KR Puram Railway Station",
+   "osm_id": 251082967,
+   "osm_type": "node",
+   "place_id": 251979591,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Kaggadasapura, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9760928",
+    "12.9863888",
+    "77.6635961",
+    "77.6804387"
+   ],
+   "category": "boundary",
+   "display_name": "Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9812262",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6745845",
+   "name": "Kaggadasapura",
+   "osm_id": 19884517,
+   "osm_type": "relation",
+   "place_id": 253191449,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9719618",
+    "12.9919618",
+    "77.6684643",
+    "77.6884643"
+   ],
+   "category": "place",
+   "display_name": "Kaggadasapura, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9819618",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6784643",
+   "name": "Kaggadasapura",
+   "osm_id": 2477612828,
+   "osm_type": "node",
+   "place_id": 253207223,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9837804",
+    "12.9838804",
+    "77.6793471",
+    "77.6794471"
+   ],
+   "category": "highway",
+   "display_name": "Kaggadasapura, Kaggadasspura Main Road, Mahadevapura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560093, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9838304",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6793971",
+   "name": "Kaggadasapura",
+   "osm_id": 414036211,
+   "osm_type": "node",
+   "place_id": 253301759,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Kalyan Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0021416",
+    "13.0421416",
+    "77.6203368",
+    "77.6603368"
+   ],
+   "category": "place",
+   "display_name": "Kalyan Nagar, Kalyanagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0221416",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6403368",
+   "name": "Kalyan Nagar",
+   "osm_id": 567772575,
+   "osm_type": "node",
+   "place_id": 253545969,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0264171",
+    "13.0265171",
+    "77.6386845",
+    "77.6387845"
+   ],
+   "category": "highway",
+   "display_name": "Kalyananagara Bus Stand, Basbusabpalaya Service Road, Palm Grove, Chellakere, Bengaluru East City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0264671",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6387345",
+   "name": "Kalyananagara Bus Stand",
+   "osm_id": 599226618,
+   "osm_type": "node",
+   "place_id": 253441298,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Kammanahalli, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9948544",
+    "13.0348544",
+    "77.6182029",
+    "77.6582029"
+   ],
+   "category": "place",
+   "display_name": "Kammanahalli, HRBR Layout, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560043, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0148544",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6382029",
+   "name": "Kammanahalli",
+   "osm_id": 6330202097,
+   "osm_type": "node",
+   "place_id": 252781290,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0039693",
+    "13.0129790",
+    "77.6274915",
+    "77.6361777"
+   ],
+   "category": "boundary",
+   "display_name": "Kammanahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "13.0084754",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6332163",
+   "name": "Kammanahalli",
+   "osm_id": 19884539,
+   "osm_type": "relation",
+   "place_id": 252723837,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0177988",
+    "13.0178988",
+    "77.6364088",
+    "77.6365088"
+   ],
+   "category": "amenity",
+   "display_name": "Kammanahalli, Kammanahalli Main Road, Kalyan Nagar, Kalyanagar, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560084, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0178488",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6364588",
+   "name": "Kammanahalli",
+   "osm_id": 2470763135,
+   "osm_type": "node",
+   "place_id": 252893957,
+   "place_rank": 30,
+   "type": "fast_food"
+  }
+ ],
+ "Kanakapura Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.8638286",
+    "12.8688893",
+    "77.5324012",
+    "77.5364606"
+   ],
+   "category": "highway",
+   "display_name": "Kanakapura Road, Thalaghattapura, Talagattapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8663029",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5344967",
+   "name": "Kanakapura Road",
+   "osm_id": 788760454,
+   "osm_type": "way",
+   "place_id": 252094479,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.8708357",
+    "12.8720601",
+    "77.5378140",
+    "77.5388233"
+   ],
+   "category": "highway",
+   "display_name": "Kanakapura Road, Thalaghattapura, Vajrahalli, Talagattapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560109, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8715375",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5382061",
+   "name": "Kanakapura Road",
+   "osm_id": 894903901,
+   "osm_type": "way",
+   "place_id": 249137019,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9368764",
+    "12.9375896",
+    "77.5754170",
+    "77.5754285"
+   ],
+   "category": "highway",
+   "display_name": "Kanakapura Road, Yediyuru, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9372330",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5754215",
+   "name": "Kanakapura Road",
+   "osm_id": 1109920318,
+   "osm_type": "way",
+   "place_id": 249144211,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Kengeri, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9126571",
+    "12.9226571",
+    "77.4787568",
+    "77.4887568"
+   ],
+   "category": "railway",
+   "display_name": "Kengeri, Kengeri Main Road, Kengeri, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560060, India",
+   "importance": 0.3343910964012564,
+   "lat": "12.9176571",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.4837568",
+   "name": "Kengeri",
+   "osm_id": 308062102,
+   "osm_type": "node",
+   "place_id": 252256852,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9139790",
+    "12.9333808",
+    "77.4786482",
+    "77.4989021"
+   ],
+   "category": "boundary",
+   "display_name": "Kengeri, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9229728",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.4842926",
+   "name": "Kengeri",
+   "osm_id": 19883453,
+   "osm_type": "relation",
+   "place_id": 250572868,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Koramangala 1st Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9243674",
+    "12.9299353",
+    "77.6284304",
+    "77.6377174"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 1st Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9277245",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6327822",
+   "name": "Koramangala 1st Block",
+   "osm_id": 1126717606,
+   "osm_type": "way",
+   "place_id": 252185119,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 2nd Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9213760",
+    "12.9273448",
+    "77.6173062",
+    "77.6284215"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 2nd Block, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9243692",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6242433",
+   "name": "Koramangala 2nd Block",
+   "osm_id": 41184373,
+   "osm_type": "way",
+   "place_id": 252150222,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 3rd Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9246853",
+    "12.9312245",
+    "77.6211330",
+    "77.6291814"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 3rd Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9282918",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6254034",
+   "name": "Koramangala 3rd Block",
+   "osm_id": 27775033,
+   "osm_type": "way",
+   "place_id": 252944509,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9271367",
+    "12.9272367",
+    "77.6265752",
+    "77.6266752"
+   ],
+   "category": "amenity",
+   "display_name": "Koramangala 3rd Block, 12th Main Road, Koramangala 3rd Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9271867",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6266252",
+   "name": "Koramangala 3rd Block",
+   "osm_id": 263227115,
+   "osm_type": "node",
+   "place_id": 252890957,
+   "place_rank": 30,
+   "type": "post_office"
+  }
+ ],
+ "Koramangala 4th Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9294918",
+    "12.9370907",
+    "77.6244584",
+    "77.6330256"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 4th Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9327778",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6294052",
+   "name": "Koramangala 4th Block",
+   "osm_id": 1066116298,
+   "osm_type": "way",
+   "place_id": 252014237,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 5th Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9248429",
+    "12.9448429",
+    "77.6089768",
+    "77.6289768"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 5th Block, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9348429",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6189768",
+   "name": "Koramangala 5th Block",
+   "osm_id": 9790284747,
+   "osm_type": "node",
+   "place_id": 253224465,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 6th Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9290255",
+    "12.9490255",
+    "77.6138477",
+    "77.6338477"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 6th Block, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9390255",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6238477",
+   "name": "Koramangala 6th Block",
+   "osm_id": 9790284766,
+   "osm_type": "node",
+   "place_id": 252705027,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 7th Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9345275",
+    "12.9381289",
+    "77.6110481",
+    "77.6172450"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 7th Block, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9364846",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6134783",
+   "name": "Koramangala 7th Block",
+   "osm_id": 28110503,
+   "osm_type": "way",
+   "place_id": 252867113,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Koramangala 8th Block, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9364316",
+    "12.9458110",
+    "77.6143385",
+    "77.6225810"
+   ],
+   "category": "place",
+   "display_name": "Koramangala 8th Block, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9408685",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6173380",
+   "name": "Koramangala 8th Block",
+   "osm_id": 32316263,
+   "osm_type": "way",
+   "place_id": 253290298,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9417312",
+    "12.9418312",
+    "77.6159646",
+    "77.6160646"
+   ],
+   "category": "highway",
+   "display_name": "Koramangala 8th Block, Koramangala Road, Koramangala 8th Block, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560030, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9417812",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6160146",
+   "name": "Koramangala 8th Block",
+   "osm_id": 2406980753,
+   "osm_type": "node",
+   "place_id": 253233619,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Koramangala, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9157366",
+    "12.9557366",
+    "77.6040810",
+    "77.6440810"
+   ],
+   "category": "place",
+   "display_name": "Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9357366",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6240810",
+   "name": "Koramangala",
+   "osm_id": 429918282,
+   "osm_type": "node",
+   "place_id": 252297674,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9438001",
+    "12.9439001",
+    "77.6189183",
+    "77.6190183"
+   ],
+   "category": "amenity",
+   "display_name": "Koramangala, 67, Main Road, Koramangala 8th Block, Koramangala, Sri Lakshmi Devi Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9438501",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6189683",
+   "name": "Koramangala",
+   "osm_id": 4466385493,
+   "osm_type": "node",
+   "place_id": 250005545,
+   "place_rank": 30,
+   "type": "post_office"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9247667",
+    "12.9248667",
+    "77.6341992",
+    "77.6342992"
+   ],
+   "category": "highway",
+   "display_name": "1st Block Koramangala, Sarjapura Road, Venkatpura, Jakkasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9248167",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6342492",
+   "name": "1st Block Koramangala",
+   "osm_id": 303933282,
+   "osm_type": "node",
+   "place_id": 252431846,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Kumaraswamy Layout, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9112178",
+    "12.9187964",
+    "77.5648509",
+    "77.5702770"
+   ],
+   "category": "boundary",
+   "display_name": "Kumaraswamy Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9150398",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5678879",
+   "name": "Kumaraswamy Layout",
+   "osm_id": 19883326,
+   "osm_type": "relation",
+   "place_id": 250467857,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.8967683",
+    "12.9167683",
+    "77.5495021",
+    "77.5695021"
+   ],
+   "category": "place",
+   "display_name": "Kumaraswamy Layout, Gowdanapalya, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560111, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9067683",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5595021",
+   "name": "Kumaraswamy Layout",
+   "osm_id": 447033411,
+   "osm_type": "node",
+   "place_id": 250465621,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9027261",
+    "12.9031444",
+    "77.5614917",
+    "77.5619397"
+   ],
+   "category": "amenity",
+   "display_name": "Kumaraswamy Layout, 14th Main Road, ISRO Layout, Kane Muneshwara Ward, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560111, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9028966",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5617195",
+   "name": "Kumaraswamy Layout",
+   "osm_id": 1270568466,
+   "osm_type": "way",
+   "place_id": 251601444,
+   "place_rank": 30,
+   "type": "bus_station"
+  }
+ ],
+ "Langford Town, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9479980",
+    "12.9679980",
+    "77.5937312",
+    "77.6137312"
+   ],
+   "category": "place",
+   "display_name": "Langford Town, Richmond Town, Shanthinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9579980",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6037312",
+   "name": "Langford Town",
+   "osm_id": 7448713682,
+   "osm_type": "node",
+   "place_id": 253233394,
+   "place_rank": 24,
+   "type": "neighbourhood"
+  }
+ ],
+ "Lavelle Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9651450",
+    "12.9712043",
+    "77.5964192",
+    "77.5977545"
+   ],
+   "category": "highway",
+   "display_name": "Lavelle Road, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9683401",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5965067",
+   "name": "Lavelle Road",
+   "osm_id": 112657835,
+   "osm_type": "way",
+   "place_id": 251967910,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9764466",
+    "12.9766163",
+    "77.5993520",
+    "77.5993603"
+   ],
+   "category": "highway",
+   "display_name": "Lavelle Road, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9765315",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5993562",
+   "name": "Lavelle Road",
+   "osm_id": 1373661996,
+   "osm_type": "way",
+   "place_id": 251867609,
+   "place_rank": 26,
+   "type": "tertiary"
+  }
+ ],
+ "MG Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9705264",
+    "12.9805264",
+    "77.6017902",
+    "77.6117902"
+   ],
+   "category": "railway",
+   "display_name": "Mahatma Gandhi Road, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.2772938966131108,
+   "lat": "12.9755264",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6067902",
+   "name": "Mahatma Gandhi Road",
+   "osm_id": 6400857554,
+   "osm_type": "node",
+   "place_id": 253302823,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9752081",
+    "12.9759656",
+    "77.6043027",
+    "77.6074118"
+   ],
+   "category": "highway",
+   "display_name": "Mahatma Gandhi Road, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9755914",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6058583",
+   "name": "Mahatma Gandhi Road",
+   "osm_id": 435249314,
+   "osm_type": "way",
+   "place_id": 250518358,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9731060",
+    "12.9736580",
+    "77.6139262",
+    "77.6163389"
+   ],
+   "category": "highway",
+   "display_name": "Mahatma Gandhi Road, Craig Park Layout, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9733825",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6151327",
+   "name": "Mahatma Gandhi Road",
+   "osm_id": 638541495,
+   "osm_type": "way",
+   "place_id": 253196735,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Magadi Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9756027",
+    "12.9757027",
+    "77.5553048",
+    "77.5554048"
+   ],
+   "category": "railway",
+   "display_name": "Magadi Road, Gopalpura, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560023, India",
+   "importance": 0.24632300460320036,
+   "lat": "12.9756527",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5553548",
+   "name": "Magadi Road",
+   "osm_id": 5760197786,
+   "osm_type": "node",
+   "place_id": 250565747,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9755580",
+    "12.9756580",
+    "77.5553064",
+    "77.5554064"
+   ],
+   "category": "railway",
+   "display_name": "Magadi Road, K.P Agrahara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560023, India",
+   "importance": 0.24632300460320036,
+   "lat": "12.9756080",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5553564",
+   "name": "Magadi Road",
+   "osm_id": 1820408689,
+   "osm_type": "node",
+   "place_id": 250560736,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9784051",
+    "12.9802342",
+    "77.5379237",
+    "77.5435049"
+   ],
+   "category": "highway",
+   "display_name": "Magadi Road, Agrahara Dasarahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560079, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9790553",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5406339",
+   "name": "Magadi Road",
+   "osm_id": 503385154,
+   "osm_type": "way",
+   "place_id": 254914402,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Majestic, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9778579",
+    "12.9779579",
+    "77.5723436",
+    "77.5724436"
+   ],
+   "category": "highway",
+   "display_name": "Kempegowda Bus Station, Bay 1, Gandhinagar, Nehru Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9779079",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5723936",
+   "name": "Kempegowda Bus Station",
+   "osm_id": 2398074914,
+   "osm_type": "node",
+   "place_id": 254735224,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9707079",
+    "12.9807079",
+    "77.5678757",
+    "77.5778757"
+   ],
+   "category": "railway",
+   "display_name": "Nadaprabhu Kempegowda Station, Majestic, Metro - Bus Foot Overbridge, Gandhinagar, Nehru Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+   "importance": 0.2827546027204031,
+   "lat": "12.9757079",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5728757",
+   "name": "Nadaprabhu Kempegowda Station, Majestic",
+   "osm_id": 6400857558,
+   "osm_type": "node",
+   "place_id": 250782998,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.8932183",
+    "12.8945916",
+    "77.5748853",
+    "77.5759462"
+   ],
+   "category": "landuse",
+   "display_name": "Majestic Fortune, Bheereshwara Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.8940619",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5753678",
+   "name": "Majestic Fortune",
+   "osm_id": 1270788427,
+   "osm_type": "way",
+   "place_id": 252339612,
+   "place_rank": 24,
+   "type": "residential"
+  }
+ ],
+ "Malleshwaram, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9827353",
+    "13.0227353",
+    "77.5503253",
+    "77.5903253"
+   ],
+   "category": "place",
+   "display_name": "Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0027353",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5703253",
+   "name": "Malleswaram",
+   "osm_id": 427595936,
+   "osm_type": "node",
+   "place_id": 252391151,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9966088",
+    "13.0186376",
+    "77.5556064",
+    "77.5714565"
+   ],
+   "category": "boundary",
+   "display_name": "Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "13.0076123",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5646902",
+   "name": "Malleshwaram",
+   "osm_id": 19883296,
+   "osm_type": "relation",
+   "place_id": 252296756,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0122928",
+    "13.0294474",
+    "77.5586420",
+    "77.5726673"
+   ],
+   "category": "amenity",
+   "display_name": "Indian Institute of Science, CV Raman Road, Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",
+   "importance": 0.5113978532928073,
+   "lat": "13.0222347",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5671832",
+   "name": "Indian Institute of Science",
+   "osm_id": 9676004,
+   "osm_type": "relation",
+   "place_id": 252457526,
+   "place_rank": 30,
+   "type": "university"
+  }
+ ],
+ "Marathahalli, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9456404",
+    "12.9570756",
+    "77.6896353",
+    "77.7050279"
+   ],
+   "category": "boundary",
+   "display_name": "Marathahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9552572",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6984163",
+   "name": "Marathahalli",
+   "osm_id": 19884550,
+   "osm_type": "relation",
+   "place_id": 251950984,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9522328",
+    "12.9523328",
+    "77.7000644",
+    "77.7001644"
+   ],
+   "category": "highway",
+   "display_name": "Marathahalli, Service Road, MSR Layout, Munekolala, Munnenkolalu, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9522828",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7001144",
+   "name": "Marathahalli",
+   "osm_id": 2483704198,
+   "osm_type": "node",
+   "place_id": 253108189,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9569266",
+    "12.9570266",
+    "77.6998907",
+    "77.6999907"
+   ],
+   "category": "highway",
+   "display_name": "Marathahalli, Varthur Road, Marathahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9569766",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6999407",
+   "name": "Marathahalli",
+   "osm_id": 6095249003,
+   "osm_type": "node",
+   "place_id": 252638222,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Mysore Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9466526",
+    "12.9467526",
+    "77.5300205",
+    "77.5301205"
+   ],
+   "category": "railway",
+   "display_name": "Mysore Road, KHR Colony, Avalahalli, Deepanjali Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",
+   "importance": 0.2562004762132184,
+   "lat": "12.9467026",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5300705",
+   "name": "Mysore Road",
+   "osm_id": 5760197781,
+   "osm_type": "node",
+   "place_id": 251896457,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9364154",
+    "12.9433675",
+    "77.5182360",
+    "77.5262231"
+   ],
+   "category": "highway",
+   "display_name": "Mysore Road, Nayandahalli, Nayanda Halli, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9390527",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5228818",
+   "name": "Mysore Road",
+   "osm_id": 1148717633,
+   "osm_type": "way",
+   "place_id": 249291155,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9363437",
+    "12.9429922",
+    "77.5185663",
+    "77.5261057"
+   ],
+   "category": "highway",
+   "display_name": "Mysore Road, Pantarapalya, Bangarappa Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9389365",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5229181",
+   "name": "Mysore Road",
+   "osm_id": 55684025,
+   "osm_type": "way",
+   "place_id": 252440955,
+   "place_rank": 26,
+   "type": "trunk"
+  }
+ ],
+ "Nagarbhavi, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9357882",
+    "12.9666930",
+    "77.5110418",
+    "77.5270371"
+   ],
+   "category": "boundary",
+   "display_name": "Nagarbhavi, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9512353",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5190540",
+   "name": "Nagarbhavi",
+   "osm_id": 19883499,
+   "osm_type": "relation",
+   "place_id": 252085238,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Nagawara, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.0264791",
+    "13.0272402",
+    "77.6180947",
+    "77.6198612"
+   ],
+   "category": "landuse",
+   "display_name": "Nagawara, Govindapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0268596",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6189780",
+   "name": "Nagawara",
+   "osm_id": 1573699467,
+   "osm_type": "way",
+   "place_id": 432084186,
+   "place_rank": 24,
+   "type": "construction"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0422294",
+    "13.0423294",
+    "77.6248077",
+    "77.6249077"
+   ],
+   "category": "railway",
+   "display_name": "Nagawara (Proposed), Thanisandra Main Road, Fatima Layout, Kempapura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560045, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0422794",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6248577",
+   "name": "Nagawara (Proposed)",
+   "osm_id": 1578382524,
+   "osm_type": "node",
+   "place_id": 249453729,
+   "place_rank": 30,
+   "type": "proposed"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0521975",
+    "13.0522975",
+    "77.6311229",
+    "77.6312229"
+   ],
+   "category": "highway",
+   "display_name": "Ashwathanagara, Thanisandra Main Road, Ashwath Nagar, Thanisandra, Bengaluru North City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560045, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0522475",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6311729",
+   "name": "Ashwathanagara",
+   "osm_id": 2463014824,
+   "osm_type": "node",
+   "place_id": 252753341,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "New BEL Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "13.0290784",
+    "13.0340880",
+    "77.5685606",
+    "77.5710235"
+   ],
+   "category": "highway",
+   "display_name": "New BEL Road, Jaladarshini Layout, Aramane Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560054, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0317246",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5700760",
+   "name": "New BEL Road",
+   "osm_id": 1056658509,
+   "osm_type": "way",
+   "place_id": 249447686,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "13.0290931",
+    "13.0340979",
+    "77.5686345",
+    "77.5710622"
+   ],
+   "category": "highway",
+   "display_name": "New BEL Road, KGE Layout, Geddalahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560094, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0317368",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5701363",
+   "name": "New BEL Road",
+   "osm_id": 559092670,
+   "osm_type": "way",
+   "place_id": 252671279,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "13.0243506",
+    "13.0283926",
+    "77.5713370",
+    "77.5720966"
+   ],
+   "category": "highway",
+   "display_name": "New BEL Road, Kariappa Layout, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0264214",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5719483",
+   "name": "New BEL Road",
+   "osm_id": 1056658511,
+   "osm_type": "way",
+   "place_id": 252737626,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "North Bangalore, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0122928",
+    "13.0294474",
+    "77.5586420",
+    "77.5726673"
+   ],
+   "category": "amenity",
+   "display_name": "Indian Institute of Science, CV Raman Road, Malleswaram, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",
+   "importance": 0.5113978532928073,
+   "lat": "13.0222347",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5671832",
+   "name": "Indian Institute of Science",
+   "osm_id": 9676004,
+   "osm_type": "relation",
+   "place_id": 252191582,
+   "place_rank": 30,
+   "type": "university"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9498508",
+    "12.9559401",
+    "77.5135338",
+    "77.5184044"
+   ],
+   "category": "amenity",
+   "display_name": "National Law School of India University, NLSIU Road, Teacher's Colony, Nagarbhavi, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560056, India",
+   "importance": 0.4013947720587043,
+   "lat": "12.9529035",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5158003",
+   "name": "National Law School of India University",
+   "osm_id": 1054241433,
+   "osm_type": "way",
+   "place_id": 249741884,
+   "place_rank": 30,
+   "type": "university"
+  },
+  {
+   "addresstype": "building",
+   "boundingbox": [
+    "12.9728376",
+    "12.9731799",
+    "77.5802343",
+    "77.5807079"
+   ],
+   "category": "building",
+   "display_name": "State Bank of India, Kempegowda Road, Balepet, Chikkapete, Chickpete, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+   "importance": 0.3876315200642101,
+   "lat": "12.9730088",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5804711",
+   "name": "State Bank of India",
+   "osm_id": 372986141,
+   "osm_type": "way",
+   "place_id": 252543038,
+   "place_rank": 30,
+   "type": "bank"
+  }
+ ],
+ "Old Airport Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9545845",
+    "12.9582104",
+    "77.6681586",
+    "77.6799376"
+   ],
+   "category": "highway",
+   "display_name": "HAL Old Airport Road, Vibhootipura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560017, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9572393",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6742829",
+   "name": "HAL Old Airport Road",
+   "osm_id": 1086212782,
+   "osm_type": "way",
+   "place_id": 253248815,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9592382",
+    "12.9597812",
+    "77.6493933",
+    "77.6576569"
+   ],
+   "category": "highway",
+   "display_name": "HAL Old Airport Road, NR Colony, Jeevan Bhima Nagar, Jeevan Bhimanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9594815",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6535229",
+   "name": "HAL Old Airport Road",
+   "osm_id": 1359583089,
+   "osm_type": "way",
+   "place_id": 253237025,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9598722",
+    "12.9606159",
+    "77.6427035",
+    "77.6487035"
+   ],
+   "category": "highway",
+   "display_name": "HAL Old Airport Road, Corporation Colony, Kodihalli, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9602175",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6456992",
+   "name": "HAL Old Airport Road",
+   "osm_id": 28709481,
+   "osm_type": "way",
+   "place_id": 253088262,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Old Madras Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "13.0094908",
+    "13.0242905",
+    "77.6969507",
+    "77.7170775"
+   ],
+   "category": "highway",
+   "display_name": "Old Madras Road, Medahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560049, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0179099",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7060427",
+   "name": "Old Madras Road",
+   "osm_id": 172886639,
+   "osm_type": "way",
+   "place_id": 253508479,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "13.0081116",
+    "13.0083280",
+    "77.6924978",
+    "77.6958894"
+   ],
+   "category": "highway",
+   "display_name": "Old Madras Road, Shree Vinayaka Layout, KR Puram, K.R Pura, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560036, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0082277",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6941931",
+   "name": "Old Madras Road",
+   "osm_id": 1274067831,
+   "osm_type": "way",
+   "place_id": 253408131,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "13.0081795",
+    "13.0082247",
+    "77.6920908",
+    "77.6924381"
+   ],
+   "category": "highway",
+   "display_name": "Old Madras Road, ITI Colony, T.C Palya, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0082021",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6922645",
+   "name": "Old Madras Road",
+   "osm_id": 764222258,
+   "osm_type": "way",
+   "place_id": 252307568,
+   "place_rank": 26,
+   "type": "trunk"
+  }
+ ],
+ "Peenya, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0330015",
+    "13.0331015",
+    "77.5331733",
+    "77.5332733"
+   ],
+   "category": "railway",
+   "display_name": "Peenya, Tumkur Road, Peenya Industrial Area, Goragunte Palya, Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560058, India",
+   "importance": 0.24782860043147328,
+   "lat": "13.0330515",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5332233",
+   "name": "Peenya",
+   "osm_id": 3379412454,
+   "osm_type": "node",
+   "place_id": 252722595,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0210027",
+    "13.0459013",
+    "77.5178356",
+    "77.5407489"
+   ],
+   "category": "boundary",
+   "display_name": "Peenya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0329419",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5273253",
+   "name": "Peenya",
+   "osm_id": 19884579,
+   "osm_type": "relation",
+   "place_id": 249504413,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "RT Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0027204",
+    "13.0427204",
+    "77.5757150",
+    "77.6157150"
+   ],
+   "category": "place",
+   "display_name": "RT Nagar, Dinnur, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560032, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0227204",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5957150",
+   "name": "RT Nagar",
+   "osm_id": 430043651,
+   "osm_type": "node",
+   "place_id": 249646749,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0197223",
+    "13.0198223",
+    "77.5960561",
+    "77.5961561"
+   ],
+   "category": "highway",
+   "display_name": "RT Nagar, Taralabalu Marg, RT Nagar, Jaya Chamarajendra Nagara, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560032, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0197723",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5961061",
+   "name": "RT Nagar",
+   "osm_id": 4422272110,
+   "osm_type": "node",
+   "place_id": 252592683,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Race Course Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9837183",
+    "12.9842923",
+    "77.5823228",
+    "77.5875508"
+   ],
+   "category": "highway",
+   "display_name": "Race Course Road, Fair Field Layout, High Grounds, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9837413",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5849198",
+   "name": "Race Course Road",
+   "osm_id": 503401202,
+   "osm_type": "way",
+   "place_id": 252415513,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9819629",
+    "12.9833698",
+    "77.5754918",
+    "77.5769922"
+   ],
+   "category": "highway",
+   "display_name": "Race Course Road, Nehru Nagar, Gandhinagar, Nehru Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560009, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9826943",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5762159",
+   "name": "Race Course Road",
+   "osm_id": 654633930,
+   "osm_type": "way",
+   "place_id": 252668688,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9842908",
+    "12.9844431",
+    "77.5824003",
+    "77.5827055"
+   ],
+   "category": "highway",
+   "display_name": "Race Course Road, Srikantan Layout, High Grounds, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9843799",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5825593",
+   "name": "Race Course Road",
+   "osm_id": 1528556614,
+   "osm_type": "way",
+   "place_id": 420629911,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "Rajajinagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0004732",
+    "13.0005732",
+    "77.5495666",
+    "77.5496666"
+   ],
+   "category": "railway",
+   "display_name": "Rajajinagar, Chord Road, Nagapura, Mahalakshmipuram, Nagapura, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560086, India",
+   "importance": 0.23992860907835414,
+   "lat": "13.0005232",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5496166",
+   "name": "Rajajinagar",
+   "osm_id": 5760198632,
+   "osm_type": "node",
+   "place_id": 252411853,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0004859",
+    "13.0005859",
+    "77.5496496",
+    "77.5497496"
+   ],
+   "category": "railway",
+   "display_name": "Rajajinagar, Chord Road, Ketamaranahalli, Basaveshwaranagar, Kethamaranahalli, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+   "importance": 0.23992860907835414,
+   "lat": "13.0005359",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5496996",
+   "name": "Rajajinagar",
+   "osm_id": 1565099120,
+   "osm_type": "node",
+   "place_id": 252120897,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9682338",
+    "13.0082338",
+    "77.5348830",
+    "77.5748830"
+   ],
+   "category": "place",
+   "display_name": "Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9882338",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5548830",
+   "name": "Rajajinagar",
+   "osm_id": 429857523,
+   "osm_type": "node",
+   "place_id": 252142060,
+   "place_rank": 19,
+   "type": "suburb"
+  }
+ ],
+ "Rajarajeshwari Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9074413",
+    "12.9474413",
+    "77.4955224",
+    "77.5355224"
+   ],
+   "category": "place",
+   "display_name": "Rajarajeshwari Nagar, Rajarajeshwari Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560098, India",
+   "importance": 0.13618373728802152,
+   "lat": "12.9274413",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5155224",
+   "name": "Rajarajeshwari Nagar",
+   "osm_id": 447063719,
+   "osm_type": "node",
+   "place_id": 252391812,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9366236",
+    "12.9367236",
+    "77.5196087",
+    "77.5197087"
+   ],
+   "category": "railway",
+   "display_name": "Rajarajeshwari Nagar, Mysore Road, Pantarapalya, Bangarappa Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9366736",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5196587",
+   "name": "Rajarajeshwari Nagar",
+   "osm_id": 5760197777,
+   "osm_type": "node",
+   "place_id": 251792132,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9315996",
+    "12.9415996",
+    "77.5146788",
+    "77.5246788"
+   ],
+   "category": "railway",
+   "display_name": "Rajarajeshwari Nagar, Mysore Road, Pantarapalya, Bangarappa Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560039, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9365996",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5196788",
+   "name": "Rajarajeshwari Nagar",
+   "osm_id": 9051410519,
+   "osm_type": "node",
+   "place_id": 251987190,
+   "place_rank": 30,
+   "type": "station"
+  }
+ ],
+ "Ramamurthy Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9920218",
+    "13.0320218",
+    "77.6577817",
+    "77.6977817"
+   ],
+   "category": "place",
+   "display_name": "Ramamurthy Nagar, Ramamurthy Nagara, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560016, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0120218",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6777817",
+   "name": "Ramamurthy Nagar",
+   "osm_id": 442438417,
+   "osm_type": "node",
+   "place_id": 253485068,
+   "place_rank": 19,
+   "type": "suburb"
+  }
+ ],
+ "Rammurthy Nagar, Bangalore": [],
+ "Rammurthy Nagar, Bengaluru, Karnataka, India": [],
+ "Residency Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9720722",
+    "12.9734712",
+    "77.6073585",
+    "77.6102613"
+   ],
+   "category": "highway",
+   "display_name": "Residency Road, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9728474",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6087738",
+   "name": "Residency Road",
+   "osm_id": 124316745,
+   "osm_type": "way",
+   "place_id": 252021074,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "13.0517960",
+    "13.0520824",
+    "77.6197257",
+    "77.6197998"
+   ],
+   "category": "highway",
+   "display_name": "Residency Road, Manyata Tech Park, Kempapura, Bengaluru North City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560024, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0519402",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6197591",
+   "name": "Residency Road",
+   "osm_id": 1091193346,
+   "osm_type": "way",
+   "place_id": 252069603,
+   "place_rank": 26,
+   "type": "tertiary"
+  }
+ ],
+ "Richmond Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9684789",
+    "12.9718218",
+    "77.6142406",
+    "77.6194954"
+   ],
+   "category": "highway",
+   "display_name": "Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9700504",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6169638",
+   "name": "Richmond Road",
+   "osm_id": 36853688,
+   "osm_type": "way",
+   "place_id": 251199988,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9685338",
+    "12.9715223",
+    "77.6145209",
+    "77.6195075"
+   ],
+   "category": "highway",
+   "display_name": "Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560007, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9700187",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6170197",
+   "name": "Richmond Road",
+   "osm_id": 327550407,
+   "osm_type": "way",
+   "place_id": 252402379,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9670911",
+    "12.9684273",
+    "77.6109679",
+    "77.6143093"
+   ],
+   "category": "highway",
+   "display_name": "Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9682350",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6124247",
+   "name": "Richmond Road",
+   "osm_id": 23443806,
+   "osm_type": "way",
+   "place_id": 252687293,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Sadashiv Nagar, Bangalore": [],
+ "Sadashiv Nagar, Bengaluru, Karnataka, India": [],
+ "Sadashivanagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9910193",
+    "13.0310193",
+    "77.5608641",
+    "77.6008641"
+   ],
+   "category": "place",
+   "display_name": "Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.0110193",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5808641",
+   "name": "Sadashivanagar",
+   "osm_id": 461539035,
+   "osm_type": "node",
+   "place_id": 249932207,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0059313",
+    "13.0060313",
+    "77.5797146",
+    "77.5798146"
+   ],
+   "category": "highway",
+   "display_name": "Bashayam Circle, Sankey Road, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0059813",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5797646",
+   "name": "Bashayam Circle",
+   "osm_id": 4044342168,
+   "osm_type": "node",
+   "place_id": 254953149,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "13.0048651",
+    "13.0049651",
+    "77.5811406",
+    "77.5812406"
+   ],
+   "category": "highway",
+   "display_name": "Bashayam Circle, Sankey Road, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0049151",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5811906",
+   "name": "Bashayam Circle",
+   "osm_id": 9759746751,
+   "osm_type": "node",
+   "place_id": 252634493,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Sahakara Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "park",
+   "boundingbox": [
+    "13.0614870",
+    "13.0628952",
+    "77.5797154",
+    "77.5808768"
+   ],
+   "category": "leisure",
+   "display_name": "Sahakara Nagar CQAL Kids Park, Kodigehalli, Byatarayanapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560092, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0621474",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5800614",
+   "name": "Sahakara Nagar CQAL Kids Park",
+   "osm_id": 552430276,
+   "osm_type": "way",
+   "place_id": 253256833,
+   "place_rank": 24,
+   "type": "park"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "13.0695333",
+    "13.0697487",
+    "77.5856413",
+    "77.5858088"
+   ],
+   "category": "highway",
+   "display_name": "Sahakar Nagar Railway Underpass, Rajiv Gandhi Nagar, Thindlu, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560097, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0696410",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5857251",
+   "name": "Sahakar Nagar Railway Underpass",
+   "osm_id": 536545631,
+   "osm_type": "way",
+   "place_id": 253249924,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "13.0704457",
+    "13.0705907",
+    "77.5868508",
+    "77.5870817"
+   ],
+   "category": "highway",
+   "display_name": "Sahakar Nagar Railway Underpass, Byatarayanapura, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560092, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0705182",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5869662",
+   "name": "Sahakar Nagar Railway Underpass",
+   "osm_id": 1237254415,
+   "osm_type": "way",
+   "place_id": 253089029,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "Sanjay Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "neighbourhood",
+   "boundingbox": [
+    "12.9563061",
+    "12.9591005",
+    "77.6937826",
+    "77.6978570"
+   ],
+   "category": "landuse",
+   "display_name": "Sanjay Nagar, Ashwath Nagar, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9578658",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6958748",
+   "name": "Sanjay Nagar",
+   "osm_id": 223045623,
+   "osm_type": "way",
+   "place_id": 252469609,
+   "place_rank": 24,
+   "type": "residential"
+  }
+ ],
+ "Sankey Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9962885",
+    "12.9969510",
+    "77.5845267",
+    "77.5846807"
+   ],
+   "category": "highway",
+   "display_name": "Sankey Road, Chakravarty Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560020, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9966198",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5846037",
+   "name": "Sankey Road",
+   "osm_id": 95222406,
+   "osm_type": "way",
+   "place_id": 251871990,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "13.0032306",
+    "13.0034922",
+    "77.5838145",
+    "77.5839983"
+   ],
+   "category": "highway",
+   "display_name": "Sankey Road, Upper Palace Orchard, Sadashivanagar, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560080, India",
+   "importance": 0.0534042778667887,
+   "lat": "13.0033698",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5839181",
+   "name": "Sankey Road",
+   "osm_id": 163101101,
+   "osm_type": "way",
+   "place_id": 252060556,
+   "place_rank": 26,
+   "type": "secondary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9932947",
+    "12.9938335",
+    "77.5849843",
+    "77.5850657"
+   ],
+   "category": "highway",
+   "display_name": "Sankey Road, High Grounds, Sampangirama Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9935734",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5849909",
+   "name": "Sankey Road",
+   "osm_id": 1259589330,
+   "osm_type": "way",
+   "place_id": 252187563,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Sarjapur Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9242078",
+    "12.9251660",
+    "77.6373952",
+    "77.6391957"
+   ],
+   "category": "highway",
+   "display_name": "Sarjapur Road, SHBCS Layout, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9246491",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6382779",
+   "name": "Sarjapur Road",
+   "osm_id": 1246426789,
+   "osm_type": "way",
+   "place_id": 251967202,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9237509",
+    "12.9242517",
+    "77.6518060",
+    "77.6542577"
+   ],
+   "category": "highway",
+   "display_name": "Sarjapur Road, Agaram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560102, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9239942",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6530304",
+   "name": "Sarjapur Road",
+   "osm_id": 1205136152,
+   "osm_type": "way",
+   "place_id": 252891893,
+   "place_rank": 26,
+   "type": "primary"
+  },
+  {
+   "addresstype": "primary",
+   "boundingbox": [
+    "12.9242769",
+    "12.9244834",
+    "77.6504545",
+    "77.6517829"
+   ],
+   "category": "highway",
+   "display_name": "Sarjapur Road, Agaram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9243992",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6511213",
+   "name": "Sarjapur Road",
+   "osm_id": 232401975,
+   "osm_type": "way",
+   "place_id": 253264459,
+   "place_rank": 26,
+   "type": "primary"
+  }
+ ],
+ "Seshadripuram, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9917366",
+    "12.9976111",
+    "77.5710230",
+    "77.5808387"
+   ],
+   "category": "boundary",
+   "display_name": "Seshadripuram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9946631",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5747183",
+   "name": "Seshadripuram",
+   "osm_id": 19883405,
+   "osm_type": "relation",
+   "place_id": 252930227,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9831876",
+    "13.0031876",
+    "77.5653419",
+    "77.5853419"
+   ],
+   "category": "place",
+   "display_name": "Seshadripuram, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560003, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9931876",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5753419",
+   "name": "Seshadripuram",
+   "osm_id": 427531067,
+   "osm_type": "node",
+   "place_id": 253309045,
+   "place_rank": 20,
+   "type": "quarter"
+  }
+ ],
+ "Shanti Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9355367",
+    "12.9755367",
+    "77.5724278",
+    "77.6124278"
+   ],
+   "category": "place",
+   "display_name": "Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9555367",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5924278",
+   "name": "Shanti Nagar",
+   "osm_id": 428464054,
+   "osm_type": "node",
+   "place_id": 249237983,
+   "place_rank": 19,
+   "type": "suburb"
+  }
+ ],
+ "Shivajinagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9771507",
+    "12.9903196",
+    "77.5977962",
+    "77.6129662"
+   ],
+   "category": "boundary",
+   "display_name": "Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560051, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9855286",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6054496",
+   "name": "Shivajinagar",
+   "osm_id": 19884596,
+   "osm_type": "relation",
+   "place_id": 253287610,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9823394",
+    "12.9824394",
+    "77.6074860",
+    "77.6075860"
+   ],
+   "category": "amenity",
+   "display_name": "KFC, Commercial Street, Commercial Street Shopping Area, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560042, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9823894",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6075360",
+   "name": "KFC",
+   "osm_id": 1468032546,
+   "osm_type": "node",
+   "place_id": 253035484,
+   "place_rank": 30,
+   "type": "fast_food"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9817776",
+    "12.9818776",
+    "77.6091579",
+    "77.6092579"
+   ],
+   "category": "amenity",
+   "display_name": "Cafe Coffe Day, Commercial Street, Commercial Street Shopping Area, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9818276",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6092079",
+   "name": "Cafe Coffe Day",
+   "osm_id": 2496920257,
+   "osm_type": "node",
+   "place_id": 251985774,
+   "place_rank": 30,
+   "type": "cafe"
+  }
+ ],
+ "South Bangalore, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "office",
+   "boundingbox": [
+    "12.9287096",
+    "12.9288096",
+    "77.6286622",
+    "77.6287622"
+   ],
+   "category": "office",
+   "display_name": "Thoughtworks Technologies (India) Pvt. Ltd., 147/F, ACR Mansion, 8th Main Road, Jakkasandra Block, Kormangala East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 0.24782860043147328,
+   "lat": "12.9287596",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6287122",
+   "name": "Thoughtworks Technologies (India) Pvt. Ltd.",
+   "osm_id": 1605300900,
+   "osm_type": "node",
+   "place_id": 252501741,
+   "place_rank": 30,
+   "type": "company"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9228299",
+    "12.9261467",
+    "77.6216778",
+    "77.6241022"
+   ],
+   "category": "landuse",
+   "display_name": "Survey of India Quarters, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9238965",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6229652",
+   "name": "Survey of India Quarters",
+   "osm_id": 1126717608,
+   "osm_type": "way",
+   "place_id": 249150470,
+   "place_rank": 24,
+   "type": "residential"
+  },
+  {
+   "addresstype": "commercial",
+   "boundingbox": [
+    "12.9249879",
+    "12.9269024",
+    "77.6214079",
+    "77.6239445"
+   ],
+   "category": "landuse",
+   "display_name": "Survey Of India - Southern Zone, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9258879",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6227758",
+   "name": "Survey Of India - Southern Zone",
+   "osm_id": 317760346,
+   "osm_type": "way",
+   "place_id": 252534189,
+   "place_rank": 24,
+   "type": "commercial"
+  }
+ ],
+ "St. Marks Road, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "road",
+   "boundingbox": [
+    "12.9727656",
+    "12.9727679",
+    "77.6012933",
+    "77.6013209"
+   ],
+   "category": "highway",
+   "display_name": "Saint Marks Road Cycle Path, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.040070944533455395,
+   "lat": "12.9727668",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6013071",
+   "name": "Saint Marks Road Cycle Path",
+   "osm_id": 1461533621,
+   "osm_type": "way",
+   "place_id": 252131384,
+   "place_rank": 27,
+   "type": "cycleway"
+  }
+ ],
+ "Thippasandra, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9639360",
+    "12.9839360",
+    "77.6409982",
+    "77.6609982"
+   ],
+   "category": "place",
+   "display_name": "Thippasandra, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9739360",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6509982",
+   "name": "Thippasandra",
+   "osm_id": 3298378275,
+   "osm_type": "node",
+   "place_id": 252455274,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.8644383",
+    "12.8844383",
+    "77.5479029",
+    "77.5679029"
+   ],
+   "category": "place",
+   "display_name": "Thippasandra, Anjanapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.8744383",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5579029",
+   "name": "Thippasandra",
+   "osm_id": 10931529962,
+   "osm_type": "node",
+   "place_id": 249177405,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.8736111",
+    "12.8737111",
+    "77.5567763",
+    "77.5568763"
+   ],
+   "category": "highway",
+   "display_name": "Thippasandra, BOOHBCS Layout, Thippasandra, Anjanapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560062, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.8736611",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5568263",
+   "name": "Thippasandra",
+   "osm_id": 2248538540,
+   "osm_type": "node",
+   "place_id": 249144038,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Ulsoor, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9578793",
+    "12.9978793",
+    "77.6046697",
+    "77.6446697"
+   ],
+   "category": "place",
+   "display_name": "Halasuru, Ulsoor, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560042, India",
+   "importance": 0.40880653590732546,
+   "lat": "12.9778793",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6246697",
+   "name": "Halasuru",
+   "osm_id": 1453825863,
+   "osm_type": "node",
+   "place_id": 250546274,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9726683",
+    "12.9818917",
+    "77.6200385",
+    "77.6284956"
+   ],
+   "category": "boundary",
+   "display_name": "Ulsoor, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9772746",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6236985",
+   "name": "Ulsoor",
+   "osm_id": 19884505,
+   "osm_type": "relation",
+   "place_id": 254936194,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Uttarahalli, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.8847789",
+    "12.9082104",
+    "77.5390775",
+    "77.5565117"
+   ],
+   "category": "boundary",
+   "display_name": "Uttarahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9055682",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5455438",
+   "name": "Uttarahalli",
+   "osm_id": 19883440,
+   "osm_type": "relation",
+   "place_id": 251988822,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9056990",
+    "12.9057990",
+    "77.5425596",
+    "77.5426596"
+   ],
+   "category": "highway",
+   "display_name": "Uttarahalli, Dr. Vishnuvardhan Road, Uttarahalli, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560061, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9057490",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5426096",
+   "name": "Uttarahalli",
+   "osm_id": 11598296763,
+   "osm_type": "node",
+   "place_id": 251833349,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9058552",
+    "12.9059552",
+    "77.5427776",
+    "77.5428776"
+   ],
+   "category": "highway",
+   "display_name": "Uttarahalli, Dr. Vishnuvardhan Road, Subramanyapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560061, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9059052",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5428276",
+   "name": "Uttarahalli",
+   "osm_id": 11598367915,
+   "osm_type": "node",
+   "place_id": 252106108,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Varthur Main Road, Whitefield, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9591923",
+    "12.9592923",
+    "77.7462502",
+    "77.7463502"
+   ],
+   "category": "amenity",
+   "display_name": "State Bank of India, Whitefield Main Road, Ramagondanahalli, Whitefield, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9592423",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7463002",
+   "name": "State Bank of India",
+   "osm_id": 2696072361,
+   "osm_type": "node",
+   "place_id": 255262240,
+   "place_rank": 30,
+   "type": "bank"
+  }
+ ],
+ "Vasanth Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9805775",
+    "12.9994628",
+    "77.5805805",
+    "77.6035780"
+   ],
+   "category": "boundary",
+   "display_name": "Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+   "importance": 0.14673761120012202,
+   "lat": "12.9921738",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5914590",
+   "name": "Vasanth Nagar",
+   "osm_id": 19883309,
+   "osm_type": "relation",
+   "place_id": 252184680,
+   "place_rank": 20,
+   "type": "administrative"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9929219",
+    "12.9930794",
+    "77.5951156",
+    "77.5952520"
+   ],
+   "category": "highway",
+   "display_name": "Vasanth Nagar, Millers Road, Kaverappa Layout, Vasanth Nagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560052, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9930006",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5951838",
+   "name": "Vasanth Nagar",
+   "osm_id": 1254353743,
+   "osm_type": "way",
+   "place_id": 251953725,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Vijay Nagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "shop",
+   "boundingbox": [
+    "12.9172923",
+    "12.9173923",
+    "77.5960754",
+    "77.5961754"
+   ],
+   "category": "shop",
+   "display_name": "Vijay Paints, 29th Main Road, Jayanagar 9th Block, J.P Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9173423",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5961254",
+   "name": "Vijay Paints",
+   "osm_id": 4197712278,
+   "osm_type": "node",
+   "place_id": 252808829,
+   "place_rank": 30,
+   "type": "paint"
+  },
+  {
+   "addresstype": "shop",
+   "boundingbox": [
+    "12.9060799",
+    "12.9061799",
+    "77.5920038",
+    "77.5921038"
+   ],
+   "category": "shop",
+   "display_name": "Vijay Wheel Alignment, 14th Main Road, Dollars Colony, Shakambarinagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9061299",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5920538",
+   "name": "Vijay Wheel Alignment",
+   "osm_id": 2643403147,
+   "osm_type": "node",
+   "place_id": 253192199,
+   "place_rank": 30,
+   "type": "car_repair"
+  },
+  {
+   "addresstype": "craft",
+   "boundingbox": [
+    "12.9060807",
+    "12.9061807",
+    "77.5919454",
+    "77.5920454"
+   ],
+   "category": "craft",
+   "display_name": "Vijay Key Makers, 14th Main Road, Dollars Colony, Shakambarinagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9061307",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5919954",
+   "name": "Vijay Key Makers",
+   "osm_id": 3072185613,
+   "osm_type": "node",
+   "place_id": 252674284,
+   "place_rank": 30,
+   "type": "key_cutter"
+  }
+ ],
+ "Vijayanagar, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9709037",
+    "12.9710037",
+    "77.5373351",
+    "77.5374351"
+   ],
+   "category": "railway",
+   "display_name": "Vijayanagar, Chord Road, M C Layout, Dr. Vishnuvardhan Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",
+   "importance": 0.2432038182346074,
+   "lat": "12.9709537",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5373851",
+   "name": "Vijayanagar",
+   "osm_id": 5760197784,
+   "osm_type": "node",
+   "place_id": 249245080,
+   "place_rank": 30,
+   "type": "stop"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9734349",
+    "12.9735349",
+    "77.5384444",
+    "77.5385444"
+   ],
+   "category": "highway",
+   "display_name": "Vijayanagar, Food Street, M C Layout, Dr. Vishnuvardhan Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9734849",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5384944",
+   "name": "Vijayanagar",
+   "osm_id": 1474835640,
+   "osm_type": "node",
+   "place_id": 252394946,
+   "place_rank": 30,
+   "type": "bus_stop"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9738049",
+    "12.9739049",
+    "77.5358764",
+    "77.5359764"
+   ],
+   "category": "amenity",
+   "display_name": "Kottkkal Arya Vaidya Shala, Vijayanagar Water Tank Road, M C Layout, Dr. Vishnuvardhan Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560040, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9738549",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5359264",
+   "name": "Kottkkal Arya Vaidya Shala",
+   "osm_id": 2487658329,
+   "osm_type": "node",
+   "place_id": 249740401,
+   "place_rank": 30,
+   "type": "pharmacy"
+  }
+ ],
+ "West Bangalore, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0122928",
+    "13.0294474",
+    "77.5586420",
+    "77.5726673"
+   ],
+   "category": "amenity",
+   "display_name": "Indian Institute of Science, CV Raman Road, Malleswaram, Sadashiva Nagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560012, India",
+   "importance": 0.5113978532928073,
+   "lat": "13.0222347",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5671832",
+   "name": "Indian Institute of Science",
+   "osm_id": 9676004,
+   "osm_type": "relation",
+   "place_id": 252191582,
+   "place_rank": 30,
+   "type": "university"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9498508",
+    "12.9559401",
+    "77.5135338",
+    "77.5184044"
+   ],
+   "category": "amenity",
+   "display_name": "National Law School of India University, NLSIU Road, Teacher's Colony, Nagarbhavi, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560056, India",
+   "importance": 0.4013947720587043,
+   "lat": "12.9529035",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5158003",
+   "name": "National Law School of India University",
+   "osm_id": 1054241433,
+   "osm_type": "way",
+   "place_id": 249741884,
+   "place_rank": 30,
+   "type": "university"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9228299",
+    "12.9261467",
+    "77.6216778",
+    "77.6241022"
+   ],
+   "category": "landuse",
+   "display_name": "Survey of India Quarters, Kormangala West, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "12.9238965",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6229652",
+   "name": "Survey of India Quarters",
+   "osm_id": 1126717608,
+   "osm_type": "way",
+   "place_id": 249150470,
+   "place_rank": 24,
+   "type": "residential"
+  }
+ ],
+ "Whitefield, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9907428",
+    "13.0007428",
+    "77.7529489",
+    "77.7629489"
+   ],
+   "category": "railway",
+   "display_name": "Whitefield (Kadugodi), SH35, Belathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India",
+   "importance": 0.3281491818164103,
+   "lat": "12.9957428",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7579489",
+   "name": "Whitefield (Kadugodi)",
+   "osm_id": 5760197744,
+   "osm_type": "node",
+   "place_id": 253173185,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "12.9913995",
+    "13.0013995",
+    "77.7564229",
+    "77.7664229"
+   ],
+   "category": "railway",
+   "display_name": "Whitefield, Post Office Road, Kadugodi, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560067, India",
+   "importance": 0.25352702198722055,
+   "lat": "12.9963995",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7614229",
+   "name": "Whitefield",
+   "osm_id": 1177705836,
+   "osm_type": "node",
+   "place_id": 253168402,
+   "place_rank": 30,
+   "type": "station"
+  },
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "12.9515328",
+    "12.9767407",
+    "77.7309876",
+    "77.7643397"
+   ],
+   "category": "boundary",
+   "display_name": "Whitefield, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560066, India",
+   "importance": 0.21080589711721126,
+   "lat": "12.9696365",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7497448",
+   "name": "Whitefield",
+   "osm_id": 19883364,
+   "osm_type": "relation",
+   "place_id": 252071409,
+   "place_rank": 20,
+   "type": "administrative"
+  }
+ ],
+ "Wilson Garden, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "quarter",
+   "boundingbox": [
+    "12.9389339",
+    "12.9589339",
+    "77.5868273",
+    "77.6068273"
+   ],
+   "category": "place",
+   "display_name": "Wilson Garden, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+   "importance": 0.1334042778667887,
+   "lat": "12.9489339",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5968273",
+   "name": "Wilson Garden",
+   "osm_id": 429921851,
+   "osm_type": "node",
+   "place_id": 252292471,
+   "place_rank": 20,
+   "type": "quarter"
+  },
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9487486",
+    "12.9488486",
+    "77.5973810",
+    "77.5974810"
+   ],
+   "category": "amenity",
+   "display_name": "Wilson Garden, 10th Cross Road, Vinayaka Nagara, Wilson Garden, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9487986",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5974310",
+   "name": "Wilson Garden",
+   "osm_id": 3302507156,
+   "osm_type": "node",
+   "place_id": 252069173,
+   "place_rank": 30,
+   "type": "post_office"
+  },
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9512796",
+    "12.9513796",
+    "77.5951672",
+    "77.5952672"
+   ],
+   "category": "highway",
+   "display_name": "Wilson Garden Police Station, Siddaiah Road, Vinayaka Nagara, Shanti Nagar, Hombegowda Nagara, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560027, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9513296",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5952172",
+   "name": "Wilson Garden Police Station",
+   "osm_id": 6019408109,
+   "osm_type": "node",
+   "place_id": 251996721,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
+ "Yelahanka, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0806982",
+    "13.1206982",
+    "77.5763454",
+    "77.6163454"
+   ],
+   "category": "place",
+   "display_name": "Yelahanka, Yelahanka Old Town, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, 560064, India",
+   "importance": 0.14673761120012202,
+   "lat": "13.1006982",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5963454",
+   "name": "Yelahanka",
+   "osm_id": 430143744,
+   "osm_type": "node",
+   "place_id": 252985930,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "industrial",
+   "boundingbox": [
+    "13.0981989",
+    "13.0991195",
+    "77.5698678",
+    "77.5707656"
+   ],
+   "category": "landuse",
+   "display_name": "Yelahanka, Atturu, Attur, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.0986677",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5703182",
+   "name": "Yelahanka",
+   "osm_id": 386182133,
+   "osm_type": "way",
+   "place_id": 253526881,
+   "place_rank": 24,
+   "type": "industrial"
+  },
+  {
+   "addresstype": "construction",
+   "boundingbox": [
+    "13.1014991",
+    "13.1024921",
+    "77.6002765",
+    "77.6009175"
+   ],
+   "category": "landuse",
+   "display_name": "Yelahanka (u/c), Akash Ward, Bengaluru North City Corporation, Bengaluru, Yelahanka taluku, Bengaluru Urban, Karnataka, India",
+   "importance": 0.08007094453345538,
+   "lat": "13.1018701",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6006472",
+   "name": "Yelahanka (u/c)",
+   "osm_id": 1236276591,
+   "osm_type": "way",
+   "place_id": 253546266,
+   "place_rank": 24,
+   "type": "construction"
+  }
+ ],
+ "Yeshwantpur, Bengaluru, Karnataka, India": [
+  {
+   "addresstype": "suburb",
+   "boundingbox": [
+    "13.0021838",
+    "13.0421838",
+    "77.5330824",
+    "77.5730824"
+   ],
+   "category": "place",
+   "display_name": "Yeswanthpur, Yeshwanthpura, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560022, India",
+   "importance": 0.36831991052132845,
+   "lat": "13.0221838",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5530824",
+   "name": "Yeswanthpur",
+   "osm_id": 445363393,
+   "osm_type": "node",
+   "place_id": 253422515,
+   "place_rank": 19,
+   "type": "suburb"
+  },
+  {
+   "addresstype": "railway",
+   "boundingbox": [
+    "13.0182678",
+    "13.0282678",
+    "77.5448751",
+    "77.5548751"
+   ],
+   "category": "railway",
+   "display_name": "Yeshwantpur, Tumkur Road, Goraguntepalya, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560022, India",
+   "importance": 0.23822746059912708,
+   "lat": "13.0232678",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5498751",
+   "name": "Yeshwantpur",
+   "osm_id": 11941186869,
+   "osm_type": "node",
+   "place_id": 253413082,
+   "place_rank": 30,
+   "type": "station"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+# add per app as needed:
+# lightgbm
+# statsmodels
