@@ -11,15 +11,21 @@ export const dynamic = 'force-dynamic';
 export const metadata = { title: 'How it works' };
 
 const DIAGRAM = `flowchart LR
-  U([You in the browser]) --> UI[Next.js UI<br/>CoreUI components]
-  UI --> API[API routes<br/>serverless]
-  API --> DB[(Postgres<br/>PGlite local · Neon prod)]
-  API --> AI{{AI layer<br/>cache + queue}}
-  AI -->|mock| FX[Saved fixtures]
-  AI -->|live| G[Gemini API]
-  P[Offline Python pipeline<br/>pandas · scikit-learn] -->|clean CSVs| DB
-  E[Evals] --> DB
-  DB --> UI`;
+  subgraph Offline["Offline, run by hand (cached, rate-limited)"]
+    RAW[Zomato · Foursquare<br/>+ Overpass · Nominatim] --> PY[Python pipeline<br/>clean · de-dup · score]
+    PY --> PL[plans:build<br/>territories · beats]
+    PL --> ORS[routes:refresh<br/>OpenRouteService]
+  end
+  PL --> DB[(Postgres<br/>PGlite local · Neon prod)]
+  ORS --> DB
+  U([Browser]) --> UI[Next.js + CoreUI]
+  UI --> API[API routes]
+  API --> DB
+  API --> AI{{AI layer<br/>cache · budget · guards}}
+  AI -->|mock| FX[Saved answers]
+  AI -->|live| G[Gemini]
+  CRON[Vercel cron<br/>Mondays 08:30 IST] --> JOB[Monday job] --> DB
+  JOB --> OUT[Slack · email · WhatsApp<br/>or mocked to the Outbox]`;
 
 export default async function HowItWorks() {
   const evals = await listEvals().catch(() => []);
@@ -32,7 +38,7 @@ export default async function HowItWorks() {
       <CCard className="mb-4"><CCardBody>
         <h2 className="h5">Architecture & data flow</h2>
         <MermaidDiagram chart={DIAGRAM} />
-        <p className="small text-body-secondary mb-0">Heavy maths runs offline in Python and is stored as tables, so the website only reads data and calls the AI – it stays fast and inside free-tier limits.</p>
+        <p className="small text-body-secondary mb-0">Heavy maths and every call to the free map services run offline and are stored as tables, so the website only reads data and calls the AI: it stays fast and inside free-tier limits.</p>
       </CCardBody></CCard>
 
       <CRow className="g-3 mb-4">
@@ -45,6 +51,15 @@ export default async function HowItWorks() {
           <ul className="mb-0">{APP.models.map((m) => <li key={m.role} className="mb-1"><b>{m.role}</b> – {m.why} <code className="small">{m.env}</code></li>)}</ul>
         </CCardBody></CCard></CCol>
       </CRow>
+
+      <CCard className="mb-4"><CCardBody>
+        <h2 className="h5">Monday job and monthly review</h2>
+        <ul className="mb-0">
+          <li className="mb-1"><b>Every Monday</b> a Vercel cron runs <code>monday-beat-plans</code>: each rep’s week (stops, A-tier share, km per day), last month’s A-tier coverage and up to three rebalancing hints go to the sales lead by Slack, email (with every stop as a CSV) and a short WhatsApp note. Without keys the messages are mocked into the Outbox on <a href="/automations">Automations</a>.</li>
+          <li className="mb-1"><b>The monthly review</b> covers the last complete month, so a few visits logged this week don’t replace it; the running month can still be picked. Visits reps log on a beat page count in the month they happened, next to the clearly labelled simulated demo history.</li>
+          <li className="mb-0"><b>Rebalancing hints are plain maths</b> (A-tier backlog against the team average, border areas within 3 km). The smart model only explains them; when a logged visit changes a month’s numbers, the saved AI answer is set aside and a labelled rules-based review is used until Gemini is live.</li>
+        </ul>
+      </CCardBody></CCard>
 
       <CCard className="mb-4"><CCardBody>
         <h2 className="h5">AI usage today</h2>

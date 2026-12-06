@@ -45,7 +45,7 @@ export const APP = {
     'Plan each rep’s week: pick the best accounts in the territory, split them into compact days and order each day’s visits from 10:00 to 19:00 (2-opt; road routes from OpenRouteService once a key is set).',
     'Write a pitch for each stop from the restaurant’s data only (Arabic + English in the Gulf), then check it: no invented numbers, no phone numbers, no stereotypes, no dine-in talk for delivery kitchens.',
     'For a Gulf launch, run the capacity maths (reps × visits × conversion) and let the smart model turn those numbers into a launch memo.',
-    'Every Monday, send each rep’s week and the A-tier coverage to the sales lead; once a month, review coverage and suggest rebalancing.',
+    'Every Monday, send each rep’s week and last month’s A-tier coverage to the sales lead; once a month, review the last complete month (logged visits next to the labelled simulated history) and suggest rebalancing.',
   ],
   paidTier: [
     'Use the live POS/CRM pipeline (leads, demos, wins) instead of a simulated visit history, and learn conversion rates per segment.',

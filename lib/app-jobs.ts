@@ -4,11 +4,11 @@ import { notify } from './integrations/notify';
 import { sendEmail } from './integrations/email';
 import { sendWhatsApp } from './integrations/whatsapp';
 import { reviewData } from './queries';
-import { rebalanceHints } from './plan/review';
 import { DEFAULT_PLAN } from './plan/cities';
 import { DAY_NAMES } from './plan/beats';
 import { osmPin, redactPhones } from './domain';
 import type { JobDef } from './jobs';
+import { historyNote, rebalanceHints } from './plan/review';
 
 const csv = (rows: Record<string, unknown>[]) =>
   rows.length ? [Object.keys(rows[0]).join(','), ...rows.map((r) => Object.values(r).map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','))].join('\n') : '';
@@ -30,6 +30,8 @@ export interface WeekSummary {
   hints: { action: string; why: string }[];
   roadRoutes: boolean;
   monthLabel: string;
+  /** where last month's visits came from, e.g. "all simulated demo history" */
+  history: string;
   teamPenetration: number | null;
 }
 
@@ -69,6 +71,7 @@ export async function weekSummary(planId = DEFAULT_PLAN): Promise<WeekSummary | 
     roadRoutes,
     hints: hints.map((h) => ({ action: `Move ${h.unit} from Rep ${h.from} to Rep ${h.to}`, why: h.why })),
     monthLabel: review?.monthLabel ?? '',
+    history: review ? historyNote(review) : '',
     teamPenetration: aTotal && review?.totalVisits ? aVisited / aTotal : null,
     stops: stops.map((s) => ({
       rep: Number(s.rep), day: DAY_NAMES[Number(s.day) - 1], stop: Number(s.seq), arrive: s.arrive, restaurant: redactPhones(s.name),
@@ -94,7 +97,7 @@ export const APP_JOBS: JobDef[] = [
       const avgKm = w.reps.reduce((s, r) => s + r.kmPerDay, 0) / w.reps.length;
       const avgRandom = w.reps.reduce((s, r) => s + r.randomKmPerDay, 0) / w.reps.length;
       const routeNote = w.roadRoutes ? 'road distances (OpenRouteService)' : 'estimated straight-line distances';
-      const coverage = w.teamPenetration === null ? '' : ` ${w.monthLabel}: ${pct(w.teamPenetration)} of A-tier restaurants visited (simulated demo history).`;
+      const coverage = w.teamPenetration === null ? '' : ` ${w.monthLabel}: ${pct(w.teamPenetration)} of A-tier restaurants visited (${w.history}).`;
       const text = `Week of ${w.week}, Bangalore (${w.reps.length} reps): ${total} visits planned, ${aStops} of them A-tier. Average ${avgKm.toFixed(1)} km a day per rep vs ${avgRandom.toFixed(1)} km in random order (${routeNote}).${coverage}${w.hints.length ? ` Suggested: ${w.hints[0].action}.` : ''}`;
       const outbox = [
         await notify({
@@ -107,7 +110,7 @@ export const APP_JOBS: JobDef[] = [
         }),
         await sendEmail({
           subject: `Beat plans, week of ${w.week}: ${total} visits, ${aStops} A-tier`,
-          html: `<h2>Beat plans for the week of ${w.week}</h2><p>${text}</p><table border="1" cellpadding="4" cellspacing="0"><tr><th>Rep</th><th>Stops</th><th>A-tier</th><th>km/day</th><th>Street-matched</th><th>A-tier coverage</th></tr>${w.reps.map((r) => `<tr><td>${r.rep}</td><td>${r.stops}</td><td>${r.aStops}</td><td>${r.kmPerDay.toFixed(1)}</td><td>${pct(r.streetShare)}</td><td>${pct(r.aPenetration)}</td></tr>`).join('')}</table>${w.hints.length ? `<h3>Rebalancing hints</h3><ul>${w.hints.map((h) => `<li><b>${h.action}</b>: ${h.why}</li>`).join('')}</ul>` : ''}<p>Every stop is attached as a CSV with an OpenStreetMap link. Positions marked “approximate” are locality-level only.</p>`,
+          html: `<h2>Beat plans for the week of ${w.week}</h2><p>${text}</p><table border="1" cellpadding="4" cellspacing="0"><tr><th>Rep</th><th>Stops</th><th>A-tier</th><th>km/day</th><th>Street-matched</th><th>A-tier coverage</th></tr>${w.reps.map((r) => `<tr><td>${r.rep}</td><td>${r.stops}</td><td>${r.aStops}</td><td>${r.kmPerDay.toFixed(1)}</td><td>${pct(r.streetShare)}</td><td>${pct(r.aPenetration)}</td></tr>`).join('')}</table>${w.hints.length ? `<h3>Rebalancing hints</h3><ul>${w.hints.map((h) => `<li><b>${h.action}</b>: ${h.why}</li>`).join('')}</ul>` : ''}<p>Every stop is attached as a CSV with an OpenStreetMap link. Positions marked “approximate” are locality-level only.</p><p><a href="${appUrl()}/beat/1">Open the beat plans</a> · <a href="${appUrl()}/review">Open the monthly review</a></p>`,
           text,
           attachments: [{ filename: `beat-plans-${w.planId}.csv`, content: csv(w.stops), contentType: 'text/csv' }],
           source: 'monday-beat-plans',

@@ -11,7 +11,7 @@ import { aiMode, generateJSON, readFixture, type AiMeta } from './ai';
 import type { AccountView, ReviewView } from './queries';
 import type { LaunchInputs, LaunchResult, MarketRow } from './plan/capacity';
 import { outcomeLabel } from './domain';
-import type { RebalanceHint } from './plan/review';
+import { historyNote, type RebalanceHint } from './plan/review';
 
 export type TaskMeta = AiMeta | { mode: 'template'; model: 'rules'; latencyMs: number; note?: string };
 
@@ -413,11 +413,11 @@ export const reviewSchema = z.object({
 });
 export type Review = z.infer<typeof reviewSchema>;
 
-export type { RebalanceHint } from './plan/review';
+export { historyNote, reviewText, type RebalanceHint } from './plan/review';
 
 export function reviewFacts(v: ReviewView, hints: RebalanceHint[]): string[] {
   const lines = [
-    `Plan ${v.planId}, ${v.monthLabel}: ${v.totalVisits} visits logged (${Math.round(v.simulatedShare * 100)}% simulated demo history).`,
+    `Plan ${v.planId}, ${v.monthLabel}: ${v.totalVisits} visits logged (${historyNote(v)}).`,
     `Outcomes: ${Object.entries(v.outcomes).map(([k, n]) => `${outcomeLabel(k)} ${n}`).join(', ')}.`,
   ];
   for (const r of v.reps) {
@@ -428,8 +428,13 @@ export function reviewFacts(v: ReviewView, hints: RebalanceHint[]): string[] {
 }
 
 export function reviewPrompt(v: ReviewView, hints: RebalanceHint[]): string {
+  const source = !v.realVisits
+    ? 'The visits are a SIMULATED demo history: say so once, plainly.'
+    : v.realVisits === v.totalVisits
+      ? 'The visits were logged by the reps in the field.'
+      : `The visits mix ${v.realVisits} logged by reps with ${v.totalVisits - v.realVisits} from a SIMULATED demo history: say so once, plainly.`;
   return `You are a sales-operations analyst. Write the monthly territory review for a field-sales team selling a restaurant POS.
-Use ONLY these numbers. The visits are a SIMULATED demo history: say so once, plainly. Name reps as "Rep N".
+Use ONLY these numbers. ${source} Name reps as "Rep N".
 Cover coverage and A-tier penetration, what is working, and up to three rebalancing actions (use the candidates given).
 
 ${reviewFacts(v, hints).map((l) => `- ${l}`).join('\n')}`;
@@ -444,13 +449,13 @@ export function templateReview(v: ReviewView, hints: RebalanceHint[]): Review {
   const visitedA = v.reps.reduce((s, r) => s + r.aVisited, 0);
   const demos = v.reps.reduce((s, r) => s + r.demos, 0);
   const wins = v.reps.reduce((s, r) => s + r.wins, 0);
-  const sim = v.simulatedShare > 0 ? ' (simulated demo history)' : '';
+  const sim = !v.realVisits ? ' (simulated demo history)' : v.realVisits < v.totalVisits ? ` (${historyNote(v)})` : '';
   return {
     headline: `${v.monthLabel}: ${Math.round((visitedA / Math.max(1, totalA)) * 100)}% of A-tier restaurants visited, ${demos} booked a demo and ${wins} signed${sim}.`,
     findings: [
       `${v.totalVisits} visits across ${v.reps.length} reps; ${visitedA} of ${totalA} A-tier restaurants got at least one visit.`,
       best && worst && best.rep !== worst.rep
-        ? `Rep ${best.rep} reached ${Math.round(pen(best) * 100)}% of their A-tier list and Rep ${worst.rep} ${Math.round(pen(worst) * 100)}%: Rep ${worst.rep}'s territory holds ${worst.aTotal} A-tier restaurants against Rep ${best.rep}'s ${best.aTotal}, with the same number of visits.`
+        ? `Rep ${best.rep} reached ${Math.round(pen(best) * 100)}% of their A-tier list and Rep ${worst.rep} ${Math.round(pen(worst) * 100)}%: Rep ${worst.rep}'s territory holds ${worst.aTotal} A-tier restaurants against Rep ${best.rep}'s ${best.aTotal}, ${best.visits === worst.visits ? 'with the same number of visits' : `with ${worst.visits} visits against ${best.visits}`}.`
         : 'Reps reached similar shares of their A-tier lists.',
       `Visit outcomes: ${Object.entries(v.outcomes).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, n]) => `${outcomeLabel(k).toLowerCase()} ${n}`).join(', ')}.`,
     ],
@@ -458,7 +463,7 @@ export function templateReview(v: ReviewView, hints: RebalanceHint[]): Review {
     focus_next_month: [
       `Rep ${worst?.rep ?? 1}: work through unvisited A-tier restaurants first.`,
       'Turn this month’s demos into trials within two weeks.',
-      v.simulatedShare > 0 ? 'Log every real visit outcome so next month’s review uses field data instead of the simulated history.' : 'Keep logging every visit outcome; the review gets sharper with each month.',
+      v.realVisits < v.totalVisits ? 'Log every real visit outcome so next month’s review uses field data instead of the simulated history.' : 'Keep logging every visit outcome; the review gets sharper with each month.',
     ],
   };
 }
@@ -469,7 +474,11 @@ export async function getReview(v: ReviewView, hints: RebalanceHint[]): Promise<
   const basedOn = reviewFacts(v, hints);
   const t0 = Date.now();
   if (aiMode() === 'mock' && !fixtureHas('territory_review', key)) {
-    return { review: templateReview(v, hints), meta: { mode: 'template', model: 'rules', latencyMs: Date.now() - t0, note: 'No saved AI review for this month: written by rules from the same numbers (mock mode).' }, basedOn };
+    // The saved AI review is keyed by plan, month and visit count: a newly logged visit changes the numbers it was written from.
+    const note = v.realVisits
+      ? `Visits logged by reps changed ${v.monthLabel}’s numbers since the saved AI review was written: written by rules from the current numbers (mock mode).`
+      : 'No saved AI review for this month: written by rules from the same numbers (mock mode).';
+    return { review: templateReview(v, hints), meta: { mode: 'template', model: 'rules', latencyMs: Date.now() - t0, note }, basedOn };
   }
   try {
     const { data, meta } = await generateJSON(reviewPrompt(v, hints), reviewSchema, { task: 'territory_review', key, tier: 'smart' });

@@ -42,6 +42,8 @@ export const GLOSSARY: Record<string, string> = {
   'source coordinates': 'The position that comes with the source data: Foursquare for Riyadh, OpenStreetMap for the UAE cities.',
   'pin set': 'Which positions the day was planned on: street-matched where found (the real plan) or approximate pins only (to show what street matching is worth).',
   'a-tier penetration': 'Share of a rep’s A-tier restaurants that got at least one visit this month.',
+  'a-tier backlog': 'A-tier restaurants in a rep’s territory that have not had a visit this month. The rebalancing hints compare backlogs, not visit counts.',
+  rebalancing: 'A suggestion to hand one border neighbourhood from a rep with a big A-tier backlog (over 10% and at least 3 above the team average) to a neighbouring rep below average, within 3 km. Plain maths; the AI only explains it.',
   'months to cover': 'How long until every target restaurant has had a first visit, given the reps, visits per day and travel time.',
   density: 'Restaurants per square kilometre of the area they actually occupy. Denser targets mean shorter drives between visits.',
   'demo rate': 'Share of first visits where the owner agrees to a product demo. An assumption: track it in the first month and update it.',

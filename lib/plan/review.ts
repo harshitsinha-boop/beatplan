@@ -3,6 +3,7 @@
  * the month's visits: the AI review only explains these, it never invents moves of its own.
  */
 import { haversineKm, type LatLon } from './geo';
+import type { Review } from '../tasks';
 
 export interface HintUnit extends LatLon { id: string; name: string; rep: number; nA: number }
 export interface RepLoad { rep: number; aTotal: number; aVisited: number }
@@ -61,4 +62,22 @@ export function rebalanceHints(units: HintUnit[], reps: RepLoad[], max = 3): Reb
     backlog.set(best.to, theirs + best.u.nA);
   }
   return hints;
+}
+
+/* ---- text helpers shared by the review page (browser) and the AI task (server) ---- */
+
+/** Where the month's visits came from, in words: simulated demo history, reps' own logs, or a mix. */
+export function historyNote(v: { totalVisits: number; realVisits: number }): string {
+  const sim = v.totalVisits - v.realVisits;
+  if (!v.realVisits) return 'all simulated demo history';
+  if (!sim) return 'all logged by reps';
+  return `${v.realVisits.toLocaleString('en-GB')} logged by reps, ${sim.toLocaleString('en-GB')} simulated demo history`;
+}
+
+/** The review as plain text (copy / edit in the AI draft card). */
+export function reviewText(r: Review): string {
+  const out = [r.headline, '', 'Findings', ...r.findings.map((f) => `• ${f}`)];
+  if (r.rebalancing.length) out.push('', 'Rebalancing', ...r.rebalancing.map((h) => `• ${h.action}: ${h.why}`));
+  out.push('', 'Focus next month', ...r.focus_next_month.map((f) => `• ${f}`));
+  return out.join('\n');
 }

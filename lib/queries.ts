@@ -1,7 +1,7 @@
 /** Server-side reads. Every function is a parameterised SQL query; nothing here calls an external API. */
 import { query } from './db';
 import { bandIndex, SEGMENTS } from './domain';
-import { CITIES, cityByKey, cityByName, parsePlanId } from './plan/cities';
+import { CITIES, PLAN_ID_RE, cityByKey, cityByName, parsePlanId } from './plan/cities';
 import { centroid, cv, haversineKm } from './plan/geo';
 import type { MarketRow } from './plan/capacity';
 
@@ -392,16 +392,46 @@ export interface ReviewRep {
   trials: number; wins: number; notInterested: number; closed: number; potential: number;
 }
 export interface ReviewView {
-  planId: string; month: string; monthLabel: string; simulatedShare: number; totalVisits: number; reps: ReviewRep[];
-  outcomes: Record<string, number>; units: UnitView[];
+  planId: string; month: string; monthLabel: string; simulatedShare: number; totalVisits: number;
+  /** visits reps logged themselves (simulated = 0) in this month */
+  realVisits: number;
+  reps: ReviewRep[]; outcomes: Record<string, number>; units: UnitView[];
+}
+export interface ReviewMonth { month: string; label: string; visits: number; real: number; complete: boolean }
+
+export const monthLabel = (month: string) =>
+  new Date(`${month}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const thisMonth = (now = new Date()) => now.toISOString().slice(0, 7);
+
+/** Months with logged visits for a plan, newest first. The current month is still running (complete = false). */
+export async function reviewMonths(planId: string, now = new Date()): Promise<ReviewMonth[]> {
+  const rows = await query<any>(
+    `SELECT to_char(visited_on, 'YYYY-MM') AS m, count(*) AS n, count(*) FILTER (WHERE simulated = 0) AS real
+     FROM visits WHERE plan_id = $1 GROUP BY 1 ORDER BY 1 DESC`, [planId]);
+  const cur = thisMonth(now);
+  return rows.map((r) => ({ month: r.m, label: monthLabel(r.m), visits: Number(r.n), real: Number(r.real), complete: r.m < cur }));
 }
 
-export async function reviewData(planId = 'blr-6'): Promise<ReviewView | null> {
+/**
+ * The month a review covers by default: the latest COMPLETE month with visits, so a few visits logged this week
+ * don't replace last month's review with a near-empty one. Falls back to the current month when it is all there is.
+ */
+export function defaultReviewMonth(months: ReviewMonth[]): string {
+  return (months.find((m) => m.complete) ?? months[0])?.month ?? '';
+}
+
+/** Plans whose territories can be reviewed (Bangalore: the restaurant list the totals come from) and that have visits. */
+export async function reviewPlans(): Promise<string[]> {
+  const rows = await query<any>(`SELECT DISTINCT plan_id FROM visits WHERE plan_id LIKE 'blr-%'`);
+  return rows.map((r) => r.plan_id as string).filter((p) => PLAN_ID_RE.test(p)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+}
+
+export async function reviewData(planId = 'blr-6', monthIn?: string, now = new Date()): Promise<ReviewView | null> {
   const plan = await getTerritoryPlan(planId);
   if (!plan) return null;
-  const [m] = await query<any>(`SELECT to_char(max(visited_on), 'YYYY-MM') AS m FROM visits WHERE plan_id = $1`, [planId]);
-  if (!m?.m) return { planId, month: '', monthLabel: '', simulatedShare: 0, totalVisits: 0, reps: [], outcomes: {}, units: plan.units };
-  const month: string = m.m;
+  const months = await reviewMonths(planId, now);
+  const month = monthIn && months.some((m) => m.month === monthIn) ? monthIn : defaultReviewMonth(months);
+  if (!month) return { planId, month: '', monthLabel: '', simulatedShare: 0, totalVisits: 0, realVisits: 0, reps: [], outcomes: {}, units: plan.units };
   const visits = await query<any>(
     `SELECT v.rep, v.account_id, v.outcome, v.simulated, i.tier FROM visits v JOIN icp_scores i ON i.account_id = v.account_id
      WHERE v.plan_id = $1 AND to_char(v.visited_on, 'YYYY-MM') = $2`, [planId, month]);
@@ -423,9 +453,9 @@ export async function reviewData(planId = 'blr-6'): Promise<ReviewView | null> {
     };
   });
   for (const v of visits) outcomes[v.outcome] = (outcomes[v.outcome] ?? 0) + 1;
-  const label = new Date(`${month}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   return {
-    planId, month, monthLabel: label, totalVisits: visits.length,
+    planId, month, monthLabel: monthLabel(month), totalVisits: visits.length,
+    realVisits: visits.filter((v) => Number(v.simulated) === 0).length,
     simulatedShare: visits.length ? visits.filter((v) => Number(v.simulated) === 1).length / visits.length : 0,
     reps, outcomes, units: plan.units,
   };
