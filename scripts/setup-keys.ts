@@ -2,18 +2,32 @@ import './_env';
 import fs from 'node:fs';
 import readline from 'node:readline/promises';
 import { spawnSync } from 'node:child_process';
+import { Writable } from 'node:stream';
 
 /**
  * Interactive "keys come last" checklist. Run: npm run setup:keys
  * Safe to re-run: every step can be skipped and values are only written to .env.local (gitignored) or Vercel.
+ * Keys, tokens and connection strings are typed with hidden input and never printed.
+ * Order: Gemini → Neon → OpenRouteService road routes (offline, into Neon) → optional integrations + CRON_SECRET
+ *        → GitHub (push the existing history) → Vercel (env + deploy) → smoke test on the production URL.
  */
-const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
+// Output goes through a stream that can be muted, so secrets are not echoed while typed or pasted.
+let muted = false;
+const out = Object.assign(new Writable({ write(chunk, _enc, cb) { if (!muted) process.stdout.write(chunk); cb(); } }), { isTTY: process.stdout.isTTY, columns: process.stdout.columns });
+const rl = readline.createInterface({ input: process.stdin, output: out, terminal: Boolean(process.stdin.isTTY) });
+
 const ask = async (q: string, def = '') => ((await rl.question(`${q}${def ? ` [${def}]` : ''}: `)).trim() || def);
+/** Hidden input for secrets: nothing is echoed while typing or pasting. */
+async function askSecret(q: string): Promise<string> {
+  const p = rl.question(`${q} (hidden, press Enter when done): `);
+  muted = true;
+  try { return (await p).trim(); } finally { muted = false; process.stdout.write(process.stdin.isTTY ? '✓ received\n' : '\n'); }
+}
 const yes = async (q: string, def = true) => /^y/i.test(await ask(`${q} (y/n)`, def ? 'y' : 'n'));
 const step = (n: number, t: string) => console.log(`\n━━ Step ${n}: ${t} ━━`);
 const sh = (cmd: string, args: string[], opts: { input?: string; env?: NodeJS.ProcessEnv; quiet?: boolean } = {}) => {
   const r = spawnSync(cmd, args, { stdio: opts.quiet ? ['pipe', 'pipe', 'pipe'] : opts.input ? ['pipe', 'inherit', 'inherit'] : 'inherit', input: opts.input, env: { ...process.env, ...opts.env }, encoding: 'utf8' });
-  return { ok: r.status === 0, out: String(r.stdout ?? '').trim() };
+  return { ok: r.status === 0, out: String(r.stdout ?? '').trim(), err: String(r.stderr ?? '').trim() };
 };
 const has = (c: string) => sh('which', [c], { quiet: true }).ok;
 
@@ -32,7 +46,7 @@ const repoName = await ask('GitHub repo / Vercel project name', JSON.parse(fs.re
 step(1, 'Gemini API key (free)');
 if (await yes('Set up Gemini now?')) {
   console.log('Get a free key: https://aistudio.google.com/apikey');
-  const key = await ask('Paste GEMINI_API_KEY (stored only in .env.local)');
+  const key = await askSecret('Paste GEMINI_API_KEY (stored only in .env.local)');
   if (key) {
     setEnv('GEMINI_API_KEY', key);
     sh('npx', ['tsx', 'scripts/ai-models.ts', '--write']);
@@ -41,7 +55,7 @@ if (await yes('Set up Gemini now?')) {
     const smoke = sh('npx', ['tsx', '-e', `import './scripts/_env'; const {generateText}=await import('./lib/ai'); const r=await generateText('Reply with the single word: ready',{task:'smoke'}); console.log('Gemini replied:', r.data.trim(), r.meta.model, r.meta.latencyMs+'ms')`]);
     console.log(smoke.ok ? '✅ Gemini smoke test passed' : '❌ Gemini smoke test failed – check key / model ids in .env.local');
     summary.gemini = smoke.ok ? 'ok' : 'FAILED';
-    if (smoke.ok && (await yes('Re-record fixtures from live Gemini now (npm run ai:record)?', false))) sh('npm', ['run', 'ai:record']);
+    if (smoke.ok && (await yes('Re-record fixtures from live Gemini now (npm run ai:record)? Claude can do this afterwards and re-run the tests', false))) sh('npm', ['run', 'ai:record']);
   }
 }
 
@@ -51,14 +65,15 @@ if (await yes('Set up Neon now?')) {
   let url = '';
   if (has('neonctl') && (await yes('Create a Neon project with neonctl?', false))) {
     sh('neonctl', ['projects', 'create', '--name', repoName]);
-    url = await ask('Paste the connection string neonctl printed (pooled)');
+    url = await askSecret('Paste the connection string neonctl printed (pooled)');
   } else {
-    console.log('Create a project at https://console.neon.tech → copy the pooled connection string.');
-    url = await ask('Paste DATABASE_URL');
+    console.log(`Create a project named "${repoName}" at https://console.neon.tech → Connect → copy the pooled connection string.`);
+    url = await askSecret('Paste DATABASE_URL');
   }
   if (url) {
     setEnv('DATABASE_URL', url);
     setEnv('DB_MODE', 'neon');
+    console.log('Creating tables and loading data/processed (a few minutes)…');
     sh('npm', ['run', 'db:migrate']);
     sh('npm', ['run', 'db:load']);
     const count = sh('npx', ['tsx', '-e', `import './scripts/_env'; const {tableCount}=await import('./lib/db'); console.log('accounts rows:', await tableCount('accounts'))`]);
@@ -67,45 +82,67 @@ if (await yes('Set up Neon now?')) {
   }
 }
 
-// 3 ── Optional integrations
-step(3, 'Optional integrations (all skippable: mock mode works without them)');
+// 3 ── OpenRouteService (offline only: the key never goes to Vercel)
+step(3, 'OpenRouteService road routes (free, offline only)');
+if (await yes('Compute real road routes now?')) {
+  if (!process.env.ORS_API_KEY) {
+    console.log('Free key: https://openrouteservice.org/dev/#/signup → Dashboard → copy the key. It stays in .env.local and is NOT sent to Vercel.');
+    const key = await askSecret('Paste ORS_API_KEY');
+    if (key) setEnv('ORS_API_KEY', key);
+  }
+  if (process.env.ORS_API_KEY) {
+    if (process.env.DB_MODE !== 'neon') console.log('Note: DB_MODE is not neon, so routes go to the local database and the CSVs; run npm run db:load against Neon later.');
+    console.log('All seven default plans: 120 rep-days = 120 optimisations + 360 directions, about 10 minutes (cached, rate-limited).');
+    const r = sh('npm', ['run', 'routes:refresh']);
+    summary.routes = r.ok ? 'ok' : 'FAILED (re-run npm run routes:refresh; finished rep-days are cached)';
+    if (r.ok) sh('npm', ['run', 'eval'], { quiet: true }); // refresh the road-coverage eval in evals/REPORT.md
+  }
+}
+
+// 4 ── Optional integrations
+step(4, 'Optional integrations (all skippable: mock mode works without them)');
+// What Vercel gets in step 6. ORS_API_KEY is deliberately absent: routes are computed offline.
 const ENV_KEYS = ['DB_MODE', 'DATABASE_URL', 'AI_MODE', 'GEMINI_API_KEY', 'GEMINI_FAST_MODEL', 'GEMINI_SMART_MODEL', 'GEMINI_FALLBACK_MODEL', 'AI_DAILY_BUDGET', 'APP_URL', 'NEXT_PUBLIC_PORT_URL',
   'SLACK_WEBHOOK_URL', 'SLACK_CHANNEL_LABEL', 'TELEGRAM_BOT_TOKEN', 'TELEGRAM_CHAT_ID', 'RESEND_API_KEY', 'RESEND_TO', 'RESEND_FROM',
   'WHATSAPP_TOKEN', 'WHATSAPP_PHONE_NUMBER_ID', 'WHATSAPP_TO', 'LANGFUSE_PUBLIC_KEY', 'LANGFUSE_SECRET_KEY', 'LANGFUSE_BASE_URL', 'CRON_SECRET', 'DEMO_PASSCODE'];
 
-async function optional(name: string, help: string, fields: { k: string; q: string; def?: string }[], test?: string) {
+async function optional(name: string, help: string, fields: { k: string; q: string; def?: string; secret?: boolean }[], test?: string) {
   if (!(await yes(`Set up ${name}?`, false))) return;
   console.log(help);
-  for (const f of fields) { const v = await ask(f.q, f.def); if (v) setEnv(f.k, v); }
+  for (const f of fields) { const v = f.secret ? await askSecret(f.q) : await ask(f.q, f.def); if (v) setEnv(f.k, v); }
   if (test) {
     const r = sh('npx', ['tsx', 'scripts/test-send.ts', test]);
     summary[name] = r.ok ? 'ok' : 'FAILED';
-    console.log(r.ok ? `✅ ${name} test sent (vercel gets the values in step 5)` : `❌ ${name} test failed: read the message above, fix .env.local and re-run`);
+    console.log(r.ok ? `✅ ${name} test sent (Vercel gets the values in step 6)` : `❌ ${name} test failed: read the message above, fix .env.local and re-run`);
   }
 }
-await optional('Slack', 'Create an incoming webhook: https://api.slack.com/messaging/webhooks', [{ k: 'SLACK_WEBHOOK_URL', q: 'SLACK_WEBHOOK_URL' }, { k: 'SLACK_CHANNEL_LABEL', q: 'Channel name to show in the UI', def: '#beat-plans' }], 'slack');
-await optional('Telegram', 'Create a bot with @BotFather, send it a message, then get your chat id from https://api.telegram.org/bot<TOKEN>/getUpdates', [{ k: 'TELEGRAM_BOT_TOKEN', q: 'TELEGRAM_BOT_TOKEN' }, { k: 'TELEGRAM_CHAT_ID', q: 'TELEGRAM_CHAT_ID' }], 'telegram');
-await optional('Resend email', 'Free key: https://resend.com/api-keys . Until you verify a domain, RESEND_TO must be your own Resend account email.', [{ k: 'RESEND_API_KEY', q: 'RESEND_API_KEY' }, { k: 'RESEND_TO', q: 'RESEND_TO (your own email)' }], 'email');
-await optional('WhatsApp test number', 'Meta for Developers → your app → WhatsApp → API setup: https://developers.facebook.com/apps . Add and verify your phone as a recipient. The temporary token expires in ~24 h.', [{ k: 'WHATSAPP_TOKEN', q: 'WHATSAPP_TOKEN' }, { k: 'WHATSAPP_PHONE_NUMBER_ID', q: 'WHATSAPP_PHONE_NUMBER_ID' }, { k: 'WHATSAPP_TO', q: 'WHATSAPP_TO (your number, digits only with country code)' }], 'whatsapp');
-await optional('Langfuse tracing', 'Free Hobby project: https://cloud.langfuse.com → Settings → API keys', [{ k: 'LANGFUSE_PUBLIC_KEY', q: 'LANGFUSE_PUBLIC_KEY' }, { k: 'LANGFUSE_SECRET_KEY', q: 'LANGFUSE_SECRET_KEY' }, { k: 'LANGFUSE_BASE_URL', q: 'LANGFUSE_BASE_URL', def: 'https://cloud.langfuse.com' }], 'langfuse');
-if (await yes('Generate a CRON_SECRET (lets Vercel Cron run your scheduled jobs)?', false)) { setEnv('CRON_SECRET', (await import('node:crypto')).randomBytes(24).toString('hex')); console.log('✅ CRON_SECRET generated (not printed).'); }
-if (await yes('Set a DEMO_PASSCODE (required to press "Run now" once live sending is on)?', false)) { const p = await ask('DEMO_PASSCODE'); if (p) setEnv('DEMO_PASSCODE', p); }
+await optional('Slack', 'Create an incoming webhook: https://api.slack.com/messaging/webhooks', [{ k: 'SLACK_WEBHOOK_URL', q: 'SLACK_WEBHOOK_URL', secret: true }, { k: 'SLACK_CHANNEL_LABEL', q: 'Channel name to show in the UI', def: '#beat-plans' }], 'slack');
+await optional('Telegram', 'Create a bot with @BotFather, send it a message, then get your chat id from https://api.telegram.org/bot<TOKEN>/getUpdates', [{ k: 'TELEGRAM_BOT_TOKEN', q: 'TELEGRAM_BOT_TOKEN', secret: true }, { k: 'TELEGRAM_CHAT_ID', q: 'TELEGRAM_CHAT_ID' }], 'telegram');
+await optional('Resend email', 'Free key: https://resend.com/api-keys . Until you verify a domain, RESEND_TO must be your own Resend account email.', [{ k: 'RESEND_API_KEY', q: 'RESEND_API_KEY', secret: true }, { k: 'RESEND_TO', q: 'RESEND_TO (your own email)' }], 'email');
+await optional('WhatsApp test number', 'Meta for Developers → your app → WhatsApp → API setup: https://developers.facebook.com/apps . Add and verify your phone as a recipient. The temporary token expires in ~24 h.', [{ k: 'WHATSAPP_TOKEN', q: 'WHATSAPP_TOKEN', secret: true }, { k: 'WHATSAPP_PHONE_NUMBER_ID', q: 'WHATSAPP_PHONE_NUMBER_ID' }, { k: 'WHATSAPP_TO', q: 'WHATSAPP_TO (your number, digits only with country code)', secret: true }], 'whatsapp');
+await optional('Langfuse tracing', 'Free Hobby project: https://cloud.langfuse.com → Settings → API keys', [{ k: 'LANGFUSE_PUBLIC_KEY', q: 'LANGFUSE_PUBLIC_KEY' }, { k: 'LANGFUSE_SECRET_KEY', q: 'LANGFUSE_SECRET_KEY', secret: true }, { k: 'LANGFUSE_BASE_URL', q: 'LANGFUSE_BASE_URL', def: 'https://cloud.langfuse.com' }], 'langfuse');
+if (!process.env.CRON_SECRET && (await yes('Generate a CRON_SECRET (lets Vercel Cron run the Monday job)?', true))) { setEnv('CRON_SECRET', (await import('node:crypto')).randomBytes(24).toString('hex')); console.log('✅ CRON_SECRET generated (not printed).'); }
+if (await yes('Set a DEMO_PASSCODE (required to press "Run now" once live sending is on)?', false)) { const p = await askSecret('DEMO_PASSCODE'); if (p) setEnv('DEMO_PASSCODE', p); }
 
-// 4 ── GitHub
-step(4, 'GitHub repo');
+// 5 ── GitHub
+step(5, 'GitHub repo');
 let repoUrl = '';
-if (await yes('Create the public GitHub repo and push?')) {
+if (await yes('Create the public GitHub repo (if needed) and push?')) {
   if (!sh('gh', ['auth', 'status'], { quiet: true }).ok) { console.log('Run `gh auth login` in another terminal, then continue.'); await ask('Press Enter when done'); }
-  if (!fs.existsSync('.git')) sh('git', ['init', '-b', 'main']);
-  sh('git', ['add', '-A']);
-  sh('git', ['commit', '-m', 'Initial commit']);
-  const r = sh('gh', ['repo', 'create', repoName, '--public', '--source', '.', '--push']);
+  if (!fs.existsSync('.git')) { sh('git', ['init', '-b', 'main']); sh('git', ['add', '-A']); sh('git', ['commit', '-m', 'Initial commit']); }
+  // Commit only what this script changed (road routes and the refreshed eval report); never sweep in other files.
+  sh('git', ['add', '--', 'data/processed/beat_routes.csv', 'data/processed/beat_plans.csv', 'evals/REPORT.md'], { quiet: true });
+  if (!sh('git', ['diff', '--cached', '--quiet'], { quiet: true }).ok) {
+    sh('git', ['commit', '-q', '-m', 'Road routes from OpenRouteService\n\nnpm run routes:refresh for the seven default plans; evals/REPORT.md refreshed.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>']);
+  }
+  const hasOrigin = sh('git', ['remote', 'get-url', 'origin'], { quiet: true }).ok;
+  const r = hasOrigin ? sh('git', ['push', '-u', 'origin', 'HEAD']) : sh('gh', ['repo', 'create', repoName, '--public', '--source', '.', '--remote', 'origin', '--push']);
   repoUrl = sh('gh', ['repo', 'view', '--json', 'url', '-q', '.url'], { quiet: true }).out;
   summary.github = r.ok ? repoUrl : 'FAILED';
 }
 
-// 5 ── Vercel
-step(5, 'Vercel (Hobby)');
+// 6 ── Vercel
+step(6, 'Vercel (Hobby)');
 let liveUrl = '';
 if (await yes('Deploy to Vercel now?')) {
   if (!has('vercel')) console.log('Install the CLI first: npm i -g vercel');
@@ -117,23 +154,28 @@ if (await yes('Deploy to Vercel now?')) {
       sh('vercel', ['env', 'rm', k, 'production', '--yes'], { quiet: true });
       sh('vercel', ['env', 'add', k, 'production'], { input: v + '\n' });
     }
+    console.log('Building on Vercel (2–4 minutes)…');
     const d = sh('vercel', ['--prod', '--yes'], { quiet: true });
-    liveUrl = d.out.split('\n').pop() ?? '';
-    console.log(d.ok ? `✅ Deployed: ${liveUrl}` : '❌ Deploy failed – run `vercel --prod` to see the log');
-    console.log('Hobby limits check: API routes set maxDuration ≤ 30s (limit 60s); AI calls are queued + cached; cron runs once a day (vercel.json); static assets < 100 MB.');
+    const deployment = (d.out.match(/https:\/\/[^\s]+\.vercel\.app/g) ?? []).pop() ?? '';
+    // The deployment's own URL can sit behind Vercel's login; the production alias (shortest *.vercel.app) is public.
+    const ins = sh('vercel', ['inspect', deployment], { quiet: true });
+    const aliases = [...new Set(`${ins.out}\n${ins.err}`.match(/https:\/\/[a-z0-9-]+\.vercel\.app/g) ?? [])].filter((u) => u !== deployment).sort((a, b) => a.length - b.length);
+    liveUrl = aliases[0] ?? deployment;
+    console.log(d.ok ? `✅ Deployed: ${liveUrl}` : `❌ Deploy failed – run \`vercel --prod\` to see the log\n${d.err.split('\n').slice(-15).join('\n')}`);
+    if (d.ok && repoUrl) sh('gh', ['repo', 'edit', '--homepage', liveUrl], { quiet: true });
     summary.vercel = d.ok ? liveUrl : 'FAILED';
   }
 }
 
-// 6 ── Smoke test
-step(6, 'Smoke test the production URL');
+// 7 ── Smoke test
+step(7, 'Smoke test the production URL');
 if (liveUrl && (await yes('Run the smoke test against production?'))) {
   const r = sh('npx', ['tsx', 'scripts/smoke-test.ts', liveUrl, ...(process.env.AI_MODE === 'live' ? ['--live'] : [])]);
   summary.smoke = r.ok ? 'passed' : 'FAILED';
 }
 
-// 7 ── Summary
-step(7, 'Done');
+// 8 ── Summary
+step(8, 'Done');
 console.log(`Live URL : ${liveUrl || '(not deployed)'}\nRepo URL : ${repoUrl || '(not created)'}\nChecks   : ${JSON.stringify(summary)}`);
-console.log(`\nRecord in the demo video (≈2 min, see docs/DEMO.md):\n 1. Home hero + the numbers\n 2. ▶ 60-second tour\n 3. Click "Why?" on a score\n 4. Generate + edit an AI draft (note the ✨ badge and sources)\n 5. How-it-works diagram + Evals page`);
+console.log('\nNext (Claude can do these): re-record the saved AI answers and re-run the tests, regenerate the pitch hand-check with live pitches, a small live eval, and the hub entry. Demo script: docs/DEMO.md.');
 rl.close();

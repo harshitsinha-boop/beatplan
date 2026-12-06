@@ -1,5 +1,5 @@
 # BeatPlan
-[![CI](https://github.com/YOUR-USER/beatplan/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USER/beatplan/actions/workflows/ci.yml)
+[![CI](https://github.com/harshitsinha-boop/beatplan/actions/workflows/ci.yml/badge.svg)](https://github.com/harshitsinha-boop/beatplan/actions/workflows/ci.yml)
 > Which restaurants should my reps visit this week, in what order, with what pitch? Bangalore today; Riyadh and the UAE beyond Dubai next.
 
 ![30-second demo GIF](docs/demo.gif) <!-- placeholder: record and drop docs/demo.gif -->

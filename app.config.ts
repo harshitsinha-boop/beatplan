@@ -5,7 +5,7 @@
 export const APP = {
   name: 'BeatPlan',
   tagline: 'Which restaurants should my reps visit this week, in what order, with what pitch? Bangalore today; Riyadh and the UAE beyond Dubai next.',
-  repoUrl: 'https://github.com/YOUR-USER/beatplan',
+  repoUrl: 'https://github.com/harshitsinha-boop/beatplan',
   problem: 'Field reps selling restaurant software waste their days on weak leads and zig-zag routes, and nobody knows how many reps a new Gulf city needs.',
   agent: 'BeatPlan scores every restaurant for fit, splits the city into fair rep territories, plans each rep’s Monday–Friday route, writes a pitch per stop (Arabic too), and sizes a GCC launch.',
   dataNote: {

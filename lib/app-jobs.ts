@@ -13,7 +13,9 @@ import { historyNote, rebalanceHints } from './plan/review';
 const csv = (rows: Record<string, unknown>[]) =>
   rows.length ? [Object.keys(rows[0]).join(','), ...rows.map((r) => Object.values(r).map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','))].join('\n') : '';
 
-const appUrl = () => process.env.APP_URL || 'http://localhost:3000';
+/** Links in messages: APP_URL if set, else Vercel's production domain (a system env var on Vercel), else local dev. */
+const appUrl = () =>
+  process.env.APP_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000');
 
 /** Monday of the week containing `d`, as "8 Dec 2026". */
 function weekOf(d = new Date()): string {
