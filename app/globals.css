@@ -41,6 +41,9 @@ body { background: var(--cui-tertiary-bg); }
 .bar-track { background: var(--cui-tertiary-bg); border-radius: .25rem; height: .5rem; overflow: hidden; }
 .bar-fill { height: 100%; border-radius: .25rem; }
 .print-only { display: none; }
+@media (min-width: 992px) { .sticky-lg { position: sticky; top: 5rem; } }
+.route-table td { white-space: nowrap; }
+.route-table thead th { vertical-align: bottom; }
 
 @media print {
   .sidebar, .header, .footer, .no-print, .skip-link, .driver-popover, .toaster { display: none !important; }

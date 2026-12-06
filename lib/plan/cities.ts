@@ -36,6 +36,12 @@ export const planId = (key: string, n: number, method: 'balanced' | 'naive' = 'b
 export const DEFAULT_PLAN = 'blr-6';
 export const CUSTOM_PLAN = 'blr-custom';
 
+const KEYS = CITIES.map((c) => c.key).join('|');
+/** Restaurant ids look like blr-08609 / ruh-09492 / shj-00033. */
+export const ACCOUNT_ID_RE = new RegExp(`^(?:${KEYS})-\\d{5,6}$`);
+/** Plans with beats: blr-6, ruh-6, auh-2, blr-custom (never the -naive baselines). */
+export const PLAN_ID_RE = new RegExp(`^(?:${KEYS})-(?:\\d{1,2}|custom)$`);
+
 /** Parse 'blr-6' / 'blr-6-naive' / 'blr-custom' */
 export function parsePlanId(id: string): { key: string; n: number | null; naive: boolean; custom: boolean } {
   const [key, n, tag] = id.split('-');

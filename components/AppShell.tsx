@@ -11,6 +11,13 @@ import { ToastProvider } from './OutboxToast';
 
 const THEME_KEY = 'coreui-theme';
 
+/** A nav entry is active on its own page and on its sub-pages: "Beat plan" (/beat/3) stays lit on /beat/5. */
+function navActive(pathname: string, href: string): boolean {
+  if (pathname === href) return true;
+  const section = href.split('/')[1];
+  return !!section && pathname.split('/')[1] === section;
+}
+
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -40,7 +47,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <CSidebarNav>
           {APP.nav.map((n) => (
             <li className="nav-item" key={n.href}>
-              <Link href={n.href} className={`nav-link${pathname === n.href ? ' active' : ''}`} data-tour={n.href === '/how-it-works' ? 'nav-how' : undefined}>
+              <Link href={n.href} className={`nav-link${navActive(pathname, n.href) ? ' active' : ''}`} aria-current={navActive(pathname, n.href) ? 'page' : undefined} data-tour={n.href === '/how-it-works' ? 'nav-how' : undefined}>
                 <CIcon customClassName="nav-icon" icon={(icons as any)[n.icon]} />
                 {n.label}
               </Link>

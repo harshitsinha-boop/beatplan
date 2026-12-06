@@ -1,6 +1,6 @@
 # BeatPlan eval report
 
-_Generated 2026-12-06T04:03:07.876Z · AI mode: **mock** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
+_Generated 2026-12-06T04:23:41.449Z · AI mode: **mock** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
 
 Targets were set from what the use case needs before results were seen, and are never lowered to make a metric pass. "–" = reported for context, no target.
 

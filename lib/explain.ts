@@ -36,6 +36,8 @@ export const GLOSSARY: Record<string, string> = {
   'street-matched': 'The pin sits on the restaurant’s street, building or the venue itself, found once by an OpenStreetMap address lookup.',
   approximate: 'Zomato gives only the neighbourhood, so the pin is a fixed spot within about 600 m of the neighbourhood centre.',
   'match rate': 'Share of beat-plan addresses that Nominatim could place on their street, building or venue.',
+  'source coordinates': 'The position that comes with the source data: Foursquare for Riyadh, OpenStreetMap for the UAE cities.',
+  'pin set': 'Which positions the day was planned on: street-matched where found (the real plan) or approximate pins only (to show what street matching is worth).',
   'a-tier penetration': 'Share of a rep’s A-tier restaurants that got at least one visit this month.',
   'months to cover': 'How long until every target restaurant has had a first visit, given the reps, visits per day and travel time.',
   'market multiplier': 'If you think the data lists only part of the market (OpenStreetMap is incomplete), scale the counts up.',

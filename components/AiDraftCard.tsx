@@ -33,15 +33,18 @@ export function AiDraftCard({
   const [copied, setCopied] = useState(false);
   useEffect(() => { setText(body ?? ''); setEditing(false); }, [body]);
 
+  // A rules-based fallback is not AI output: say so instead of showing the AI badge.
+  const rules = meta?.mode === 'template';
   const modeNote = meta
-    ? meta.mode === 'mock' ? 'Saved demo response (AI_MODE=mock)' : meta.mode === 'cache' ? `Cached ${meta.model} answer` : `Live ${meta.model} · ${meta.latencyMs} ms`
+    ? rules ? 'Built by rules from the restaurant’s data (no AI call)'
+      : meta.mode === 'mock' ? 'Saved demo response (AI_MODE=mock)' : meta.mode === 'cache' ? `Cached ${meta.model} answer` : `Live ${meta.model} · ${meta.latencyMs} ms`
     : '';
 
   return (
     <CCard className="h-100">
       <CCardHeader className="d-flex align-items-center gap-2 flex-wrap">
         <strong>{title}</strong>
-        <CBadge className="ai-badge" shape="rounded-pill">✨ AI draft</CBadge>
+        {rules ? <CBadge color="secondary" shape="rounded-pill">⚙ Rules-based draft</CBadge> : <CBadge className="ai-badge" shape="rounded-pill">✨ AI draft</CBadge>}
         <div className="ms-auto d-flex gap-2">
           {onRegenerate && <CButton size="sm" color="secondary" variant="outline" onClick={onRegenerate} disabled={loading || !body}>↻ Regenerate</CButton>}
           <CButton size="sm" color="secondary" variant="outline" onClick={() => setEditing((e) => !e)} disabled={!body}>{editing ? 'Done' : '✎ Edit'}</CButton>
