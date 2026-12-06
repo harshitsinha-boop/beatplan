@@ -45,7 +45,7 @@ describe('mock mode writes mocked Outbox rows (no keys)', () => {
     const row = await lastOutbox();
     expect(row.status).toBe('mocked');
     expect(row.channel).toBe('slack');
-    expect(row.target_label).toBe('#ops-alerts');
+    expect(row.target_label).toBe('#beat-plans');
   });
   it('email (no raw address, attachments logged by name only)', async () => {
     const r = await sendEmail({ subject: 'S', text: 'body', attachments: [{ filename: 'a.csv', content: 'x,y' }], source: 'test' });

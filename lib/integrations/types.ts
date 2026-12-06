@@ -7,7 +7,7 @@ export interface SendResult {
   channel: Channel;
   status: SendStatus;
   targetLabel: string;
-  /** Toast text, e.g. "Sent to Slack #ops-alerts ✓" */
+  /** Toast text, e.g. "Sent to Slack #beat-plans ✓" */
   message: string;
   error?: string;
 }

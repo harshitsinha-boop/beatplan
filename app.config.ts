@@ -61,7 +61,6 @@ export const APP = {
     whatsapp: 'Sends the owner a short WhatsApp note with the week’s headline numbers.',
     langfuse: 'Records every AI call (task, model, time, tokens, cache hit) so it can be inspected.',
     fx: 'Shows Gulf launch numbers in SAR, AED and ₹ at the latest central-bank rate.',
-    ics: 'Builds a calendar invite for a rep’s follow-up visit.',
     walink: '“Send to rep’s WhatsApp”: opens WhatsApp on your own phone with the day’s stop list and OpenStreetMap directions. No number is stored.',
   },
   currency: 'INR' as 'INR' | 'AED' | 'USD',

@@ -9,7 +9,7 @@ export const useSendToast = () => useContext(Ctx);
 
 const COLOR = { sent: 'success', mocked: 'secondary', failed: 'danger' } as const;
 
-/** Small toasts after any action that sends something: "Sent to Slack #ops-alerts ✓" / "Mock mode: would send…". */
+/** Small toasts after any action that sends something: "Sent to Slack #beat-plans ✓" / "Mock mode: would send…". */
 export function ToastProvider({ children }: { children: React.ReactNode }) {
   const [toasts, setToasts] = useState<{ id: number; msg: string; color: string }[]>([]);
   const push = useCallback<Push>((r) => {

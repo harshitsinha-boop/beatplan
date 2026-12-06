@@ -22,7 +22,6 @@ export const INTEGRATIONS: Integration[] = [
   { key: 'whatsapp', name: 'WhatsApp (Cloud API)', does: APP.integrations.whatsapp, env: ['WHATSAPP_TOKEN', 'WHATSAPP_PHONE_NUMBER_ID', 'WHATSAPP_TO'], docs: 'https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-messages', freeTier: 'Meta’s free test number can message up to 5 verified recipients', status: () => (whatsappLive() ? 'live' : 'mock') },
   { key: 'langfuse', name: 'Langfuse tracing', does: APP.integrations.langfuse, env: ['LANGFUSE_PUBLIC_KEY', 'LANGFUSE_SECRET_KEY', 'LANGFUSE_BASE_URL'], docs: 'https://langfuse.com/docs/observability/sdk/instrumentation', freeTier: 'Hobby plan: free, 50k units/month', status: () => (langfuseLive() ? 'live' : 'mock') },
   { key: 'fx', name: 'FX rates (Frankfurter)', does: APP.integrations.fx, env: [], docs: 'https://frankfurter.dev', freeTier: 'Free, no key', status: () => 'built-in' },
-  { key: 'ics', name: 'Calendar invites (.ics)', does: APP.integrations.ics, env: [], docs: 'https://datatracker.ietf.org/doc/html/rfc5545', freeTier: 'No API', status: () => 'built-in' },
   { key: 'walink', name: 'WhatsApp share links', does: APP.integrations.walink, env: [], docs: 'https://faq.whatsapp.com/5913398998672934', freeTier: 'No API (wa.me link)', status: () => 'built-in' },
 ];
 

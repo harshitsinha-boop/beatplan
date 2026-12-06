@@ -14,7 +14,7 @@ export function EvalsTable({ rows }: { rows: EvalRow[] }) {
               <CTableDataCell>{r.suite}</CTableDataCell>
               <CTableDataCell><Explain term={r.metric} text={r.detail || undefined}>{r.label}</Explain></CTableDataCell>
               <CTableDataCell className="text-end fw-semibold">{r.value}{r.unit}</CTableDataCell>
-              <CTableDataCell className="text-end text-body-secondary">{r.target === null ? '–' : `${r.target}${r.unit}`}</CTableDataCell>
+              <CTableDataCell className="text-end text-body-secondary">{r.target === null ? '–' : `${r.lower_is_better ? '≤' : '≥'} ${r.target}${r.unit}`}</CTableDataCell>
               <CTableDataCell><StatusPill tone={r.target === null ? 'neutral' : r.passed ? 'good' : 'warn'}>{r.target === null ? 'info' : r.passed ? 'pass' : 'below target'}</StatusPill></CTableDataCell>
               <CTableDataCell className="small text-body-secondary">{r.detail}</CTableDataCell>
             </CTableRow>

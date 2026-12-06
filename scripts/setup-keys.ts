@@ -83,7 +83,7 @@ async function optional(name: string, help: string, fields: { k: string; q: stri
     console.log(r.ok ? `✅ ${name} test sent (vercel gets the values in step 5)` : `❌ ${name} test failed: read the message above, fix .env.local and re-run`);
   }
 }
-await optional('Slack', 'Create an incoming webhook: https://api.slack.com/messaging/webhooks', [{ k: 'SLACK_WEBHOOK_URL', q: 'SLACK_WEBHOOK_URL' }, { k: 'SLACK_CHANNEL_LABEL', q: 'Channel name to show in the UI', def: '#ops-alerts' }], 'slack');
+await optional('Slack', 'Create an incoming webhook: https://api.slack.com/messaging/webhooks', [{ k: 'SLACK_WEBHOOK_URL', q: 'SLACK_WEBHOOK_URL' }, { k: 'SLACK_CHANNEL_LABEL', q: 'Channel name to show in the UI', def: '#beat-plans' }], 'slack');
 await optional('Telegram', 'Create a bot with @BotFather, send it a message, then get your chat id from https://api.telegram.org/bot<TOKEN>/getUpdates', [{ k: 'TELEGRAM_BOT_TOKEN', q: 'TELEGRAM_BOT_TOKEN' }, { k: 'TELEGRAM_CHAT_ID', q: 'TELEGRAM_CHAT_ID' }], 'telegram');
 await optional('Resend email', 'Free key: https://resend.com/api-keys . Until you verify a domain, RESEND_TO must be your own Resend account email.', [{ k: 'RESEND_API_KEY', q: 'RESEND_API_KEY' }, { k: 'RESEND_TO', q: 'RESEND_TO (your own email)' }], 'email');
 await optional('WhatsApp test number', 'Meta for Developers → your app → WhatsApp → API setup: https://developers.facebook.com/apps . Add and verify your phone as a recipient. The temporary token expires in ~24 h.', [{ k: 'WHATSAPP_TOKEN', q: 'WHATSAPP_TOKEN' }, { k: 'WHATSAPP_PHONE_NUMBER_ID', q: 'WHATSAPP_PHONE_NUMBER_ID' }, { k: 'WHATSAPP_TO', q: 'WHATSAPP_TO (your number, digits only with country code)' }], 'whatsapp');

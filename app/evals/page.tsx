@@ -12,11 +12,20 @@ export default async function EvalsPage() {
   return (
     <>
       <h1 className="h3">Evals – how well does it actually work?</h1>
-      <p className="small"><span className="badge bg-secondary">template demo</span> These results are for the example churn demo that ships with the starter.</p>
       <p className="text-body-secondary">Every number on the home page comes from this table. Evals are repeatable tests: re-run them any time with <code>npm run eval</code>.
+        Targets were set from what a sales team needs before any result was seen, and are never lowered to make a metric pass.
         Last run: {rows[0] ? new Date(rows[0].run_at).toUTCString() : 'never'} · AI mode: <b>{aiMode()}</b></p>
       <CCard><CCardBody>{rows.length ? <EvalsTable rows={rows} /> : <EvalsEmpty />}</CCardBody></CCard>
-      <p className="small text-body-secondary mt-3">Honest caveat: scores are measured on the same simulated data they were trained on, so treat them as a demonstration of the method, not a production benchmark.</p>
+      <div className="small text-body-secondary mt-3">
+        <p className="mb-1"><b>Honest caveats.</b></p>
+        <ul className="mb-0">
+          <li>Bangalore is a 2019 Zomato snapshot, Riyadh a 2021 Foursquare-derived file, and the UAE cities come from OpenStreetMap, which is incomplete.</li>
+          <li>“Tech-ready” means the restaurant took online orders on Zomato: a proxy, not observed POS usage. The model AUC is measured on restaurants and chains it never saw.</li>
+          <li>Route kilometres are straight-line estimates until road routes are computed with OpenRouteService; both are kept so they can be compared.</li>
+          <li>Pitch checks in mock mode run on saved example answers; the same checks run on live Gemini output. The AI judge runs only in live mode.</li>
+          <li>Field visits are a simulated demo history, so the monthly review shows the method, not real rep performance.</li>
+        </ul>
+      </div>
     </>
   );
 }

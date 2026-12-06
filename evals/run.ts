@@ -330,8 +330,8 @@ export async function runEvals(opts: { quiet?: boolean } = {}): Promise<EvalMetr
   for (const m of all) {
     const passed = m.target === undefined ? true : m.lowerIsBetter ? m.value <= m.target : m.value >= m.target;
     await query(
-      `INSERT INTO eval_results(suite, metric, label, value, unit, target, passed, headline, detail) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9)`,
-      [m.suite, m.metric, m.label, m.value, m.unit ?? '', m.target ?? null, passed, !!m.headline, m.detail ?? ''],
+      `INSERT INTO eval_results(suite, metric, label, value, unit, target, passed, headline, detail, lower_is_better) VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10)`,
+      [m.suite, m.metric, m.label, m.value, m.unit ?? '', m.target ?? null, passed, !!m.headline, m.detail ?? '', !!m.lowerIsBetter],
     );
   }
   const cell = (m: EvalMetric) => `${m.value}${m.unit ?? ''}`;

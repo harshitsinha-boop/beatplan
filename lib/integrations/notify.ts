@@ -29,7 +29,7 @@ export function slackBlocks(n: NotifyInput) {
 export async function notify(n: NotifyInput): Promise<SendResult> {
   const body = n.fields?.length ? `${n.text}\n${n.fields.map((f) => `${f.label}: ${f.value}`).join(' · ')}` : n.text;
   const base = { subject: n.title, body, payload: { level: n.level ?? 'info', link: n.link?.url }, source: n.source };
-  const label = process.env.SLACK_CHANNEL_LABEL?.trim() || '#ops-alerts';
+  const label = process.env.SLACK_CHANNEL_LABEL?.trim() || '#beat-plans';
 
   if (slackLive()) {
     try {
