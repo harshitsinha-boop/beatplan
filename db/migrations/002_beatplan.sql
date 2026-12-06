@@ -84,9 +84,9 @@ CREATE TABLE IF NOT EXISTS icp_scores (
   completeness_pts  DOUBLE PRECISION,
   tech_score        DOUBLE PRECISION NOT NULL,   -- 0-100: model propensity (Bangalore) or digital proxy (GCC)
   propensity        DOUBLE PRECISION,            -- Bangalore only: out-of-fold P(takes online orders)
-  reason_1          TEXT NOT NULL,
-  reason_2          TEXT NOT NULL,
-  reason_3          TEXT NOT NULL
+  reason_1          TEXT NOT NULL DEFAULT '',
+  reason_2          TEXT NOT NULL DEFAULT '',
+  reason_3          TEXT NOT NULL DEFAULT ''
 );
 CREATE INDEX IF NOT EXISTS icp_city_tier ON icp_scores(city, tier);
 
