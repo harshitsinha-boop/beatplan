@@ -48,5 +48,7 @@ export async function getRate(baseIn: string, quoteIn: string): Promise<FxRate> 
 
 export function describeRate(base: string, quote: string, r: FxRate): string {
   const d = new Date(r.date + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
-  return r.source === 'fallback' ? `1 ${base} = ${r.rate.toFixed(2)} ${quote} (fixed fallback rate, ${d})` : `1 ${base} = ${r.rate.toFixed(2)} ${quote} at the ${d} ECB/central-bank rate`;
+  // Small rates (1 INR = 0.04 SAR) read better the other way round: 1 SAR = 24.57 INR.
+  const pair = r.rate < 0.1 ? `1 ${quote} = ${(1 / r.rate).toFixed(2)} ${base}` : `1 ${base} = ${r.rate.toFixed(2)} ${quote}`;
+  return r.source === 'fallback' ? `${pair} (fixed fallback rate, ${d})` : `${pair} at the ${d} ECB/central-bank rate`;
 }

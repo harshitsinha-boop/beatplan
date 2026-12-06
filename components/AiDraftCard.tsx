@@ -16,6 +16,7 @@ export function AiDraftCard({
   error,
   onRegenerate,
   emptyHint = 'Pick an account to generate a draft.',
+  rulesNote = 'Built by rules from the restaurant’s data (no AI call)',
 }: {
   title?: string;
   subject?: string;
@@ -27,6 +28,8 @@ export function AiDraftCard({
   error?: string;
   onRegenerate?: () => void;
   emptyHint?: string;
+  /** What a rules-based (no AI) draft was built from, shown instead of the model name. */
+  rulesNote?: string;
 }) {
   const [editing, setEditing] = useState(false);
   const [text, setText] = useState(body ?? '');
@@ -36,7 +39,7 @@ export function AiDraftCard({
   // A rules-based fallback is not AI output: say so instead of showing the AI badge.
   const rules = meta?.mode === 'template';
   const modeNote = meta
-    ? rules ? 'Built by rules from the restaurant’s data (no AI call)'
+    ? rules ? rulesNote
       : meta.mode === 'mock' ? 'Saved demo response (AI_MODE=mock)' : meta.mode === 'cache' ? `Cached ${meta.model} answer` : `Live ${meta.model} · ${meta.latencyMs} ms`
     : '';
 
