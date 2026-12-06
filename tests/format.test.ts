@@ -20,7 +20,7 @@ describe('format', () => {
 
 describe('explain', () => {
   it('is case-insensitive and returns undefined for unknown', () => {
-    expect(explain('Risk Score')).toMatch(/0–100/);
+    expect(explain('A-Tier')).toMatch(/68/);
     expect(explain('nope')).toBeUndefined();
   });
 });

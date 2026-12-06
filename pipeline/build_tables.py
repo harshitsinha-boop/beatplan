@@ -160,6 +160,8 @@ def main():
     add("online_share", istats["online_share"], "Share of restaurants taking online orders", "", "model")
     add("riyadh_rows_in", gstats["riyadh"]["rows_in"], "Riyadh rows in", "", "gcc")
     add("riyadh_unique", gstats["riyadh"]["rows_unique"], "Riyadh unique venues (name + coordinates)", "", "gcc")
+    add("riyadh_bad_name", gstats["riyadh"].get("dropped_bad_name", 0), "Riyadh venues dropped (name is a web link or coordinates)",
+        "A rep cannot look for a link; ids of the other venues are unchanged", "gcc")
     add("osm_rows_in", gstats["uae"]["rows_in"], "UAE OSM venues pulled", "amenity = restaurant / cafe / fast_food", "osm")
     add("osm_unnamed", gstats["uae"]["dropped_unnamed"], "UAE venues dropped (no name)", "A rep cannot find an unnamed venue", "osm")
     rep = pd.read_csv(CACHE / "osm_pull_report.csv")

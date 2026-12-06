@@ -1,22 +1,23 @@
 key,value,label,detail,grp
 dedup_rows_in,51717,Zomato rows in,Rows repeat once per Zomato listing type,dedup
-dedup_unique,12499,Unique restaurants (name + address),,dedup
+dedup_unique,12464,Unique restaurants (name + address),,dedup
 dedup_conflicts,394,Restaurants whose online-order flag disagreed across copies,Resolved by majority vote (tie = Yes),dedup
 dedup_dropped,9,Dropped: no locality,,dedup
-accounts_blr,12490,Bangalore restaurants in the app,,dedup
-chains_blr,587,Chains (same name at 3+ addresses),3664 outlets,dedup
+accounts_blr,12455,Bangalore restaurants in the app,,dedup
+chains_blr,579,Chains (same name at 3+ addresses),3633 outlets,dedup
 localities,93,Bangalore localities geocoded,"Nominatim, one request per unique locality, cached",geo
 localities_nominatim,85,Localities matched by Nominatim,,geo
 localities_zone,8,Localities placed at their Zomato zone centroid,Vague names like 'North Bangalore',geo
-street_attempted,506,Beat-plan addresses sent to Nominatim,"One-off, 1 request/second, cached",geo
-street_matched,251,Addresses matched to a street,"Within 2.5 km of the locality, street-level or finer",geo
-street_match_rate,0.496047,Street match rate,,geo
-model_auc_oof,0.7948,Propensity AUC (5-fold grouped CV),Every restaurant scored by a model that never saw it or its chain,model
-model_auc_holdout,0.7823,Propensity AUC (single 80/20 grouped hold-out),,model
-model_auc_votes_rule,0.6967,Baseline AUC: rank by Zomato votes,The simple rule a manager might use,model
-online_share,0.5267,Share of restaurants taking online orders,,model
+street_attempted,512,Beat-plan addresses sent to Nominatim,"One-off, 1 request/second, cached",geo
+street_matched,266,Addresses matched to a street,"Within 2.5 km of the locality, street-level or finer",geo
+street_match_rate,0.519531,Street match rate,,geo
+model_auc_oof,0.7916,Propensity AUC (5-fold grouped CV),Every restaurant scored by a model that never saw it or its chain,model
+model_auc_holdout,0.7849,Propensity AUC (single 80/20 grouped hold-out),,model
+model_auc_votes_rule,0.6965,Baseline AUC: rank by Zomato votes,The simple rule a manager might use,model
+online_share,0.526,Share of restaurants taking online orders,,model
 riyadh_rows_in,19361,Riyadh rows in,,gcc
 riyadh_unique,19355,Riyadh unique venues (name + coordinates),,gcc
+riyadh_bad_name,2,Riyadh venues dropped (name is a web link or coordinates),A rep cannot look for a link; ids of the other venues are unchanged,gcc
 osm_rows_in,4787,UAE OSM venues pulled,amenity = restaurant / cafe / fast_food,osm
 osm_unnamed,587,UAE venues dropped (no name),A rep cannot find an unnamed venue,osm
 osm_abu_dhabi,2646,OSM venues: Abu Dhabi,2175 named · scope: emirate boundary ∩ city bbox · pulled 2026-12-05,osm

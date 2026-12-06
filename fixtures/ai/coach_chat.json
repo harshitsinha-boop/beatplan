@@ -1,0 +1,8 @@
+{
+  "task": "coach_chat",
+  "responses": {
+    "default": {
+      "reply": "Start with the opener on the pitch card, then ask how orders from delivery apps reach the kitchen today. If they say they already have a system, offer a short side-by-side trial at one counter."
+    }
+  }
+}

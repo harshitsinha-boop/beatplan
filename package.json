@@ -1,10 +1,10 @@
 {
-  "name": "portfolio-starter",
+  "name": "beatplan",
   "version": "0.1.0",
   "private": true,
   "license": "MIT",
   "type": "module",
-  "description": "Template for AI-agent portfolio apps: Next.js 15 + CoreUI + Postgres (PGlite/Neon) + Gemini (mock/live). Runs with zero keys.",
+  "description": "BeatPlan: an AI territory and ICP planner for SaaS that sells to restaurants. Bangalore today; Riyadh and the UAE beyond Dubai next. Runs with zero keys.",
   "engines": {
     "node": ">=20.12"
   },
@@ -18,13 +18,15 @@
     "test": "vitest run",
     "db:migrate": "tsx scripts/db-migrate.ts",
     "db:load": "tsx scripts/db-load.ts",
+    "data:prep": "if [ -x .venv/bin/python ]; then .venv/bin/python pipeline/run.py; else python3 pipeline/run.py; fi",
+    "plans:build": "tsx scripts/build-plans.ts",
+    "routes:refresh": "tsx scripts/routes-refresh.ts",
     "ai:models": "tsx scripts/ai-models.ts",
     "ai:record": "tsx scripts/ai-record.ts",
     "eval": "tsx evals/harness.ts",
+    "eval:redteam": "tsx scripts/eval-redteam.ts",
     "smoke": "tsx scripts/smoke-test.ts",
     "setup:keys": "tsx scripts/setup-keys.ts",
-    "data:prep": "if [ -x .venv/bin/python ]; then .venv/bin/python pipeline/example_prep.py; else python3 pipeline/example_prep.py; fi",
-    "eval:redteam": "tsx scripts/eval-redteam.ts",
     "docs:integrations": "tsx scripts/gen-integrations-docs.ts",
     "send:test": "tsx scripts/test-send.ts"
   },
@@ -42,6 +44,7 @@
     "@opentelemetry/sdk-node": "^0.223.2",
     "chart.js": "^4.6.2",
     "driver.js": "^1.14.0",
+    "leaflet": "^1.9.4",
     "mermaid": "^12.4.1",
     "next": "^15.5.29",
     "react": "^19.3.1",
@@ -50,6 +53,7 @@
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
+    "@types/leaflet": "^1.9.23",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",

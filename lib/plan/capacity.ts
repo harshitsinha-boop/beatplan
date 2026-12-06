@@ -22,7 +22,9 @@ export interface MarketRow {
   occupied_km2: number;
   density_per_km2: number;
   tech_ready_share: number;
+  tech_ready_definition?: string;
   coverage_note?: string;
+  licence?: string;
 }
 
 export interface LaunchInputs {
@@ -95,6 +97,10 @@ export interface LaunchResult {
   customersAtEnd: number;
   repsToCoverAIn: (months: number) => number;
   repsNeededA6: number;
+  /** reps needed to give every target account (A, or A + B) a first visit within 6 months */
+  repsNeededTarget6: number;
+  /** share of the team's visits over the horizon actually needed for first coverage (1 = fully used) */
+  utilisation: number;
   series: MonthRow[];
 }
 
@@ -154,12 +160,15 @@ export function simulateLaunch(market: MarketRow, input: Partial<LaunchInputs> =
     if (m >= horizon && monthsToCoverTarget !== null) break;
   }
   const last = series[series.length - 1];
-  const repsToCoverAIn = (months: number) => {
+  const effMonths = (months: number) => {
     let eff = 0;
     for (let m = 1; m <= months; m++) eff += ramp(m, p.rampMonths);
-    if (!targetA) return 0;
-    return Math.ceil((targetA * visitsPerAccount) / (visitsPerRepMonth * Math.max(eff, 1e-9)));
+    return Math.max(eff, 1e-9);
   };
+  const repsToCoverAIn = (months: number) => (targetA ? Math.ceil((targetA * visitsPerAccount) / (visitsPerRepMonth * effMonths(months))) : 0);
+  const repsNeededTarget6 = targetAccounts ? Math.ceil((targetAccounts * visitsPerAccount) / (visitsPerRepMonth * effMonths(6))) : 0;
+  const capacityVisits = p.reps * visitsPerRepMonth * effMonths(horizon);
+  const utilisation = capacityVisits ? Math.min(1, (targetAccounts * visitsPerAccount) / capacityVisits) : 0;
   return {
     city: market.city,
     targetAccounts,
@@ -177,6 +186,8 @@ export function simulateLaunch(market: MarketRow, input: Partial<LaunchInputs> =
     customersAtEnd: last.customers,
     repsToCoverAIn,
     repsNeededA6: repsToCoverAIn(6),
+    repsNeededTarget6,
+    utilisation: +utilisation.toFixed(3),
     series,
   };
 }

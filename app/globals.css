@@ -15,3 +15,40 @@ body { background: var(--cui-tertiary-bg); }
 .table-responsive { -webkit-overflow-scrolling: touch; }
 .driver-list li { margin-bottom: .5rem; }
 @media (max-width: 575px) { .hero-metric b { font-size: 1.3rem; } }
+
+/* ---------- maps ---------- */
+.map-box { height: min(68vh, 640px); min-height: 380px; border-radius: .5rem; z-index: 0; }
+.map-box.sm { height: 360px; min-height: 280px; }
+.map-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(var(--cui-body-bg-rgb), .75); z-index: 500; border-radius: .5rem; padding: 2rem; }
+.tier-dot, .legend-dot { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; margin-right: .25rem; vertical-align: -1px; }
+.legend-dot.solid { background: #1b9e77; border: 1px solid #fff; box-shadow: 0 0 0 1px #1b9e77; }
+.legend-dot.ring { background: rgba(27,158,119,.25); border: 1.5px dashed #1b9e77; }
+.rep-pin span { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 12px; align-items: center; justify-content: center; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.stop-pin span { display: inline-flex; width: 24px; height: 24px; border-radius: 50%; color: #fff; font-weight: 700; font-size: 12px; align-items: center; justify-content: center; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+.stop-pin.approx span { border-style: dashed; }
+[data-coreui-theme="dark"] .leaflet-tile-pane { filter: brightness(.8) contrast(1.1) saturate(.8); }
+.leaflet-container { font: inherit; }
+.leaflet-popup-content a { font-weight: 600; }
+
+/* ---------- beat plan ---------- */
+.stop-card { border-left: 4px solid var(--cui-border-color); }
+.stop-card.tier-A { border-left-color: #1b9e77; }
+.stop-card.tier-B { border-left-color: #d95f02; }
+.stop-card.tier-C { border-left-color: #9aa1ab; }
+.stop-num { display: inline-flex; width: 1.8rem; height: 1.8rem; border-radius: 50%; align-items: center; justify-content: center; font-weight: 700; color: #fff; flex: none; }
+.pos-badge { font-size: .7rem; font-weight: 600; }
+.ar { direction: rtl; text-align: right; font-family: "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif; font-size: 1.05rem; line-height: 1.7; }
+.bar-track { background: var(--cui-tertiary-bg); border-radius: .25rem; height: .5rem; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: .25rem; }
+.print-only { display: none; }
+
+@media print {
+  .sidebar, .header, .footer, .no-print, .skip-link, .driver-popover, .toaster { display: none !important; }
+  .wrapper { padding: 0 !important; margin: 0 !important; }
+  body { background: #fff !important; }
+  .print-only { display: block !important; }
+  .card { border: 1px solid #ccc !important; box-shadow: none !important; break-inside: avoid; }
+  .print-day { break-inside: avoid; page-break-inside: avoid; margin-bottom: 1rem; }
+  .print-day h3 { font-size: 1rem; }
+  a[href]::after { content: none !important; }
+}

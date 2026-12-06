@@ -1,5 +1,6 @@
 {
  "1 MG Mall, MG Road, Bengaluru|12.9755,77.6068": [],
+ "1 Sampaige Road, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "100 Feet Ring Road, BTM, Bengaluru|12.9113,77.6046": [],
  "100 Feet Ring Road, Banashankari, Bengaluru|12.9278,77.5566": [],
  "100 Feet Road, BTM, Bengaluru|12.9113,77.6046": [
@@ -374,6 +375,83 @@
    "type": "residential"
   }
  ],
+ "10th Cross, Electronic City, Bengaluru|12.8488,77.6483": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.8708975",
+    "12.8723407",
+    "77.6543560",
+    "77.6544238"
+   ],
+   "category": "highway",
+   "display_name": "2nd Cross Road, Singasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8716183",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6544056",
+   "name": "2nd Cross Road",
+   "namedetails": {
+    "name": "2nd Cross Road",
+    "name:kn": "೨ನೇ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 383587956,
+   "osm_type": "way",
+   "place_id": 251569354,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.8729027",
+    "12.8729480",
+    "77.6458954",
+    "77.6462399"
+   ],
+   "category": "highway",
+   "display_name": "Balaji Krupa Layout Cross Road, Singasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560114, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8729134",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6460698",
+   "name": "Balaji Krupa Layout Cross Road",
+   "namedetails": {
+    "name": "Balaji Krupa Layout Cross Road"
+   },
+   "osm_id": 133182889,
+   "osm_type": "way",
+   "place_id": 251754941,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.8711283",
+    "12.8737132",
+    "77.6604352",
+    "77.6663544"
+   ],
+   "category": "highway",
+   "display_name": "Hosa Road, Naganathapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.8723198",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6634414",
+   "name": "Hosa Road",
+   "namedetails": {
+    "name": "Hosa Road",
+    "name:kn": "ಹೊಸ ರಸ್ತೆ",
+    "ref": "1st Main, 6th Cross"
+   },
+   "osm_id": 1182428290,
+   "osm_type": "way",
+   "place_id": 252359838,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
  "10th Main Road, Jeevan Bhima Nagar, Bengaluru|12.9678,77.6568": [
   {
    "addresstype": "secondary",
@@ -511,6 +589,83 @@
    "place_id": 251910434,
    "place_rank": 26,
    "type": "secondary"
+  }
+ ],
+ "12th A Main, Indiranagar, Bengaluru|12.9733,77.6405": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9693208",
+    "12.9696492",
+    "77.6359943",
+    "77.6406602"
+   ],
+   "category": "highway",
+   "display_name": "12th A Main Road, Motappanapalya, Indiranagar, Jogpalya, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9694945",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6383266",
+   "name": "12th A Main Road",
+   "namedetails": {
+    "name": "12th A Main Road",
+    "name:kn": "೧೨ನೇ ಎ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 346768561,
+   "osm_type": "way",
+   "place_id": 252176220,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9693153",
+    "12.9693208",
+    "77.6359532",
+    "77.6359943"
+   ],
+   "category": "highway",
+   "display_name": "12th A Main Road, Someshwarapura, Indiranagar, Jogpalya, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560007, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9693181",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6359738",
+   "name": "12th A Main Road",
+   "namedetails": {
+    "name": "12th A Main Road",
+    "name:kn": "೧೨ನೇ ಎ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 1526305575,
+   "osm_type": "way",
+   "place_id": 419751420,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9696924",
+    "12.9697775",
+    "77.6441197",
+    "77.6475717"
+   ],
+   "category": "highway",
+   "display_name": "12th A Main Road, HAL 2nd Stage, Kodihalli, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9697366",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6458457",
+   "name": "12th A Main Road",
+   "namedetails": {
+    "name": "12th A Main Road",
+    "name:kn": "೧೨ನೇ ಎ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 128510779,
+   "osm_type": "way",
+   "place_id": 252251300,
+   "place_rank": 26,
+   "type": "residential"
   }
  ],
  "12th Cross, HSR, Bengaluru|12.9116,77.6389": [
@@ -667,7 +822,111 @@
    "type": "tertiary"
   }
  ],
+ "12th Main, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9286531",
+    "12.9307630",
+    "77.5865672",
+    "77.5866076"
+   ],
+   "category": "highway",
+   "display_name": "12th Main Road, Geetha Colony, Jayanagar, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9297079",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5865980",
+   "name": "12th Main Road",
+   "namedetails": {
+    "name": "12th Main Road",
+    "name:kn": "೧೨ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 53748800,
+   "osm_type": "way",
+   "place_id": 251846317,
+   "place_rank": 26,
+   "type": "residential"
+  }
+ ],
  "14th Cross Neeladri Main Road, Electronic City, Bengaluru|12.8488,77.6483": [],
+ "14th Main Road, Indiranagar, Bengaluru|12.9733,77.6405": [
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9738618",
+    "12.9739915",
+    "77.6411660",
+    "77.6458159"
+   ],
+   "category": "highway",
+   "display_name": "6th Main Road, Old Thippasandra, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560038, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9739322",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6434908",
+   "name": "6th Main Road",
+   "namedetails": {
+    "name": "6th Main Road",
+    "name:kn": "೬ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 691155107,
+   "osm_type": "way",
+   "place_id": 252474454,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9708256",
+    "12.9709045",
+    "77.6419000",
+    "77.6449588"
+   ],
+   "category": "highway",
+   "display_name": "11th Main Road, Old Thippasandra, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560038, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9708646",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6434294",
+   "name": "11th Main Road",
+   "namedetails": {
+    "name": "11th Main Road",
+    "name:kn": "೧೧ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 35133687,
+   "osm_type": "way",
+   "place_id": 251911511,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9702084",
+    "12.9702436",
+    "77.6406260",
+    "77.6412379"
+   ],
+   "category": "highway",
+   "display_name": "12th Main Road, Motappanapalya, Indiranagar, Jogpalya, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560008, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9702260",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6409320",
+   "name": "12th Main Road",
+   "namedetails": {
+    "name": "12th Main Road",
+    "name:kn": "೧೨ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 1151934208,
+   "osm_type": "way",
+   "place_id": 252125598,
+   "place_rank": 26,
+   "type": "tertiary"
+  }
+ ],
  "14th Main, HSR, Bengaluru|12.9116,77.6389": [
   {
    "addresstype": "tertiary",
@@ -2467,6 +2726,135 @@
    "type": "residential"
   }
  ],
+ "22nd Cross, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9324130",
+    "12.9330876",
+    "77.5770627",
+    "77.5800526"
+   ],
+   "category": "highway",
+   "display_name": "22nd Cross Road, Jayanagar 6th Block, Yediyuru, Bengaluru West City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9330853",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5784610",
+   "name": "22nd Cross Road",
+   "namedetails": {
+    "name": "22nd Cross Road",
+    "name:kn": "೨೨ನೇ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 553471194,
+   "osm_type": "way",
+   "place_id": 251885439,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9328144",
+    "12.9329073",
+    "77.5839087",
+    "77.5860355"
+   ],
+   "category": "highway",
+   "display_name": "22nd Cross Road, Byrasandra, Jayanagar 3rd Block, Byrasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9328673",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5849768",
+   "name": "22nd Cross Road",
+   "namedetails": {
+    "name": "22nd Cross Road",
+    "name:kn": "೨೨ನೇ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 553708941,
+   "osm_type": "way",
+   "place_id": 251823641,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
+ "24b Cross, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9272932",
+    "12.9273372",
+    "77.5915855",
+    "77.5935018"
+   ],
+   "category": "highway",
+   "display_name": "31st B Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9273209",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5925438",
+   "name": "31st B Cross Road",
+   "namedetails": {
+    "name": "31st B Cross Road",
+    "name:kn": "೩೧ನೇ ಬಿ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 780853193,
+   "osm_type": "way",
+   "place_id": 252855963,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9274728",
+    "12.9275277",
+    "77.5915895",
+    "77.5935026"
+   ],
+   "category": "highway",
+   "display_name": "31st A Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9275093",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5925464",
+   "name": "31st A Cross Road",
+   "namedetails": {
+    "name": "31st A Cross Road",
+    "name:kn": "೩೧ನೇ ಎ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 780853194,
+   "osm_type": "way",
+   "place_id": 253237341,
+   "place_rank": 26,
+   "type": "residential"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9302407",
+    "12.9302589",
+    "77.5849435",
+    "77.5860038"
+   ],
+   "category": "highway",
+   "display_name": "28th Cross Road, Geetha Colony, Jayanagar 4th Block, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9302499",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5854737",
+   "name": "28th Cross Road",
+   "namedetails": {
+    "name": "28th Cross Road",
+    "name:kn": "೨೮ನೇ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 27707085,
+   "osm_type": "way",
+   "place_id": 253055366,
+   "place_rank": 26,
+   "type": "residential"
+  }
+ ],
  "24th Cross, Banashankari, Bengaluru|12.9278,77.5566": [
   {
    "addresstype": "tertiary",
@@ -2544,6 +2932,7 @@
    "type": "residential"
   }
  ],
+ "24th Main Puttanhalli, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "24th Main Road, JP Nagar, Bengaluru|12.9097,77.5866": [
   {
    "addresstype": "tertiary",
@@ -2716,6 +3105,83 @@
    "place_id": 423175819,
    "place_rank": 26,
    "type": "tertiary"
+  }
+ ],
+ "25th Main, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9168411",
+    "12.9196794",
+    "77.5925842",
+    "77.5928470"
+   ],
+   "category": "highway",
+   "display_name": "25th Main Road, Marenahalli, Jayanagar 9th Block, Pattabhirama Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9182768",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5926188",
+   "name": "25th Main Road",
+   "namedetails": {
+    "name": "25th Main Road",
+    "name:kn": "೨೫ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 290642377,
+   "osm_type": "way",
+   "place_id": 253124754,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9196794",
+    "12.9205888",
+    "77.5928470",
+    "77.5934373"
+   ],
+   "category": "highway",
+   "display_name": "25th Main Road, Jayanagar 9th Block, Jayanagar East, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9202114",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5930251",
+   "name": "25th Main Road",
+   "namedetails": {
+    "name": "25th Main Road",
+    "name:kn": "೨೫ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 40672052,
+   "osm_type": "way",
+   "place_id": 253199277,
+   "place_rank": 26,
+   "type": "tertiary"
+  },
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9169406",
+    "12.9189850",
+    "77.5929185",
+    "77.5929691"
+   ],
+   "category": "highway",
+   "display_name": "25th A Main Road, Marenahalli, Jayanagar 9th Block, Pattabhirama Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9179628",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5929442",
+   "name": "25th A Main Road",
+   "namedetails": {
+    "name": "25th A Main Road",
+    "name:kn": "೨೫ನೇ ಎ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 32426292,
+   "osm_type": "way",
+   "place_id": 251972004,
+   "place_rank": 26,
+   "type": "residential"
   }
  ],
  "26th Main, Jayanagar, Bengaluru|12.9293,77.5824": [
@@ -2924,6 +3390,33 @@
    "type": "secondary"
   }
  ],
+ "28th Main Road, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "tertiary",
+   "boundingbox": [
+    "12.9274620",
+    "12.9279311",
+    "77.5953420",
+    "77.5953543"
+   ],
+   "category": "highway",
+   "display_name": "28th Main Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9276966",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5953481",
+   "name": "28th Main Road",
+   "namedetails": {
+    "name": "28th Main Road",
+    "name:kn": "೨೮ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 1313468605,
+   "osm_type": "way",
+   "place_id": 250462540,
+   "place_rank": 26,
+   "type": "tertiary"
+  }
+ ],
  "29th Main Road, BTM, Bengaluru|12.9113,77.6046": [
   {
    "addresstype": "secondary",
@@ -2980,6 +3473,7 @@
    "type": "secondary"
   }
  ],
+ "2ND Cross Channasandra Main Road, Whitefield, Bengaluru|12.9957,77.7579": [],
  "31st Main, BTM, Bengaluru|12.9113,77.6046": [
   {
    "addresstype": "residential",
@@ -3214,6 +3708,7 @@
    "type": "residential"
   }
  ],
+ "4 Seasons Restaurant, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "40th Cross, Jayanagar, Bengaluru|12.9293,77.5824": [
   {
    "addresstype": "tertiary",
@@ -3449,6 +3944,7 @@
   }
  ],
  "4th Link Road, BTM, Bengaluru|12.9113,77.6046": [],
+ "4th Main Road, Nagawara, Bengaluru|13.0269,77.6190": [],
  "5/1 SLN Building, Bellandur, Bengaluru|12.9320,77.6843": [],
  "50 Feet Road, Kumaraswamy Layout, Bengaluru|12.9150,77.5679": [],
  "50th Cross, Rajajinagar, Bengaluru|13.0005,77.5496": [
@@ -3479,6 +3975,7 @@
    "type": "tertiary"
   }
  ],
+ "5th B Cross, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "5th Cross, Bannerghatta Road, Bengaluru|12.9427,77.6027": [
   {
    "addresstype": "secondary",
@@ -3663,6 +4160,34 @@
    "type": "residential"
   }
  ],
+ "5th Main, HSR, Bengaluru|12.9116,77.6389": [
+  {
+   "addresstype": "highway",
+   "boundingbox": [
+    "12.9105220",
+    "12.9106220",
+    "77.6324733",
+    "77.6325733"
+   ],
+   "category": "highway",
+   "display_name": "5th Main, 5th Main Road, Sector 7, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560068, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9105720",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6325233",
+   "name": "5th Main",
+   "namedetails": {
+    "name": "5th Main",
+    "name:en": "5th Main",
+    "name:kn": "೫ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 11099858538,
+   "osm_type": "node",
+   "place_id": 252369643,
+   "place_rank": 30,
+   "type": "bus_stop"
+  }
+ ],
  "5th Main, Kalyan Nagar, Bengaluru|13.0221,77.6403": [
   {
    "addresstype": "tertiary",
@@ -3738,6 +4263,32 @@
    "place_id": 252780479,
    "place_rank": 26,
    "type": "residential"
+  }
+ ],
+ "5th Main, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [
+  {
+   "addresstype": "tourism",
+   "boundingbox": [
+    "12.9362756",
+    "12.9363756",
+    "77.6221855",
+    "77.6222855"
+   ],
+   "category": "tourism",
+   "display_name": "Casa De Bengaluru, 17th E Main Road, Koramangala 5th Block, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9363256",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6222355",
+   "name": "Casa De Bengaluru",
+   "namedetails": {
+    "name": "Casa De Bengaluru"
+   },
+   "osm_id": 1470634306,
+   "osm_type": "node",
+   "place_id": 252907828,
+   "place_rank": 30,
+   "type": "hotel"
   }
  ],
  "60 Feet Main Road, Brookefield, Bengaluru|12.9652,77.7179": [
@@ -4850,6 +5401,33 @@
  "80 Feet Road, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "80 Feet Road, Koramangala 8th Block, Bengaluru|12.9409,77.6173": [],
  "80 Feet Road, New BEL Road, Bengaluru|13.0317,77.5701": [],
+ "80Ft Road, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
+ "8th F Main, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9308258",
+    "12.9329383",
+    "77.5835432",
+    "77.5835851"
+   ],
+   "category": "highway",
+   "display_name": "8th F Main Road, Byrasandra, Jayanagar 3rd Block, Byrasandra, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9318818",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5835760",
+   "name": "8th F Main Road",
+   "namedetails": {
+    "name": "8th F Main Road"
+   },
+   "osm_id": 27672691,
+   "osm_type": "way",
+   "place_id": 249926493,
+   "place_rank": 26,
+   "type": "residential"
+  }
+ ],
  "8th Main, Malleshwaram, Bengaluru|13.0027,77.5703": [
   {
    "addresstype": "secondary",
@@ -4928,6 +5506,34 @@
    "place_id": 252078107,
    "place_rank": 26,
    "type": "secondary"
+  }
+ ],
+ "90/3 Sri Sapthagiri Complex, Marathahalli, Bengaluru|12.9553,77.6984": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9504049",
+    "12.9505049",
+    "77.6998746",
+    "77.6999746"
+   ],
+   "category": "amenity",
+   "display_name": "Yo China, 90/3, Service Road, MSR Layout, Munekolala, Munnenkolalu, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560034, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9504549",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6999246",
+   "name": "Yo China",
+   "namedetails": {
+    "addr:housename": "Sri Sapthagiri Complex",
+    "name": "Yo China",
+    "name:kn": "ಯೊ ಚೈನ"
+   },
+   "osm_id": 515736893,
+   "osm_type": "node",
+   "place_id": 249880995,
+   "place_rank": 30,
+   "type": "restaurant"
   }
  ],
  "9th Cross, JP Nagar, Bengaluru|12.9097,77.5866": [
@@ -5036,6 +5642,33 @@
    "type": "residential"
   }
  ],
+ "9th Main Road, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9263363",
+    "12.9286878",
+    "77.5834040",
+    "77.5838241"
+   ],
+   "category": "highway",
+   "display_name": "9th Main Road, Geetha Colony, Jayanagar 4th Block, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560011, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9275279",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5834216",
+   "name": "9th Main Road",
+   "namedetails": {
+    "name": "9th Main Road",
+    "name:kn": "೯ನೇ ಮುಖ್ಯ ರಸ್ತೆ"
+   },
+   "osm_id": 1222910790,
+   "osm_type": "way",
+   "place_id": 252751898,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
  "9th Main, Banashankari, Bengaluru|12.9278,77.5566": [
   {
    "addresstype": "residential",
@@ -5117,6 +5750,33 @@
    "type": "bus_stop"
   }
  ],
+ "A Cross Road, Jayanagar, Bengaluru|12.9293,77.5824": [
+  {
+   "addresstype": "residential",
+   "boundingbox": [
+    "12.9274728",
+    "12.9275277",
+    "77.5915895",
+    "77.5935026"
+   ],
+   "category": "highway",
+   "display_name": "31st A Cross Road, Tilak Nagar, Jayanagar East, Tilak Nagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560041, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9275093",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5925464",
+   "name": "31st A Cross Road",
+   "namedetails": {
+    "name": "31st A Cross Road",
+    "name:kn": "೩೧ನೇ ಎ ಅಡ್ಡ ರಸ್ತೆ"
+   },
+   "osm_id": 780853194,
+   "osm_type": "way",
+   "place_id": 253237341,
+   "place_rank": 26,
+   "type": "residential"
+  }
+ ],
  "A Cross, Indiranagar, Bengaluru|12.9733,77.6405": [
   {
    "addresstype": "residential",
@@ -5196,6 +5856,8 @@
  ],
  "A.T.R Complex, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "AB's - Absolute Barbecues, BTM, Bengaluru|12.9113,77.6046": [],
+ "AB's - Absolute Barbecues, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "AB's - Absolute Barbecues, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "AECS Layout Main Road, Brookefield, Bengaluru|12.9652,77.7179": [
   {
    "addresstype": "tertiary",
@@ -5224,8 +5886,11 @@
    "type": "tertiary"
   }
  ],
+ "Aaha Andhra, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Abhiruchi Hotel, BTM, Bengaluru|12.9113,77.6046": [],
  "Abhiruchi Hotel, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Abhiruchi Restaurant, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Abhiruchi, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Agastya Arcade, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Ajmera Avenue, Electronic City, Bengaluru|12.8488,77.6483": [
   {
@@ -5258,8 +5923,35 @@
   }
  ],
  "Al-Bek, BTM, Bengaluru|12.9113,77.6046": [],
+ "Al-Bek, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Al-Bek, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Al-Bek, Malleshwaram, Bengaluru|13.0027,77.5703": [],
+ "Al-Bek, Rajajinagar, Bengaluru|13.0005,77.5496": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9779174",
+    "12.9780174",
+    "77.5529823",
+    "77.5530823"
+   ],
+   "category": "amenity",
+   "display_name": "Al-Bek Chicken, Dr. Rajkumar Road, Rajajinagar 6th Block, Dr Rajkumar Ward, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560023, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9779674",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5530323",
+   "name": "Al-Bek Chicken",
+   "namedetails": {
+    "name": "Al-Bek Chicken"
+   },
+   "osm_id": 2016220393,
+   "osm_type": "node",
+   "place_id": 251948981,
+   "place_rank": 30,
+   "type": "fast_food"
+  }
+ ],
  "Ali Askar Road, Cunningham Road, Bengaluru|12.9884,77.5939": [],
  "Ambara Gardenia, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Amritha College Road, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
@@ -5269,6 +5961,7 @@
  "Anupam's Coast II Coast, Church Street, Bengaluru|12.9749,77.6053": [],
  "Anupam's Coast II Coast, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Aqni, HBR Layout, Bengaluru|13.0320,77.6281": [],
+ "Art Arcade, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Ascendas Park Square Mall, ITPL Main Road, Whitefield, Bengaluru|12.9792,77.7335": [],
  "Ascendas Park Square Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Asha Food Camp, Rajajinagar, Bengaluru|13.0005,77.5496": [],
@@ -5276,12 +5969,16 @@
  "Atithi, HSR, Bengaluru|12.9116,77.6389": [],
  "Azeem's Gold Building, Whitefield, Bengaluru|12.9957,77.7579": [],
  "BIB - Breakfast in the Box, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "BIB - Breakfast in the Box, Electronic City, Bengaluru|12.8488,77.6483": [],
  "BIB - Breakfast in the Box, HSR, Bengaluru|12.9116,77.6389": [],
  "BLOW, Church Street, Bengaluru|12.9749,77.6053": [],
  "BOX8- Desi Meals, BTM, Bengaluru|12.9113,77.6046": [],
  "BOX8- Desi Meals, Electronic City, Bengaluru|12.8488,77.6483": [],
+ "BOX8- Desi Meals, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "BOX8- Desi Meals, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "BTM Complex, BTM, Bengaluru|12.9113,77.6046": [],
+ "BVNR Complex, Bommanahalli, Bengaluru|12.9035,77.6230": [],
+ "BYLI - Bet You Love It!, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Baba Da Dhaba, Brigade Road, Bengaluru|12.9699,77.6066": [],
  "Baba Da Dhaba, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Baba Da Dhaba, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
@@ -5458,6 +6155,7 @@
    "type": "restaurant"
   }
  ],
+ "Barkaas, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Based On A True Story- Bistro, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Basmati Bar & Restaurant, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Basmati Restaurant, Bellandur, Bengaluru|12.9320,77.6843": [],
@@ -5612,6 +6310,7 @@
  "Biryani Darbar, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Biryani Day, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Biryani Palace, HSR, Bengaluru|12.9116,77.6389": [],
+ "Biryanis And More, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Boondock Bistro, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Brookefield Mall, Brookefield, Bengaluru|12.9652,77.7179": [],
  "Building 7, Kalyan Nagar, Bengaluru|13.0221,77.6403": [
@@ -5643,7 +6342,91 @@
    "type": "suburb"
   }
  ],
+ "Building 9, St. Marks Road, Bengaluru|12.9728,77.6013": [
+  {
+   "addresstype": "road",
+   "boundingbox": [
+    "12.9727656",
+    "12.9727679",
+    "77.6012933",
+    "77.6013209"
+   ],
+   "category": "highway",
+   "display_name": "Saint Marks Road Cycle Path, D'Souza Layout, Shanthala Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 0.040070944533455395,
+   "lat": "12.9727668",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6013071",
+   "name": "Saint Marks Road Cycle Path",
+   "namedetails": {
+    "name": "Saint Marks Road Cycle Path"
+   },
+   "osm_id": 1461533621,
+   "osm_type": "way",
+   "place_id": 252131384,
+   "place_rank": 27,
+   "type": "cycleway"
+  }
+ ],
  "Burger King, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Burger King, Commercial Street, Bengaluru|12.9822,77.6083": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9827782",
+    "12.9828782",
+    "77.6067060",
+    "77.6068060"
+   ],
+   "category": "amenity",
+   "display_name": "Burger King, Commercial Street, Commercial Street Shopping Area, Shivajinagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9828282",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6067560",
+   "name": "Burger King",
+   "namedetails": {
+    "brand": "Burger King",
+    "name": "Burger King"
+   },
+   "osm_id": 9828707259,
+   "osm_type": "node",
+   "place_id": 253281752,
+   "place_rank": 30,
+   "type": "fast_food"
+  }
+ ],
+ "Burger King, Electronic City, Bengaluru|12.8488,77.6483": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.8417422",
+    "12.8418422",
+    "77.6477033",
+    "77.6478033"
+   ],
+   "category": "amenity",
+   "display_name": "Burger King, Ajmera Avenue, Neeladri Road, Ajmera Infinity Apartments, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.832761120007656e-05,
+   "lat": "12.8417922",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6477533",
+   "name": "Burger King",
+   "namedetails": {
+    "brand": "Burger King",
+    "name": "Burger King",
+    "name:pa": "ਬਰਗਰ ਕਿੰਗ",
+    "name:ru": "Бургер Кинг",
+    "name:ur": "برگر کنگ"
+   },
+   "osm_id": 6385348217,
+   "osm_type": "node",
+   "place_id": 253049836,
+   "place_rank": 30,
+   "type": "fast_food"
+  }
+ ],
+ "Burger King, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Burger King, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Burger King, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Burger King, Rajajinagar, Bengaluru|13.0005,77.5496": [
@@ -5700,6 +6483,7 @@
    "type": "restaurant"
   }
  ],
+ "C Narayana Reddy Plaza, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "CMH Road, Indiranagar, Bengaluru|12.9733,77.6405": [
   {
    "addresstype": "secondary",
@@ -5812,6 +6596,32 @@
  "CMR Road, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "CPR Tower, BTM, Bengaluru|12.9113,77.6046": [],
  "Cafe Azzure, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "Cafe Azzure, MG Road, Bengaluru|12.9755,77.6068": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9749600",
+    "12.9750600",
+    "77.6074228",
+    "77.6075228"
+   ],
+   "category": "amenity",
+   "display_name": "Cafe Azzure, Mahatma Gandhi Road, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9750100",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6074728",
+   "name": "Cafe Azzure",
+   "namedetails": {
+    "name": "Cafe Azzure"
+   },
+   "osm_id": 9230655241,
+   "osm_type": "node",
+   "place_id": 250001458,
+   "place_rank": 30,
+   "type": "cafe"
+  }
+ ],
  "Cafe Noir, Lavelle Road, Bengaluru|12.9683,77.5965": [],
  "Cafe Noir, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Cafe Noir, Whitefield, Bengaluru|12.9957,77.7579": [],
@@ -5878,6 +6688,7 @@
  "CafÃÂÃÂÃÂÃÂ© Felix, MG Road, Bengaluru|12.9755,77.6068": [],
  "CafÃÂÃÂÃÂÃÂ© Mor'ish, Richmond Road, Bengaluru|12.9701,77.6170": [],
  "CakeZone, BTM, Bengaluru|12.9113,77.6046": [],
+ "CakeZone, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "CakeZone, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Cakewala, HSR, Bengaluru|12.9116,77.6389": [],
  "Cakewala, Jayanagar, Bengaluru|12.9293,77.5824": [],
@@ -6006,11 +6817,38 @@
  "Chetty's Corner, Seshadripuram, Bengaluru|12.9947,77.5747": [],
  "Chianti, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Chianti, ITPL Main Road, Whitefield, Bengaluru|12.9792,77.7335": [],
+ "Chianti, MG Road, Bengaluru|12.9755,77.6068": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9722946",
+    "12.9723946",
+    "77.6186680",
+    "77.6187680"
+   ],
+   "category": "amenity",
+   "display_name": "Chianti, Mahatma Gandhi Road, Craig Park Layout, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9723446",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6187180",
+   "name": "Chianti",
+   "namedetails": {
+    "name": "Chianti"
+   },
+   "osm_id": 9230655290,
+   "osm_type": "node",
+   "place_id": 252072969,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Chichaba's Taj, Basaveshwara Nagar, Bengaluru|12.9913,77.5384": [],
  "Chichaba's Taj, Frazer Town, Bengaluru|12.9976,77.6137": [],
  "Chichaba's Taj, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Chili's American Grill & Bar, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Chili's American Grill & Bar, Malleshwaram, Bengaluru|13.0027,77.5703": [],
+ "Chili's American Grill & Bar, Whitefield, Bengaluru|12.9957,77.7579": [],
  "China Pearl, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Chord Road, Rajajinagar, Bengaluru|13.0005,77.5496": [
   {
@@ -6090,9 +6928,39 @@
    "type": "primary"
   }
  ],
+ "Chowmein, Basaveshwara Nagar, Bengaluru|12.9913,77.5384": [],
+ "Chowmein, Seshadripuram, Bengaluru|12.9947,77.5747": [],
+ "Chung Wah, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Chung's Chinese Corner, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Chutney Chang, Church Street, Bengaluru|12.9749,77.6053": [],
+ "Chutney Chang, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Coastal Mama, JP Nagar, Bengaluru|12.9097,77.5866": [],
+ "Coconut Grove, Church Street, Bengaluru|12.9749,77.6053": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9752348",
+    "12.9753348",
+    "77.6042738",
+    "77.6043738"
+   ],
+   "category": "amenity",
+   "display_name": "Coconut Grove, Church Street, Ashok Nagar, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560001, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9752848",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6043238",
+   "name": "Coconut Grove",
+   "namedetails": {
+    "name": "Coconut Grove"
+   },
+   "osm_id": 2334547031,
+   "osm_type": "node",
+   "place_id": 253313486,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Coles Road, Frazer Town, Bengaluru|12.9976,77.6137": [
   {
    "addresstype": "tertiary",
@@ -6233,9 +7101,11 @@
  "Cream Stone, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Cream Stone, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Crescent Road, Seshadripuram, Bengaluru|12.9947,77.5747": [],
+ "Cuppa, Electronic City, Bengaluru|12.8488,77.6483": [],
  "DSI college Road, Kumaraswamy Layout, Bengaluru|12.9150,77.5679": [],
  "Dadi's Dum Biryani, BTM, Bengaluru|12.9113,77.6046": [],
  "Dadi's Dum Biryani, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Dande's Hyderabad Biryani, Bommanahalli, Bengaluru|12.9035,77.6230": [],
  "Daniyal's, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Delicacy, CV Raman Nagar, Bengaluru|12.9611,77.6588": [],
  "Delicacy, Frazer Town, Bengaluru|12.9976,77.6137": [
@@ -6267,6 +7137,8 @@
  "Delicacy, Jeevan Bhima Nagar, Bengaluru|12.9678,77.6568": [],
  "Delicacy, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Delicacy, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
+ "Desi Bites, Nagawara, Bengaluru|13.0269,77.6190": [],
+ "Desi Dhaba, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Desi Rasoi, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Dhaba Estd 1986 Delhi, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "DinePost9, Banaswadi, Bengaluru|13.0142,77.6519": [],
@@ -6301,6 +7173,7 @@
   }
  ],
  "Donne Biriyani House, Banashankari, Bengaluru|12.9278,77.5566": [],
+ "Donne Biriyani House, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Double Road, Indiranagar, Bengaluru|12.9733,77.6405": [
   {
    "addresstype": "tertiary",
@@ -6582,6 +7455,33 @@
    "type": "restaurant"
   }
  ],
+ "Empire Restaurant, JP Nagar, Bengaluru|12.9097,77.5866": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9019927",
+    "12.9020927",
+    "77.5856967",
+    "77.5857967"
+   ],
+   "category": "amenity",
+   "display_name": "Empire Restaurant, 24th Main Road, K R Layout, JP Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9020427",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5857467",
+   "name": "Empire Restaurant",
+   "namedetails": {
+    "name": "Empire Restaurant",
+    "name:kn": "ಎಂಪೈರ್"
+   },
+   "osm_id": 6338071472,
+   "osm_type": "node",
+   "place_id": 252486971,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Empire Restaurant, Jayanagar, Bengaluru|12.9293,77.5824": [
   {
    "addresstype": "amenity",
@@ -6660,7 +7560,35 @@
    "type": "restaurant"
   }
  ],
+ "Empire Restaurant, RT Nagar, Bengaluru|13.0227,77.5957": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0169421",
+    "13.0170421",
+    "77.5914178",
+    "77.5915178"
+   ],
+   "category": "amenity",
+   "display_name": "Empire Hotel, RT Nagar Main Road, Rehamathnagara, Gangenahalli, Bengaluru North City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560032, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0169921",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5914678",
+   "name": "Empire Hotel",
+   "namedetails": {
+    "name": "Empire Hotel",
+    "name:kn": "ಎಂಪೈರ್"
+   },
+   "osm_id": 2911691002,
+   "osm_type": "node",
+   "place_id": 252679824,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Empire Restaurant, Rajajinagar, Bengaluru|13.0005,77.5496": [],
+ "Empire Towers, Seshadripuram, Bengaluru|12.9947,77.5747": [],
  "Enerjuvate Studio & Cafe, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Enerjuvate Studio & Cafe, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Fattoush, BTM, Bengaluru|12.9113,77.6046": [],
@@ -6694,6 +7622,7 @@
    "type": "commercial"
   }
  ],
+ "First Avenue, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "First Cross, Banaswadi, Bengaluru|13.0142,77.6519": [
   {
    "addresstype": "amenity",
@@ -6724,6 +7653,7 @@
  "First Cross, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Fishing Boat - Hotel Goyal Residency, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Flechazo, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Flying Cakes, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Food Ras, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Food Theory, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Foodiction, Banashankari, Bengaluru|12.9278,77.5566": [],
@@ -6732,11 +7662,14 @@
  "Fujian Express, ITPL Main Road, Whitefield, Bengaluru|12.9792,77.7335": [],
  "G J Complex, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "GN Plaza, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "GRS Towers, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
+ "Galito's, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Gam's Delicacy, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Gilly's Restobar, Brookefield, Bengaluru|12.9652,77.7179": [],
  "Gilly's Restobar, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Gilly's Restobar, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Gilly's Restobar, New BEL Road, Bengaluru|13.0317,77.5701": [],
+ "Giselle Resto Cafe, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Glen's Bakehouse, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Go Italia, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Go Native, Jayanagar, Bengaluru|12.9293,77.5824": [
@@ -6769,10 +7702,13 @@
  "Godavari Delights, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Golden Restaurant, HSR, Bengaluru|12.9116,77.6389": [],
  "Goldfinch Hotel, Seshadripuram, Bengaluru|12.9947,77.5747": [],
+ "Golkonda Chimney, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Gopalan Innovation Mall, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Grazers, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Green Theory, Residency Road, Bengaluru|12.9728,77.6088": [],
  "Grilliez, HSR, Bengaluru|12.9116,77.6389": [],
  "Grow Fit, Banaswadi, Bengaluru|13.0142,77.6519": [],
+ "Grow Fit, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Grow Fit, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Guarda Mall, Brigade Road, Bengaluru|12.9699,77.6066": [],
  "Halycon Complex, St. Marks Road, Bengaluru|12.9728,77.6013": [],
@@ -6829,6 +7765,7 @@
   }
  ],
  "Harlur Main Road, HSR, Bengaluru|12.9116,77.6389": [],
+ "Hatti Punjab Di, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Have More, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Healthie, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Helloo Delhi, HSR, Bengaluru|12.9116,77.6389": [
@@ -6857,25 +7794,58 @@
    "type": "restaurant"
   }
  ],
+ "Helloo Delhi, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Hope Farm Junction, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Hoskote Main Road, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Hosur Main Road, BTM, Bengaluru|12.9113,77.6046": [],
+ "Hosur Main Road, Bommanahalli, Bengaluru|12.9035,77.6230": [],
+ "Hosur Main Road, Electronic City, Bengaluru|12.8488,77.6483": [],
+ "Hosur Main Road, Hosur Road, Bengaluru|12.8791,77.6460": [],
  "Hosur Road, BTM, Bengaluru|12.9113,77.6046": [],
  "Hosur Road, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Hosur Road, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
+ "Hotel Ekaa, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Hotel Goyal Residency, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Hotel Tom's Restaurant, Richmond Road, Bengaluru|12.9701,77.6170": [],
  "Hulimavu Begur Main Road, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Hunan, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Hunan, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Hungree Belly, Kaggadasapura, Bengaluru|12.9812,77.6746": [],
+ "Hungry Hippie, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Hyderabad Biryaani House, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Hyderabad Biryaani House, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Hyderabad Biryaani House, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Hyderabad Biryaani House, Old Airport Road, Bengaluru|12.9572,77.6743": [],
+ "Hyderabad Biryaani House, Richmond Road, Bengaluru|12.9701,77.6170": [],
  "Hyderabad Biryaani House, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Hyderabad Biryaani Palace, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Hyderabadi Biryani Hub, BTM, Bengaluru|12.9113,77.6046": [],
+ "Hyderabadi Spice, Electronic City, Bengaluru|12.8488,77.6483": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.8400032",
+    "12.8401032",
+    "77.6643268",
+    "77.6644268"
+   ],
+   "category": "amenity",
+   "display_name": "Hyderabadi Spice Electronic City, 70, 3rd Cross Road, Electronics City Phase 1, Gollahalli, Bengaluru, Anekal, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.603418020900309e-05,
+   "lat": "12.8400532",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6643768",
+   "name": "Hyderabadi Spice Electronic City",
+   "namedetails": {
+    "name": "Hyderabadi Spice Electronic City"
+   },
+   "osm_id": 4446189692,
+   "osm_type": "node",
+   "place_id": 250427396,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "ISKCON Temple Complex, Rajajinagar, Bengaluru|13.0005,77.5496": [],
  "ITPL Main Road, Brookefield, Bengaluru|12.9652,77.7179": [
   {
@@ -7214,6 +8184,8 @@
  ],
  "Inner Ring Road, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "InnerChef, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
+ "InnerChef, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
+ "Innovative Food Junction, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Inorbit Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
  "JM Plaza, Sadashiv Nagar, Bengaluru|13.0110,77.5809": [],
  "JNC Road, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
@@ -7363,8 +8335,35 @@
    "type": "primary"
   }
  ],
+ "KHB 1st Cross Road, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Kaati Zone, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Kabab Magic, BTM, Bengaluru|12.9113,77.6046": [],
+ "Kabab Magic, Basavanagudi, Bengaluru|12.9417,77.5755": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9402617",
+    "12.9403617",
+    "77.5797819",
+    "77.5798819"
+   ],
+   "category": "amenity",
+   "display_name": "Kabab Magic, 31, Rashtriya Vidyalaya Road, Basavanagudi, Sunkenahalli, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9403117",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5798319",
+   "name": "Kabab Magic",
+   "namedetails": {
+    "name": "Kabab Magic"
+   },
+   "osm_id": 4447099380,
+   "osm_type": "node",
+   "place_id": 251930899,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Kabab Magic, HSR, Bengaluru|12.9116,77.6389": [],
  "Kabab Magic, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Kabab Magic, Marathahalli, Bengaluru|12.9553,77.6984": [],
@@ -7475,6 +8474,7 @@
    "type": "hospital"
   }
  ],
+ "Kanua, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Kapoor's Cafe, HSR, Bengaluru|12.9116,77.6389": [
   {
    "addresstype": "amenity",
@@ -7535,7 +8535,36 @@
  "Kempfort Mall, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "Kesar Sweet Shop and Fast Food, BTM, Bengaluru|12.9113,77.6046": [],
  "Kesar Sweet Shop and Fast Food, Brookefield, Bengaluru|12.9652,77.7179": [],
+ "Kesariya, JP Nagar, Bengaluru|12.9097,77.5866": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9065549",
+    "12.9066549",
+    "77.5895705",
+    "77.5896705"
+   ],
+   "category": "amenity",
+   "display_name": "Kesariya, 19th Main Road, JP Nagar 2nd Phase, Shakambarinagara, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9066049",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5896205",
+   "name": "Kesariya",
+   "namedetails": {
+    "name": "Kesariya",
+    "name:kn": "ಕೇಸರಿಯ"
+   },
+   "osm_id": 7126122233,
+   "osm_type": "node",
+   "place_id": 252665490,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Kitchen Of Joy, Kaggadasapura, Bengaluru|12.9812,77.6746": [],
+ "Kitchen On Table, HSR, Bengaluru|12.9116,77.6389": [],
+ "Kittu's, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Kobe Sizzlers, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Kobe Sizzlers, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Kobe Sizzlers, Nagawara, Bengaluru|13.0269,77.6190": [],
@@ -7577,15 +8606,18 @@
  "Kritunga Restaurant, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Kumarakom, HSR, Bengaluru|12.9116,77.6389": [],
  "L.G.R. Complex, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "Laddoos, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Lake Square, Ulsoor, Bengaluru|12.9779,77.6247": [],
  "Lakeview Milkbar, Koramangala 8th Block, Bengaluru|12.9409,77.6173": [],
  "Lal Bagh Fort Road, Basavanagudi, Bengaluru|12.9417,77.5755": [],
+ "Lamcy Plaza, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Late Night, Kumaraswamy Layout, Bengaluru|12.9150,77.5679": [],
  "Lazeez, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Le Arabia, Basaveshwara Nagar, Bengaluru|12.9913,77.5384": [],
  "Le Casse CroÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ»te, Thippasandra, Bengaluru|12.9739,77.6510": [],
  "Le Charcoal, Brookefield, Bengaluru|12.9652,77.7179": [],
  "Le Parc Richmonde Building, Richmond Road, Bengaluru|12.9701,77.6170": [],
+ "Lemon Tree Hotel - Electronic City, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Leon Grill, HSR, Bengaluru|12.9116,77.6389": [
   {
    "addresstype": "amenity",
@@ -7690,6 +8722,7 @@
   }
  ],
  "Leon Grill, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "Leon Grill, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Leon Grill, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Leon Grill, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Leon Grill, St. Marks Road, Bengaluru|12.9728,77.6013": [],
@@ -7806,6 +8839,35 @@
  "Little Italy, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "MBR Complex, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "MFAR Manyata Tech Park, Nagawara, Bengaluru|13.0269,77.6190": [],
+ "MISU, St. Marks Road, Bengaluru|12.9728,77.6013": [],
+ "MKK Road, Rajajinagar, Bengaluru|13.0005,77.5496": [
+  {
+   "addresstype": "secondary",
+   "boundingbox": [
+    "12.9980286",
+    "12.9981402",
+    "77.5524218",
+    "77.5529206"
+   ],
+   "category": "highway",
+   "display_name": "Mahakavi Kuvempu Road, Rajajinagar 2nd Block, Rajajinagar, Rajajinagara, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560010, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9980844",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5526712",
+   "name": "Mahakavi Kuvempu Road",
+   "namedetails": {
+    "name": "Mahakavi Kuvempu Road",
+    "name:kn": "ಮಹಾಕವಿ ಕುವೆಂಪು ರಸ್ತೆ",
+    "short_name": "MKK Road"
+   },
+   "osm_id": 1132698473,
+   "osm_type": "way",
+   "place_id": 252839470,
+   "place_rank": 26,
+   "type": "secondary"
+  }
+ ],
  "MM Road, Frazer Town, Bengaluru|12.9976,77.6137": [
   {
    "addresstype": "primary",
@@ -7953,6 +9015,32 @@
  "Mani's Dum Biryani, Jeevan Bhima Nagar, Bengaluru|12.9678,77.6568": [],
  "Mani's Dum Biryani, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Mantri Square 1, Malleshwaram, Bengaluru|13.0027,77.5703": [],
+ "Mantri Square Mall, Malleshwaram, Bengaluru|13.0027,77.5703": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "13.0075900",
+    "13.0076900",
+    "77.5639667",
+    "77.5640667"
+   ],
+   "category": "amenity",
+   "display_name": "Srushti Coffee, food court,3rd floor,mantri square mall, 8th Main Road, Malleswaram, Malleshwaram, Bengaluru West City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560055, India",
+   "importance": 7.094453345536e-05,
+   "lat": "13.0076400",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5640167",
+   "name": "Srushti Coffee",
+   "namedetails": {
+    "name": "Srushti Coffee"
+   },
+   "osm_id": 4444142525,
+   "osm_type": "node",
+   "place_id": 252667117,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Mantri Square, Malleshwaram, Bengaluru|13.0027,77.5703": [
   {
    "addresstype": "amenity",
@@ -8045,6 +9133,8 @@
  "Maruthi Towers, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "Marwa Restaurant, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Mast Biryani - Fresh Indian Kitchen, Marathahalli, Bengaluru|12.9553,77.6984": [],
+ "Mayur, Hosur Road, Bengaluru|12.8791,77.6460": [],
+ "Mealer.in, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Medison Complex, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "Meenu Oota Da Maane, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Meghana Foods, Indiranagar, Bengaluru|12.9733,77.6405": [],
@@ -8075,12 +9165,39 @@
    "type": "restaurant"
   }
  ],
+ "Melange - Hotel Ekaa, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Melt - Eden Park, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Midnight Mania, BTM, Bengaluru|12.9113,77.6046": [],
  "Midnight Mania, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Midnight Mania, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Momo Rice Noodles, Ejipura, Bengaluru|12.9452,77.6275": [],
  "Momoz, BTM, Bengaluru|12.9113,77.6046": [],
+ "Momoz, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9359084",
+    "12.9360084",
+    "77.6161975",
+    "77.6162975"
+   ],
+   "category": "amenity",
+   "display_name": "Momoz, A/4, KHB Colony, Near Airtel Office, 2nd Main Road, Koramangala 5th Block, Adugodi, A Adugodi, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560095, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9359584",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6162475",
+   "name": "Momoz",
+   "namedetails": {
+    "name": "Momoz"
+   },
+   "osm_id": 3510063809,
+   "osm_type": "node",
+   "place_id": 252332790,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Money Centre, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Moriz Restaurant, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Moriz Restaurant, Brookefield, Bengaluru|12.9652,77.7179": [
@@ -8307,6 +9424,7 @@
  ],
  "Nagarjuna, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Nagawara Junction, Nagawara, Bengaluru|13.0269,77.6190": [],
+ "Nakkshatra, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Nanda's, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Nandhana Palace, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Nandhana Palace, Indiranagar, Bengaluru|12.9733,77.6405": [],
@@ -8347,6 +9465,7 @@
  "Nandhini Deluxe, Sankey Road, Bengaluru|12.9966,77.5846": [],
  "Nandhini Deluxe, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Nandhini Paradise, Indiranagar, Bengaluru|12.9733,77.6405": [],
+ "Nandhini Paradise, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Nandhini Paradise, St. Marks Road, Bengaluru|12.9728,77.6013": [],
  "Narayana Pillai Street, Commercial Street, Bengaluru|12.9822,77.6083": [
   {
@@ -8519,6 +9638,7 @@
  "Nite Out, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "No 10 Fort Cochin, St. Marks Road, Bengaluru|12.9728,77.6013": [],
  "On The Nose, BTM, Bengaluru|12.9113,77.6046": [],
+ "Once Upon a Rooftop, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Onesta, Brookefield, Bengaluru|12.9652,77.7179": [],
  "Onesta, HSR, Bengaluru|12.9116,77.6389": [
   {
@@ -8860,7 +9980,137 @@
   }
  ],
  "Outer Ring Road, Nagawara, Bengaluru|13.0269,77.6190": [],
+ "Outer ring road marathahalli, Marathahalli, Bengaluru|12.9553,77.6984": [
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9524376",
+    "12.9534482",
+    "77.7000543",
+    "77.7003042"
+   ],
+   "category": "highway",
+   "display_name": "Outer Ring Road, MSR Layout, Munekolala, Munnenkolalu, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9529429",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7001793",
+   "name": "Outer Ring Road",
+   "namedetails": {
+    "alt_name": "Srinagar - Kanyakumari Highway",
+    "alt_name_1": "Delhi - Chennai Highway",
+    "int_ref": "AH43",
+    "name": "Outer Ring Road",
+    "name:kn": "ಹೊರ ವರ್ತುಲ ರಸ್ತೆ",
+    "official_name": "KC Reddy Ring Road",
+    "official_name:etymology:wikidata": "Q6323235",
+    "official_name:kn": "ಕ್ಚ್ ರೆಡ್ಡಿ ವರ್ತುಲ ರಸ್ತೆನ್ಟ್",
+    "ref": "NH44;NH48",
+    "short_name": "ORR"
+   },
+   "osm_id": 1085142956,
+   "osm_type": "way",
+   "place_id": 253191006,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9542547",
+    "12.9567622",
+    "77.7004863",
+    "77.7011743"
+   ],
+   "category": "highway",
+   "display_name": "Marathahalli Underpass, Marathahalli, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9555120",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7008184",
+   "name": "Marathahalli Underpass",
+   "namedetails": {
+    "alt_name": "Outer Ring Road",
+    "alt_name:kn": "ಹೊರ ವರ್ತುಲ ರಸ್ತೆ",
+    "alt_name_1": "Srinagar - Kanyakumari Highway",
+    "alt_name_2": "Delhi - Chennai Highway",
+    "int_ref": "AH43",
+    "name": "Marathahalli Underpass",
+    "official_name": "KC Reddy Ring Road",
+    "official_name:etymology:wikidata": "Q6323235",
+    "official_name:kn": "ಕ್ಚ್ ರೆಡ್ಡಿ ವರ್ತುಲ ರಸ್ತೆನ್ಟ್",
+    "ref": "NH44;NH48",
+    "short_name": "ORR"
+   },
+   "osm_id": 380787519,
+   "osm_type": "way",
+   "place_id": 252959710,
+   "place_rank": 26,
+   "type": "trunk"
+  },
+  {
+   "addresstype": "trunk",
+   "boundingbox": [
+    "12.9534147",
+    "12.9542780",
+    "77.7001447",
+    "77.7003591"
+   ],
+   "category": "highway",
+   "display_name": "Marathahalli Underpass, Panathur, Bengaluru East City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560037, India",
+   "importance": 0.0534042778667887,
+   "lat": "12.9538474",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.7002477",
+   "name": "Marathahalli Underpass",
+   "namedetails": {
+    "alt_name": "Outer Ring Road",
+    "alt_name:kn": "ಹೊರ ವರ್ತುಲ ರಸ್ತೆ",
+    "alt_name_1": "Srinagar - Kanyakumari Highway",
+    "alt_name_2": "Delhi - Chennai Highway",
+    "int_ref": "AH43",
+    "name": "Marathahalli Underpass",
+    "official_name": "KC Reddy Ring Road",
+    "official_name:etymology:wikidata": "Q6323235",
+    "official_name:kn": "ಕ್ಚ್ ರೆಡ್ಡಿ ವರ್ತುಲ ರಸ್ತೆನ್ಟ್",
+    "ref": "NH44;NH48",
+    "short_name": "ORR"
+   },
+   "osm_id": 1323814011,
+   "osm_type": "way",
+   "place_id": 252850816,
+   "place_rank": 26,
+   "type": "trunk"
+  }
+ ],
  "Oye Amritsar, Church Street, Bengaluru|12.9749,77.6053": [],
+ "Oye Amritsar, Indiranagar, Bengaluru|12.9733,77.6405": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9751922",
+    "12.9752922",
+    "77.6469759",
+    "77.6470759"
+   ],
+   "category": "amenity",
+   "display_name": "Oye Amritsar, 80 Feet Road, Indiranagar, Bengaluru Central City Corporation, Bengaluru, Bangalore East, Bengaluru Urban, Karnataka, 560075, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9752422",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6470259",
+   "name": "Oye Amritsar",
+   "namedetails": {
+    "name": "Oye Amritsar",
+    "name:kn": "ಒಯ್ ಅಮೃತ್ಸರ್"
+   },
+   "osm_id": 1966580573,
+   "osm_type": "node",
+   "place_id": 253254575,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Oye Amritsar, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Oye Amritsar, Koramangala 6th Block, Bengaluru|12.9390,77.6238": [],
  "Ozean Road, Whitefield, Bengaluru|12.9957,77.7579": [],
@@ -9120,6 +10370,7 @@
    "type": "beauty"
   }
  ],
+ "Parathe Wali Gali, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Parika Multicuisine & Coastal Fine Dine, HSR, Bengaluru|12.9116,77.6389": [],
  "Pasta Street, Cunningham Road, Bengaluru|12.9884,77.5939": [
   {
@@ -9148,6 +10399,7 @@
   }
  ],
  "Pasta Street, Indiranagar, Bengaluru|12.9733,77.6405": [],
+ "Pasta Street, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Peace Restaurant, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [
   {
    "addresstype": "amenity",
@@ -9175,8 +10427,10 @@
    "type": "restaurant"
   }
  ],
+ "Peripheral Road, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Phoenix Market City Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Phoenix Market City, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Pizza Republic, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Pot Biryani, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Pot Biryani, Domlur, Bengaluru|12.9625,77.6382": [],
  "Pot Biryani, Electronic City, Bengaluru|12.8488,77.6483": [
@@ -9205,17 +10459,24 @@
    "type": "restaurant"
   }
  ],
+ "Pot-O-Noodles, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Potful, Domlur, Bengaluru|12.9625,77.6382": [],
  "Potful, Koramangala 1st Block, Bengaluru|12.9277,77.6328": [],
  "Potful, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Prem Prasad Complex, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Prestige Centre Point, Cunningham Road, Bengaluru|12.9884,77.5939": [],
+ "Protein Grillhouse, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Pulimunchi, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Pulimunchi, Sadashiv Nagar, Bengaluru|13.0110,77.5809": [],
  "Punjabi Nukkad Pure Veg, Bellandur, Bengaluru|12.9320,77.6843": [],
+ "Punjabi Times, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Purani Dilli By Anand Sweets, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Purani Dilli By Anand Sweets, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Pure & Natural, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "RS Shiv Sagar, Commercial Street, Bengaluru|12.9822,77.6083": [],
  "RS Shiv Sagar, Malleshwaram, Bengaluru|13.0027,77.5703": [],
+ "Raghvendra Swamy Temple Road, JP Nagar, Bengaluru|12.9097,77.5866": [],
+ "Rahhams, Cunningham Road, Bengaluru|12.9884,77.5939": [],
  "Rahhams, Frazer Town, Bengaluru|12.9976,77.6137": [
   {
    "addresstype": "amenity",
@@ -9245,12 +10506,18 @@
  "Rahhams, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Rahhams, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "Rahhams, Shanti Nagar, Bengaluru|12.9555,77.5924": [],
+ "Railway Parallel Road, Seshadripuram, Bengaluru|12.9947,77.5747": [],
  "Rajdhani Thali Restaurant, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Rajdhani Thali Restaurant, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Rajdhani Thali Restaurant, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
+ "Rajdhani Thali Restaurant, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Rajdhani Thali Restaurant, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Ram Arcade, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Ram Towers, Banashankari, Bengaluru|12.9278,77.5566": [],
+ "Rayalaseema Chefs, Marathahalli, Bengaluru|12.9553,77.6984": [],
+ "Reddy's Restaurant, HSR, Bengaluru|12.9116,77.6389": [],
  "Refresh, Brookefield, Bengaluru|12.9652,77.7179": [],
+ "Republic Of Noodles - Lemon Tree Hotel, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Rivayat, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Roll Over, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Roll Over, JP Nagar, Bengaluru|12.9097,77.5866": [
@@ -9311,6 +10578,7 @@
  ],
  "SG Pallya Road, BTM, Bengaluru|12.9113,77.6046": [],
  "SGR Dental College Road, Marathahalli, Bengaluru|12.9553,77.6984": [],
+ "SJR Towers, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "SLV Arcade, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Sai Abhiruchi, BTM, Bengaluru|12.9113,77.6046": [],
  "Sai Kamala Complex, Brookefield, Bengaluru|12.9652,77.7179": [],
@@ -9380,6 +10648,7 @@
  ],
  "Sarjapur Marthahalli Outer Ring Road, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Sarjapur Road, Bellandur, Bengaluru|12.9320,77.6843": [],
+ "Sarjapura Main Road, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Saroj Square, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Savoury - Sea Shell Restaurant, BTM, Bengaluru|12.9113,77.6046": [],
  "Savoury - Sea Shell Restaurant, Bannerghatta Road, Bengaluru|12.9427,77.6027": [
@@ -9463,6 +10732,56 @@
    "place_id": 251864115,
    "place_rank": 30,
    "type": "restaurant"
+  }
+ ],
+ "Seasons, Electronic City, Bengaluru|12.8488,77.6483": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.8475423",
+    "12.8476423",
+    "77.6714989",
+    "77.6715989"
+   ],
+   "category": "amenity",
+   "display_name": "Seasons Electronic City, Service Road, BMTC Depot 19 (Electronic City), Electronics City Phase 1, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.0000762951049326e-05,
+   "lat": "12.8475923",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6715489",
+   "name": "Seasons Electronic City",
+   "namedetails": {
+    "name": "Seasons Electronic City"
+   },
+   "osm_id": 4446202212,
+   "osm_type": "node",
+   "place_id": 254624750,
+   "place_rank": 30,
+   "type": "restaurant"
+  },
+  {
+   "addresstype": "tourism",
+   "boundingbox": [
+    "12.8476027",
+    "12.8477027",
+    "77.6714805",
+    "77.6715805"
+   ],
+   "category": "tourism",
+   "display_name": "Seasons, Service Road, BMTC Depot 19 (Electronic City), Electronics City Phase 1, Electronic City, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.0000762951049326e-05,
+   "lat": "12.8476527",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6715305",
+   "name": "Seasons",
+   "namedetails": {
+    "name": "Seasons"
+   },
+   "osm_id": 5503695118,
+   "osm_type": "node",
+   "place_id": 252438213,
+   "place_rank": 30,
+   "type": "hotel"
   }
  ],
  "Sector 7 CafÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©, HSR, Bengaluru|12.9116,77.6389": [],
@@ -9725,6 +11044,10 @@
  "Shake It Off, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Shake It Off, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Shanmukha, Brookefield, Bengaluru|12.9652,77.7179": [],
+ "Shanmukha, HSR, Bengaluru|12.9116,77.6389": [],
+ "Shanmukha, Jayanagar, Bengaluru|12.9293,77.5824": [],
+ "Shanmukha, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
+ "Shanmukha, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Shanmukha, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "Shanmukha, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Shanthipura Road, Electronic City, Bengaluru|12.8488,77.6483": [],
@@ -9755,12 +11078,40 @@
   }
  ],
  "Sharief Bhai, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
+ "Sharif Complex, Hosur Road, Bengaluru|12.8791,77.6460": [],
+ "Sheriff Complex, Hosur Road, Bengaluru|12.8791,77.6460": [],
  "Shivananda Circle, Seshadripuram, Bengaluru|12.9947,77.5747": [],
  "Shree Arcade, HSR, Bengaluru|12.9116,77.6389": [],
  "Shubha Arcade, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Sichuan, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Sichuan, HSR, Bengaluru|12.9116,77.6389": [],
  "Siddique Kabab Centre, Frazer Town, Bengaluru|12.9976,77.6137": [],
+ "Sila Restaurant, Electronic City, Bengaluru|12.8488,77.6483": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.8522914",
+    "12.8523914",
+    "77.6570053",
+    "77.6571053"
+   ],
+   "category": "amenity",
+   "display_name": "Sila Restaurant Electronic City, 4, Doddathoguru Road, Doddathoguru, Electronics City Phase 1, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560100, India",
+   "importance": 4.0000762951049326e-05,
+   "lat": "12.8523414",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6570553",
+   "name": "Sila Restaurant Electronic City",
+   "namedetails": {
+    "name": "Sila Restaurant Electronic City"
+   },
+   "osm_id": 4446071340,
+   "osm_type": "node",
+   "place_id": 251883220,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "Simply Indian, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Smally's Resto Cafe, Church Street, Bengaluru|12.9749,77.6053": [],
  "Smally's Resto Cafe, HSR, Bengaluru|12.9116,77.6389": [],
@@ -9794,11 +11145,13 @@
    "type": "retail"
   }
  ],
+ "Smise, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Smoke - The Sizzler House, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Smoke - The Sizzler House, New BEL Road, Bengaluru|13.0317,77.5701": [],
  "Smoor, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
  "Smoor, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Smoor, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Snow'ora, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
  "Someshwara Temple Road, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [
   {
    "addresstype": "tertiary",
@@ -9828,6 +11181,7 @@
  ],
  "Sorse, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Sotally Tober, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
+ "Southern Spice, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Spice Kitchen, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "Sree Krishna Temple Road, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Sree Premprasad Complex, New BEL Road, Bengaluru|13.0317,77.5701": [],
@@ -9914,13 +11268,16 @@
    "type": "bus_stop"
   }
  ],
+ "Srirampuram Metro Station, Rajajinagar, Bengaluru|13.0005,77.5496": [],
  "St. Johns Church Road, Frazer Town, Bengaluru|12.9976,77.6137": [],
  "Stoned Monkey, Banashankari, Bengaluru|12.9278,77.5566": [],
  "Stoned Monkey, HSR, Bengaluru|12.9116,77.6389": [],
+ "Stoned Monkey, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Stoner, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Stoner, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Stoner, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Stoner, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Stories, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Sunny Cafe & Kitchen, HSR, Bengaluru|12.9116,77.6389": [],
  "Sunny's, Lavelle Road, Bengaluru|12.9683,77.5965": [],
  "Suryawanshi, Indiranagar, Bengaluru|12.9733,77.6405": [
@@ -9955,6 +11312,7 @@
  "Swami Vivekananda Road, MG Road, Bengaluru|12.9755,77.6068": [],
  "Swathi Deluxe, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Szechuan Dragon, Banashankari, Bengaluru|12.9278,77.5566": [],
+ "TSN Arcade, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Taco Bell, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Taco Bell, Brookefield, Bengaluru|12.9652,77.7179": [],
  "Taco Bell, Indiranagar, Bengaluru|12.9733,77.6405": [],
@@ -10131,6 +11489,9 @@
  "The Chocolate Heaven, Old Airport Road, Bengaluru|12.9572,77.6743": [],
  "The Coastal Crew by Fujian on 24th, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "The Egg Factory, JP Nagar, Bengaluru|12.9097,77.5866": [],
+ "The Egg Factory, New BEL Road, Bengaluru|13.0317,77.5701": [],
+ "The Fisherman's Wharf, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
+ "The Grill House, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
  "The Higher Taste, Rajajinagar, Bengaluru|13.0005,77.5496": [],
  "The Irish House, Whitefield, Bengaluru|12.9957,77.7579": [],
  "The Only Place, Church Street, Bengaluru|12.9749,77.6053": [],
@@ -10161,6 +11522,32 @@
   }
  ],
  "The Punjabi Rasoi, Indiranagar, Bengaluru|12.9733,77.6405": [],
+ "The Punjabi Rasoi, Sarjapur Road, Bengaluru|12.9246,77.6383": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9117774",
+    "12.9118774",
+    "77.6383831",
+    "77.6384831"
+   ],
+   "category": "amenity",
+   "display_name": "The Punjabi Rasoi, 1082, 18th Cross Road, Sector 3, HSR Layout, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560102, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9118274",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6384331",
+   "name": "The Punjabi Rasoi",
+   "namedetails": {
+    "name": "The Punjabi Rasoi"
+   },
+   "osm_id": 4445101752,
+   "osm_type": "node",
+   "place_id": 252456262,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "The Rasaganga, Bellandur, Bengaluru|12.9320,77.6843": [
   {
    "addresstype": "amenity",
@@ -10190,10 +11577,63 @@
  ],
  "The Rasoiya Street, Electronic City, Bengaluru|12.8488,77.6483": [],
  "The Rasoiya Street, HSR, Bengaluru|12.9116,77.6389": [],
+ "The Rogue Elephant, Basavanagudi, Bengaluru|12.9417,77.5755": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9415332",
+    "12.9416332",
+    "77.5770307",
+    "77.5771307"
+   ],
+   "category": "amenity",
+   "display_name": "The Rogue Elephant, 93, Kanakapura Main Road, Basavanagudi, Sunkenahalli, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560004, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9415832",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5770807",
+   "name": "The Rogue Elephant",
+   "namedetails": {
+    "name": "The Rogue Elephant"
+   },
+   "osm_id": 4447085544,
+   "osm_type": "node",
+   "place_id": 251926991,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
  "The Wok Shop, Koramangala 1st Block, Bengaluru|12.9277,77.6328": [],
  "The Wok Shop, Whitefield, Bengaluru|12.9957,77.7579": [],
  "The Yellow Chilli, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "The Yellow Submarine, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
+ "Three Dots & A Dash, JP Nagar, Bengaluru|12.9097,77.5866": [
+  {
+   "addresstype": "amenity",
+   "boundingbox": [
+    "12.9106788",
+    "12.9107788",
+    "77.5993319",
+    "77.5994319"
+   ],
+   "category": "amenity",
+   "display_name": "three dots & a dash, 9th Cross Road, JP Nagar 3rd Phase, JP Nagar, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560078, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9107288",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.5993819",
+   "name": "three dots & a dash",
+   "namedetails": {
+    "name": "three dots & a dash"
+   },
+   "osm_id": 11602938165,
+   "osm_type": "node",
+   "place_id": 253242708,
+   "place_rank": 30,
+   "type": "restaurant"
+  }
+ ],
+ "Tim Tai, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Tipsy Bull - The Bar Exchange, Bellandur, Bengaluru|12.9320,77.6843": [],
  "Toscano, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Toscano, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
@@ -10332,9 +11772,14 @@
    "type": "tertiary"
   }
  ],
+ "Two Friends Cauldron, JP Nagar, Bengaluru|12.9097,77.5866": [],
+ "Uniworld Commercial Complex, Electronic City, Bengaluru|12.8488,77.6483": [],
  "V P Plaza, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "VIMS Hospital Building, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "VR  Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
  "VR Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "Vandana Andhra and Multi Cuisine, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
+ "Varthur Main Road, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Varthur Main Road, Whitefield, Bengaluru|12.9957,77.7579": [
   {
    "addresstype": "amenity",
@@ -10413,11 +11858,42 @@
    "type": "primary"
   }
  ],
+ "Vasudev Adiga's, Jayanagar, Bengaluru|12.9293,77.5824": [],
  "Vega City Mall, Bannerghatta Road, Bengaluru|12.9427,77.6027": [],
  "Velankini Road, Electronic City, Bengaluru|12.8488,77.6483": [],
  "Via Milano, Koramangala 4th Block, Bengaluru|12.9328,77.6294": [],
+ "Victoria Road, Richmond Road, Bengaluru|12.9701,77.6170": [
+  {
+   "addresstype": "office",
+   "boundingbox": [
+    "12.9713818",
+    "12.9714818",
+    "77.6187485",
+    "77.6188485"
+   ],
+   "category": "office",
+   "display_name": "Italian Consulate General, 56, Richmond Road, Corporation Quarters, Victoria Layout, Ashokanagar, Bengaluru Central City Corporation, Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, 560025, India",
+   "importance": 7.094453345536e-05,
+   "lat": "12.9714318",
+   "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+   "lon": "77.6187985",
+   "name": "Italian Consulate General",
+   "namedetails": {
+    "addr:housename": "Vaishnai Icon",
+    "name": "Italian Consulate General",
+    "name:it": "Consolato Generale d'Italia a Bengaluru"
+   },
+   "osm_id": 11282542624,
+   "osm_type": "node",
+   "place_id": 251673959,
+   "place_rank": 30,
+   "type": "diplomatic"
+  }
+ ],
  "Vietnamese Kitchen, Indiranagar, Bengaluru|12.9733,77.6405": [],
+ "Vijay Building, Koramangala 5th Block, Bengaluru|12.9348,77.6190": [],
  "Village - The Soul of India, JP Nagar, Bengaluru|12.9097,77.5866": [],
+ "Village - The Soul of India, Malleshwaram, Bengaluru|13.0027,77.5703": [],
  "Village - The Soul of India, Sarjapur Road, Bengaluru|12.9246,77.6383": [],
  "Vims Hospital Buidling, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Vinny's, Banashankari, Bengaluru|12.9278,77.5566": [
@@ -10476,10 +11952,12 @@
  ],
  "Virginia Mall, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Vittal Mallya Road, Lavelle Road, Bengaluru|12.9683,77.5965": [],
+ "Vydehi Hospital Circle, Whitefield, Bengaluru|12.9957,77.7579": [],
  "Wamama, Banashankari, Bengaluru|12.9278,77.5566": [],
  "Warm Oven, Domlur, Bengaluru|12.9625,77.6382": [],
  "Watson's, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Wellington Street, Richmond Road, Bengaluru|12.9701,77.6170": [],
+ "West Of Chord Road, Basaveshwara Nagar, Bengaluru|12.9913,77.5384": [],
  "West of Chord Road 2nd Stage, Rajajinagar, Bengaluru|13.0005,77.5496": [],
  "West of Chord Road Layout, Rajajinagar, Bengaluru|13.0005,77.5496": [],
  "West of Chord Road, Basaveshwara Nagar, Bengaluru|12.9913,77.5384": [],
@@ -10541,6 +12019,7 @@
   }
  ],
  "Wokanaka - The Casual Chinese Pitstop, Kalyan Nagar, Bengaluru|13.0221,77.6403": [],
+ "Yo! Chow, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "Yomama!!, Indiranagar, Bengaluru|12.9733,77.6405": [],
  "Yomama!!, Kammanahalli, Bengaluru|13.0149,77.6382": [],
  "Zaica Dine & Wine, Nagawara, Bengaluru|13.0269,77.6190": [],
@@ -10603,8 +12082,10 @@
  "Zeeshan, BTM, Bengaluru|12.9113,77.6046": [],
  "Zeeshan, JP Nagar, Bengaluru|12.9097,77.5866": [],
  "Zeeshan, Koramangala 7th Block, Bengaluru|12.9365,77.6135": [],
+ "Zeeshan, Marathahalli, Bengaluru|12.9553,77.6984": [],
  "eat.fit, BTM, Bengaluru|12.9113,77.6046": [],
  "eat.fit, Bellandur, Bengaluru|12.9320,77.6843": [],
  "eat.fit, Rajajinagar, Bengaluru|13.0005,77.5496": [],
- "eat.fit, Whitefield, Bengaluru|12.9957,77.7579": []
+ "eat.fit, Whitefield, Bengaluru|12.9957,77.7579": [],
+ "nu.tree, Sarjapur Road, Bengaluru|12.9246,77.6383": []
 }

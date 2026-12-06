@@ -1,913 +1,913 @@
 account_id,plan_id,rep,visited_on,outcome,next_step,note,simulated
-blr-11733,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00193,blr-6,1,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02906,blr-6,1,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03644,blr-6,1,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03606,blr-6,1,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-11864,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08311,blr-6,1,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03761,blr-6,1,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02560,blr-6,1,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11377,blr-6,1,2026-11-06,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-11330,blr-6,1,2026-11-02,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09748,blr-6,1,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02902,blr-6,1,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-00734,blr-6,1,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-09107,blr-6,1,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07554,blr-6,1,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-05642,blr-6,1,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00020,blr-6,1,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07339,blr-6,1,2026-11-05,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-03424,blr-6,1,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10513,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10008,blr-6,1,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07799,blr-6,1,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-11730,blr-6,1,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00808,blr-6,1,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-09650,blr-6,1,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09985,blr-6,1,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00576,blr-6,1,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03234,blr-6,1,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10503,blr-6,1,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06529,blr-6,1,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03423,blr-6,1,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-11499,blr-6,1,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-12478,blr-6,1,2026-11-05,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-08444,blr-6,1,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08861,blr-6,1,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07741,blr-6,1,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11018,blr-6,1,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-11733,blr-6,1,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00193,blr-6,1,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-02906,blr-6,1,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11864,blr-6,1,2026-11-12,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-08311,blr-6,1,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03761,blr-6,1,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-02560,blr-6,1,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-09748,blr-6,1,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05642,blr-6,1,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00020,blr-6,1,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04268,blr-6,1,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05183,blr-6,1,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06848,blr-6,1,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04274,blr-6,1,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01894,blr-6,1,2026-11-13,closed,Remove from the territory,Simulated demo history,1
-blr-06489,blr-6,1,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00948,blr-6,1,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-07800,blr-6,1,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
-blr-11237,blr-6,1,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11330,blr-6,1,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00929,blr-6,1,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04452,blr-6,1,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09988,blr-6,1,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-09107,blr-6,1,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03831,blr-6,1,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-10503,blr-6,1,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11317,blr-6,1,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04100,blr-6,1,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08110,blr-6,1,2026-11-12,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-07965,blr-6,1,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05390,blr-6,1,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00173,blr-6,1,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11092,blr-6,1,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-04539,blr-6,1,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06679,blr-6,1,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10715,blr-6,1,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08568,blr-6,1,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11027,blr-6,1,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11733,blr-6,1,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
-blr-02906,blr-6,1,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
-blr-02560,blr-6,1,2026-11-18,won,Hand over to onboarding,Simulated demo history,1
-blr-04274,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11237,blr-6,1,2026-11-20,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-04452,blr-6,1,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09988,blr-6,1,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-03831,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-10503,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05390,blr-6,1,2026-11-20,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-10681,blr-6,1,2026-11-16,closed,Remove from the territory,Simulated demo history,1
-blr-12408,blr-6,1,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
-blr-01472,blr-6,1,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11768,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00193,blr-6,1,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-08711,blr-6,1,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-10609,blr-6,1,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06952,blr-6,1,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01113,blr-6,1,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-02017,blr-6,1,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03520,blr-6,1,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05260,blr-6,1,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03424,blr-6,1,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06484,blr-6,1,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11034,blr-6,1,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01754,blr-6,1,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00303,blr-6,1,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08693,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02263,blr-6,1,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09107,blr-6,1,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-12145,blr-6,1,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00365,blr-6,1,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00948,blr-6,1,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00056,blr-6,1,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08444,blr-6,1,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06529,blr-6,1,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11377,blr-6,1,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-07626,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-11237,blr-6,1,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09988,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03831,blr-6,1,2026-11-25,closed,Remove from the territory,Simulated demo history,1
-blr-01472,blr-6,1,2026-11-26,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-10609,blr-6,1,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06952,blr-6,1,2026-11-23,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01113,blr-6,1,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03520,blr-6,1,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06484,blr-6,1,2026-11-26,won,Hand over to onboarding,Simulated demo history,1
-blr-01754,blr-6,1,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11171,blr-6,1,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04088,blr-6,1,2026-11-24,won,Hand over to onboarding,Simulated demo history,1
-blr-03768,blr-6,1,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05260,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09985,blr-6,1,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-10044,blr-6,1,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-02906,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-08938,blr-6,1,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08116,blr-6,1,2026-11-26,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00193,blr-6,1,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09108,blr-6,1,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-11034,blr-6,1,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-05183,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-02560,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06171,blr-6,1,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01460,blr-6,1,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00909,blr-6,1,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06058,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10513,blr-6,1,2026-11-26,closed,Remove from the territory,Simulated demo history,1
-blr-12473,blr-6,1,2026-11-27,won,Hand over to onboarding,Simulated demo history,1
-blr-05849,blr-6,1,2026-11-23,closed,Remove from the territory,Simulated demo history,1
-blr-09582,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00056,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04452,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01823,blr-6,1,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09581,blr-6,1,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00362,blr-6,1,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02681,blr-6,1,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02178,blr-6,2,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01818,blr-6,2,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00939,blr-6,2,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11630,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11633,blr-6,2,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-11891,blr-6,2,2026-11-02,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-02763,blr-6,2,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-06750,blr-6,2,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01750,blr-6,2,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-12416,blr-6,2,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07499,blr-6,2,2026-11-02,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-01056,blr-6,2,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02448,blr-6,2,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11894,blr-6,2,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06420,blr-6,2,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00681,blr-6,2,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06201,blr-6,2,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-00361,blr-6,2,2026-11-04,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01830,blr-6,2,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-08557,blr-6,2,2026-11-06,won,Hand over to onboarding,Simulated demo history,1
-blr-04083,blr-6,2,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00754,blr-6,2,2026-11-03,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10498,blr-6,2,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-10378,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04292,blr-6,2,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03618,blr-6,2,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-08894,blr-6,2,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-09103,blr-6,2,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02013,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-09401,blr-6,2,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11734,blr-6,2,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04173,blr-6,2,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-09703,blr-6,2,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07532,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00243,blr-6,2,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-09691,blr-6,2,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03278,blr-6,2,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01820,blr-6,2,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01818,blr-6,2,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-12416,blr-6,2,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01056,blr-6,2,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02448,blr-6,2,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-00681,blr-6,2,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01830,blr-6,2,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04083,blr-6,2,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00754,blr-6,2,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04292,blr-6,2,2026-11-12,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08894,blr-6,2,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11667,blr-6,2,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07734,blr-6,2,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-03429,blr-6,2,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00369,blr-6,2,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11187,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03266,blr-6,2,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05656,blr-6,2,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07509,blr-6,2,2026-11-11,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04410,blr-6,2,2026-11-12,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-00939,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08326,blr-6,2,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09101,blr-6,2,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-04306,blr-6,2,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02045,blr-6,2,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08127,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03054,blr-6,2,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-01116,blr-6,2,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01820,blr-6,2,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-11630,blr-6,2,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-08557,blr-6,2,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09906,blr-6,2,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03643,blr-6,2,2026-11-10,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-01829,blr-6,2,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05657,blr-6,2,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02716,blr-6,2,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06846,blr-6,2,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06938,blr-6,2,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00881,blr-6,2,2026-11-11,closed,Remove from the territory,Simulated demo history,1
-blr-01056,blr-6,2,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01830,blr-6,2,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
-blr-04083,blr-6,2,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00754,blr-6,2,2026-11-19,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04292,blr-6,2,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07734,blr-6,2,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03429,blr-6,2,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11187,blr-6,2,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-05656,blr-6,2,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00939,blr-6,2,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04167,blr-6,2,2026-11-16,closed,Remove from the territory,Simulated demo history,1
-blr-11891,blr-6,2,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06201,blr-6,2,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11892,blr-6,2,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-04449,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04306,blr-6,2,2026-11-16,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-05813,blr-6,2,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03059,blr-6,2,2026-11-18,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-11068,blr-6,2,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02271,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00441,blr-6,2,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06178,blr-6,2,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02180,blr-6,2,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-01818,blr-6,2,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-08326,blr-6,2,2026-11-20,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-03054,blr-6,2,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-02178,blr-6,2,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11790,blr-6,2,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07732,blr-6,2,2026-11-19,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07183,blr-6,2,2026-11-20,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07231,blr-6,2,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05173,blr-6,2,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08557,blr-6,2,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00361,blr-6,2,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-08862,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00592,blr-6,2,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-12070,blr-6,2,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01423,blr-6,2,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04083,blr-6,2,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00754,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03429,blr-6,2,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05656,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00939,blr-6,2,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-11891,blr-6,2,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06201,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11892,blr-6,2,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02180,blr-6,2,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01818,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09648,blr-6,2,2026-11-23,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-07536,blr-6,2,2026-11-24,closed,Remove from the territory,Simulated demo history,1
-blr-09974,blr-6,2,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-12416,blr-6,2,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04005,blr-6,2,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-02013,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08922,blr-6,2,2026-11-24,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08923,blr-6,2,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00072,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-02076,blr-6,2,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06889,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08784,blr-6,2,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-04173,blr-6,2,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11285,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00243,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11528,blr-6,2,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00369,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07737,blr-6,2,2026-11-25,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07934,blr-6,2,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-02871,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-12147,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00019,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03654,blr-6,2,2026-11-25,won,Hand over to onboarding,Simulated demo history,1
-blr-07545,blr-6,2,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08957,blr-6,2,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07183,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03426,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09691,blr-6,2,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01110,blr-6,3,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08694,blr-6,3,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07722,blr-6,3,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-02811,blr-6,3,2026-11-05,closed,Remove from the territory,Simulated demo history,1
-blr-08113,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-10850,blr-6,3,2026-11-02,closed,Remove from the territory,Simulated demo history,1
-blr-08622,blr-6,3,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-09106,blr-6,3,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-05168,blr-6,3,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06866,blr-6,3,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01822,blr-6,3,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08564,blr-6,3,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06329,blr-6,3,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07067,blr-6,3,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08795,blr-6,3,2026-11-06,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04512,blr-6,3,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-12470,blr-6,3,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-12071,blr-6,3,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03647,blr-6,3,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-09649,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11706,blr-6,3,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06157,blr-6,3,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-05278,blr-6,3,2026-11-04,won,Hand over to onboarding,Simulated demo history,1
-blr-06086,blr-6,3,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03277,blr-6,3,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01479,blr-6,3,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01365,blr-6,3,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11752,blr-6,3,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07537,blr-6,3,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05655,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03638,blr-6,3,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05261,blr-6,3,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01816,blr-6,3,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07550,blr-6,3,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-09745,blr-6,3,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-10607,blr-6,3,2026-11-02,closed,Remove from the territory,Simulated demo history,1
-blr-05172,blr-6,3,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00706,blr-6,3,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01110,blr-6,3,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07722,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09106,blr-6,3,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05168,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01822,blr-6,3,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08564,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06329,blr-6,3,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-07067,blr-6,3,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06157,blr-6,3,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06086,blr-6,3,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08425,blr-6,3,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00207,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09568,blr-6,3,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05261,blr-6,3,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-11653,blr-6,3,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09881,blr-6,3,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-07890,blr-6,3,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06845,blr-6,3,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
-blr-09649,blr-6,3,2026-11-12,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07300,blr-6,3,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00679,blr-6,3,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00394,blr-6,3,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03638,blr-6,3,2026-11-11,closed,Remove from the territory,Simulated demo history,1
-blr-10794,blr-6,3,2026-11-12,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-00937,blr-6,3,2026-11-13,won,Hand over to onboarding,Simulated demo history,1
-blr-02905,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01895,blr-6,3,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03639,blr-6,3,2026-11-11,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-02811,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10940,blr-6,3,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05177,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00919,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02766,blr-6,3,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11911,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07550,blr-6,3,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10004,blr-6,3,2026-11-09,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09567,blr-6,3,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08019,blr-6,3,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01110,blr-6,3,2026-11-16,closed,Remove from the territory,Simulated demo history,1
-blr-07722,blr-6,3,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-09106,blr-6,3,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01822,blr-6,3,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-08564,blr-6,3,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07067,blr-6,3,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06157,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00207,blr-6,3,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11653,blr-6,3,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07890,blr-6,3,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00394,blr-6,3,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
-blr-08633,blr-6,3,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08019,blr-6,3,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03360,blr-6,3,2026-11-19,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-09649,blr-6,3,2026-11-20,won,Hand over to onboarding,Simulated demo history,1
-blr-02777,blr-6,3,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01115,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04550,blr-6,3,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03197,blr-6,3,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03521,blr-6,3,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-12470,blr-6,3,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07423,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-08795,blr-6,3,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01816,blr-6,3,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05175,blr-6,3,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07456,blr-6,3,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04285,blr-6,3,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-08114,blr-6,3,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00937,blr-6,3,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02242,blr-6,3,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06946,blr-6,3,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02518,blr-6,3,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07537,blr-6,3,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04947,blr-6,3,2026-11-19,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-02081,blr-6,3,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10607,blr-6,3,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11622,blr-6,3,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-09881,blr-6,3,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00207,blr-6,3,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07890,blr-6,3,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08019,blr-6,3,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02777,blr-6,3,2026-11-26,won,Hand over to onboarding,Simulated demo history,1
-blr-08795,blr-6,3,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01816,blr-6,3,2026-11-23,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-04285,blr-6,3,2026-11-24,closed,Remove from the territory,Simulated demo history,1
-blr-00937,blr-6,3,2026-11-25,closed,Remove from the territory,Simulated demo history,1
-blr-06946,blr-6,3,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-02518,blr-6,3,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01861,blr-6,3,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09567,blr-6,3,2026-11-24,closed,Remove from the territory,Simulated demo history,1
-blr-06450,blr-6,3,2026-11-25,closed,Remove from the territory,Simulated demo history,1
-blr-11781,blr-6,3,2026-11-26,closed,Remove from the territory,Simulated demo history,1
-blr-10940,blr-6,3,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05172,blr-6,3,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02516,blr-6,3,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-02088,blr-6,3,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-05192,blr-6,3,2026-11-26,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-09990,blr-6,3,2026-11-27,closed,Remove from the territory,Simulated demo history,1
-blr-01115,blr-6,3,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03360,blr-6,3,2026-11-24,won,Hand over to onboarding,Simulated demo history,1
-blr-11653,blr-6,3,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07534,blr-6,3,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-10607,blr-6,3,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08308,blr-6,3,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00927,blr-6,3,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-09626,blr-6,3,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11622,blr-6,3,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08215,blr-6,3,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-12352,blr-6,3,2026-11-23,won,Hand over to onboarding,Simulated demo history,1
-blr-11421,blr-6,3,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-02083,blr-6,3,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03639,blr-6,3,2026-11-26,closed,Remove from the territory,Simulated demo history,1
-blr-01759,blr-6,3,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-05175,blr-6,3,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04512,blr-6,3,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06838,blr-6,3,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10003,blr-6,4,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06454,blr-6,4,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00959,blr-6,4,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11494,blr-6,4,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01094,blr-6,4,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07346,blr-6,4,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-11497,blr-6,4,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08744,blr-6,4,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08354,blr-6,4,2026-11-05,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09032,blr-6,4,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06526,blr-6,4,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07956,blr-6,4,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10605,blr-6,4,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-02281,blr-6,4,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00399,blr-6,4,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10508,blr-6,4,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06483,blr-6,4,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-10688,blr-6,4,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03653,blr-6,4,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-00171,blr-6,4,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-01474,blr-6,4,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07515,blr-6,4,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-05277,blr-6,4,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06850,blr-6,4,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-12436,blr-6,4,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00906,blr-6,4,2026-11-02,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07239,blr-6,4,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-01973,blr-6,4,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-12330,blr-6,4,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04038,blr-6,4,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11110,blr-6,4,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06431,blr-6,4,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-02907,blr-6,4,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09982,blr-6,4,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10062,blr-6,4,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04672,blr-6,4,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03224,blr-6,4,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07551,blr-6,4,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10003,blr-6,4,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06454,blr-6,4,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00959,blr-6,4,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01094,blr-6,4,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07346,blr-6,4,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08744,blr-6,4,2026-11-09,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09032,blr-6,4,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07956,blr-6,4,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10605,blr-6,4,2026-11-12,closed,Remove from the territory,Simulated demo history,1
-blr-02281,blr-6,4,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00768,blr-6,4,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-00400,blr-6,4,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03648,blr-6,4,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06205,blr-6,4,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-08115,blr-6,4,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00017,blr-6,4,2026-11-09,won,Hand over to onboarding,Simulated demo history,1
-blr-07551,blr-6,4,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06682,blr-6,4,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10628,blr-6,4,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-00015,blr-6,4,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04599,blr-6,4,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08244,blr-6,4,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03781,blr-6,4,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07444,blr-6,4,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05279,blr-6,4,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00501,blr-6,4,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01024,blr-6,4,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01388,blr-6,4,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-09694,blr-6,4,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01193,blr-6,4,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-10585,blr-6,4,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08212,blr-6,4,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01456,blr-6,4,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-10041,blr-6,4,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-10758,blr-6,4,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02075,blr-6,4,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01108,blr-6,4,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07118,blr-6,4,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-10003,blr-6,4,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06454,blr-6,4,2026-11-17,closed,Remove from the territory,Simulated demo history,1
-blr-00959,blr-6,4,2026-11-18,closed,Remove from the territory,Simulated demo history,1
-blr-01094,blr-6,4,2026-11-19,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09032,blr-6,4,2026-11-20,won,Hand over to onboarding,Simulated demo history,1
-blr-02281,blr-6,4,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00400,blr-6,4,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08115,blr-6,4,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06682,blr-6,4,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05279,blr-6,4,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-02210,blr-6,4,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-04652,blr-6,4,2026-11-17,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04650,blr-6,4,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00015,blr-6,4,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06483,blr-6,4,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11017,blr-6,4,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01107,blr-6,4,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-12330,blr-6,4,2026-11-18,closed,Remove from the territory,Simulated demo history,1
-blr-08212,blr-6,4,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08744,blr-6,4,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-09403,blr-6,4,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-08742,blr-6,4,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-12441,blr-6,4,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-11470,blr-6,4,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09982,blr-6,4,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08244,blr-6,4,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07582,blr-6,4,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11468,blr-6,4,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07935,blr-6,4,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06526,blr-6,4,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-04289,blr-6,4,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01795,blr-6,4,2026-11-17,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03198,blr-6,4,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00081,blr-6,4,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01611,blr-6,4,2026-11-20,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-09711,blr-6,4,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01192,blr-6,4,2026-11-17,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-00121,blr-6,4,2026-11-18,closed,Remove from the territory,Simulated demo history,1
-blr-10003,blr-6,4,2026-11-23,closed,Remove from the territory,Simulated demo history,1
-blr-02281,blr-6,4,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00400,blr-6,4,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08115,blr-6,4,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-02210,blr-6,4,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-04652,blr-6,4,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04650,blr-6,4,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06483,blr-6,4,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11017,blr-6,4,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01107,blr-6,4,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07030,blr-6,4,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05812,blr-6,4,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07454,blr-6,4,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-01024,blr-6,4,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-00399,blr-6,4,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09341,blr-6,4,2026-11-23,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-06850,blr-6,4,2026-11-24,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-00831,blr-6,4,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00017,blr-6,4,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07064,blr-6,4,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07059,blr-6,4,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07346,blr-6,4,2026-11-24,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-02907,blr-6,4,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-07551,blr-6,4,2026-11-26,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06526,blr-6,4,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06481,blr-6,4,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01973,blr-6,4,2026-11-24,closed,Remove from the territory,Simulated demo history,1
-blr-01050,blr-6,4,2026-11-25,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06431,blr-6,4,2026-11-26,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-10508,blr-6,4,2026-11-27,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-04678,blr-6,4,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11076,blr-6,4,2026-11-24,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11110,blr-6,4,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-12015,blr-6,4,2026-11-26,closed,Remove from the territory,Simulated demo history,1
-blr-03224,blr-6,4,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-02891,blr-6,4,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01094,blr-6,4,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01430,blr-6,4,2026-11-25,won,Hand over to onboarding,Simulated demo history,1
-blr-02056,blr-6,5,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04619,blr-6,5,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-09565,blr-6,5,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03916,blr-6,5,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05084,blr-6,5,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01109,blr-6,5,2026-11-02,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-03830,blr-6,5,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-09226,blr-6,5,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-08120,blr-6,5,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00016,blr-6,5,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08096,blr-6,5,2026-11-02,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-12472,blr-6,5,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07960,blr-6,5,2026-11-04,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08741,blr-6,5,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08386,blr-6,5,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07286,blr-6,5,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03891,blr-6,5,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08271,blr-6,5,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03548,blr-6,5,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04815,blr-6,5,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-05091,blr-6,5,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01194,blr-6,5,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06658,blr-6,5,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11056,blr-6,5,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06323,blr-6,5,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04085,blr-6,5,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-12092,blr-6,5,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11986,blr-6,5,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08727,blr-6,5,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03819,blr-6,5,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06330,blr-6,5,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07391,blr-6,5,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-08995,blr-6,5,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00242,blr-6,5,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06657,blr-6,5,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-10651,blr-6,5,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05032,blr-6,5,2026-11-03,closed,Remove from the territory,Simulated demo history,1
-blr-07350,blr-6,5,2026-11-04,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09565,blr-6,5,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03916,blr-6,5,2026-11-10,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-00016,blr-6,5,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08096,blr-6,5,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-12472,blr-6,5,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07286,blr-6,5,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03891,blr-6,5,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04815,blr-6,5,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-08995,blr-6,5,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00242,blr-6,5,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03766,blr-6,5,2026-11-09,won,Hand over to onboarding,Simulated demo history,1
-blr-07391,blr-6,5,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08545,blr-6,5,2026-11-11,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09876,blr-6,5,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01182,blr-6,5,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03819,blr-6,5,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07959,blr-6,5,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00236,blr-6,5,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06657,blr-6,5,2026-11-12,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01208,blr-6,5,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-00343,blr-6,5,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-04425,blr-6,5,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03200,blr-6,5,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-04514,blr-6,5,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05084,blr-6,5,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03597,blr-6,5,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-02152,blr-6,5,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08386,blr-6,5,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00908,blr-6,5,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-04619,blr-6,5,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-09227,blr-6,5,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-08120,blr-6,5,2026-11-10,closed,Remove from the territory,Simulated demo history,1
-blr-09093,blr-6,5,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09151,blr-6,5,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-12092,blr-6,5,2026-11-13,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-00466,blr-6,5,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-09589,blr-6,5,2026-11-10,closed,Remove from the territory,Simulated demo history,1
-blr-03255,blr-6,5,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
-blr-00016,blr-6,5,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04815,blr-6,5,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-08995,blr-6,5,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00242,blr-6,5,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07391,blr-6,5,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-09876,blr-6,5,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03819,blr-6,5,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-07959,blr-6,5,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-01208,blr-6,5,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00343,blr-6,5,2026-11-20,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-12092,blr-6,5,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-00502,blr-6,5,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-10959,blr-6,5,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05992,blr-6,5,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06330,blr-6,5,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07384,blr-6,5,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11507,blr-6,5,2026-11-17,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01225,blr-6,5,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01424,blr-6,5,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-02056,blr-6,5,2026-11-20,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-03805,blr-6,5,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03983,blr-6,5,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01118,blr-6,5,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03802,blr-6,5,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00050,blr-6,5,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01819,blr-6,5,2026-11-16,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09651,blr-6,5,2026-11-17,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07795,blr-6,5,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11355,blr-6,5,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-03495,blr-6,5,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05091,blr-6,5,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04480,blr-6,5,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06764,blr-6,5,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07735,blr-6,5,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06657,blr-6,5,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-08350,blr-6,5,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05090,blr-6,5,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-04085,blr-6,5,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09876,blr-6,5,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-07959,blr-6,5,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01208,blr-6,5,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05992,blr-6,5,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06330,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07384,blr-6,5,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11507,blr-6,5,2026-11-24,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01225,blr-6,5,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-01424,blr-6,5,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03802,blr-6,5,2026-11-27,closed,Remove from the territory,Simulated demo history,1
-blr-01182,blr-6,5,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03359,blr-6,5,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-03200,blr-6,5,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-04514,blr-6,5,2026-11-26,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-04484,blr-6,5,2026-11-27,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-06169,blr-6,5,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06323,blr-6,5,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07256,blr-6,5,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11986,blr-6,5,2026-11-26,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-01588,blr-6,5,2026-11-27,won,Hand over to onboarding,Simulated demo history,1
-blr-05032,blr-6,5,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07238,blr-6,5,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07900,blr-6,5,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07283,blr-6,5,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11770,blr-6,5,2026-11-27,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-02056,blr-6,5,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07390,blr-6,5,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00343,blr-6,5,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01262,blr-6,5,2026-11-26,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-08634,blr-6,5,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-03813,blr-6,5,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03099,blr-6,5,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-09589,blr-6,5,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-02558,blr-6,5,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-09093,blr-6,5,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07211,blr-6,5,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03646,blr-6,5,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-09365,blr-6,5,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01119,blr-6,6,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-08921,blr-6,6,2026-11-03,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-05661,blr-6,6,2026-11-04,closed,Remove from the territory,Simulated demo history,1
-blr-11233,blr-6,6,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06023,blr-6,6,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-05181,blr-6,6,2026-11-02,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-08149,blr-6,6,2026-11-03,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-07517,blr-6,6,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09394,blr-6,6,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-07120,blr-6,6,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01503,blr-6,6,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05178,blr-6,6,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07942,blr-6,6,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-11111,blr-6,6,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05265,blr-6,6,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05358,blr-6,6,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00930,blr-6,6,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05182,blr-6,6,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-02543,blr-6,6,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-08924,blr-6,6,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-10558,blr-6,6,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-11627,blr-6,6,2026-11-03,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-04283,blr-6,6,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-00924,blr-6,6,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-01478,blr-6,6,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05281,blr-6,6,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09697,blr-6,6,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04728,blr-6,6,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07068,blr-6,6,2026-11-05,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-06208,blr-6,6,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-05667,blr-6,6,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-00172,blr-6,6,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-11469,blr-6,6,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05053,blr-6,6,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-09786,blr-6,6,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06060,blr-6,6,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-00247,blr-6,6,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-05814,blr-6,6,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01119,blr-6,6,2026-11-09,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-11233,blr-6,6,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06023,blr-6,6,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-08149,blr-6,6,2026-11-12,closed,Remove from the territory,Simulated demo history,1
-blr-09394,blr-6,6,2026-11-13,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-01503,blr-6,6,2026-11-09,won,Hand over to onboarding,Simulated demo history,1
-blr-05178,blr-6,6,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-05358,blr-6,6,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-05182,blr-6,6,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11627,blr-6,6,2026-11-13,won,Hand over to onboarding,Simulated demo history,1
-blr-10100,blr-6,6,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10505,blr-6,6,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03082,blr-6,6,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
-blr-06851,blr-6,6,2026-11-12,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05061,blr-6,6,2026-11-13,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-11091,blr-6,6,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-12407,blr-6,6,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09486,blr-6,6,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-01476,blr-6,6,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-02761,blr-6,6,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03823,blr-6,6,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10101,blr-6,6,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06208,blr-6,6,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-12484,blr-6,6,2026-11-12,won,Hand over to onboarding,Simulated demo history,1
-blr-06849,blr-6,6,2026-11-13,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-00933,blr-6,6,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05643,blr-6,6,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06650,blr-6,6,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06160,blr-6,6,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-04687,blr-6,6,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-04420,blr-6,6,2026-11-09,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-05361,blr-6,6,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11024,blr-6,6,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05053,blr-6,6,2026-11-12,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-05395,blr-6,6,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-04267,blr-6,6,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07531,blr-6,6,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06687,blr-6,6,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06023,blr-6,6,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-05178,blr-6,6,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05182,blr-6,6,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-10505,blr-6,6,2026-11-19,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-06851,blr-6,6,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11091,blr-6,6,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-01476,blr-6,6,2026-11-17,closed,Remove from the territory,Simulated demo history,1
-blr-06208,blr-6,6,2026-11-18,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05361,blr-6,6,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05395,blr-6,6,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00051,blr-6,6,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-07284,blr-6,6,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08996,blr-6,6,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01077,blr-6,6,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03905,blr-6,6,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00247,blr-6,6,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06687,blr-6,6,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-05435,blr-6,6,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01478,blr-6,6,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-04687,blr-6,6,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-07216,blr-6,6,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
-blr-05065,blr-6,6,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-06060,blr-6,6,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-10101,blr-6,6,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-03098,blr-6,6,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-12415,blr-6,6,2026-11-16,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-09079,blr-6,6,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
-blr-06203,blr-6,6,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-10010,blr-6,6,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-05643,blr-6,6,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-07214,blr-6,6,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-00911,blr-6,6,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-11464,blr-6,6,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-01119,blr-6,6,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-02299,blr-6,6,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-05667,blr-6,6,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03361,blr-6,6,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
-blr-11243,blr-6,6,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05182,blr-6,6,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10505,blr-6,6,2026-11-24,won,Hand over to onboarding,Simulated demo history,1
-blr-05361,blr-6,6,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-00051,blr-6,6,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-06687,blr-6,6,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-01478,blr-6,6,2026-11-23,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-05065,blr-6,6,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-06060,blr-6,6,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10101,blr-6,6,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
-blr-06203,blr-6,6,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-03031,blr-6,6,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10059,blr-6,6,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11743,blr-6,6,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-10389,blr-6,6,2026-11-26,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03341,blr-6,6,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-10010,blr-6,6,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-09885,blr-6,6,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11077,blr-6,6,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-11243,blr-6,6,2026-11-26,trial_started,Train the cashier on KOT printing,Simulated demo history,1
-blr-00247,blr-6,6,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-06023,blr-6,6,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
-blr-05178,blr-6,6,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-10432,blr-6,6,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-06851,blr-6,6,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-09079,blr-6,6,2026-11-27,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
-blr-03098,blr-6,6,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-11469,blr-6,6,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07517,blr-6,6,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-07531,blr-6,6,2026-11-26,won,Hand over to onboarding,Simulated demo history,1
-blr-02019,blr-6,6,2026-11-27,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
-blr-05057,blr-6,6,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
-blr-09741,blr-6,6,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-01334,blr-6,6,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-08491,blr-6,6,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
-blr-01527,blr-6,6,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
-blr-00174,blr-6,6,2026-11-23,closed,Remove from the territory,Simulated demo history,1
-blr-12484,blr-6,6,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
-blr-03340,blr-6,6,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00020,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00808,blr-6,1,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04252,blr-6,1,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02706,blr-6,1,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08669,blr-6,1,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08458,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05158,blr-6,1,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01470,blr-6,1,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06469,blr-6,1,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-11427,blr-6,1,2026-11-06,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-05244,blr-6,1,2026-11-02,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-01820,blr-6,1,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-03188,blr-6,1,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-02549,blr-6,1,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07920,blr-6,1,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08871,blr-6,1,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01095,blr-6,1,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10583,blr-6,1,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00706,blr-6,1,2026-11-05,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-09242,blr-6,1,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09882,blr-6,1,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02894,blr-6,1,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11525,blr-6,1,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04522,blr-6,1,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05139,blr-6,1,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01823,blr-6,1,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09950,blr-6,1,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08255,blr-6,1,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05626,blr-6,1,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02661,blr-6,1,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00021,blr-6,1,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-03819,blr-6,1,2026-11-03,closed,Remove from the territory,Simulated demo history,1
+blr-06141,blr-6,1,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-02662,blr-6,1,2026-11-05,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-10916,blr-6,1,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10992,blr-6,1,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-02695,blr-6,1,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07528,blr-6,1,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00020,blr-6,1,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00808,blr-6,1,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-04252,blr-6,1,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08458,blr-6,1,2026-11-12,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-05158,blr-6,1,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01470,blr-6,1,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-06469,blr-6,1,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01820,blr-6,1,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01095,blr-6,1,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10583,blr-6,1,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07506,blr-6,1,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05813,blr-6,1,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07717,blr-6,1,2026-11-11,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-08836,blr-6,1,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06507,blr-6,1,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-12038,blr-6,1,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08914,blr-6,1,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-10063,blr-6,1,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
+blr-09557,blr-6,1,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05244,blr-6,1,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02253,blr-6,1,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02232,blr-6,1,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-08420,blr-6,1,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07920,blr-6,1,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10655,blr-6,1,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-02661,blr-6,1,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02662,blr-6,1,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-10581,blr-6,1,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06468,blr-6,1,2026-11-12,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-00320,blr-6,1,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04494,blr-6,1,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11725,blr-6,1,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-02883,blr-6,1,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06816,blr-6,1,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07546,blr-6,1,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00809,blr-6,1,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07698,blr-6,1,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06504,blr-6,1,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00020,blr-6,1,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
+blr-04252,blr-6,1,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
+blr-06469,blr-6,1,2026-11-18,won,Hand over to onboarding,Simulated demo history,1
+blr-08836,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09557,blr-6,1,2026-11-20,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02232,blr-6,1,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08420,blr-6,1,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10655,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-02661,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04494,blr-6,1,2026-11-20,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-02685,blr-6,1,2026-11-16,closed,Remove from the territory,Simulated demo history,1
+blr-09959,blr-6,1,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
+blr-11385,blr-6,1,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11739,blr-6,1,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00808,blr-6,1,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-11008,blr-6,1,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05157,blr-6,1,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06185,blr-6,1,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-01462,blr-6,1,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01894,blr-6,1,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02017,blr-6,1,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07920,blr-6,1,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09242,blr-6,1,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-09543,blr-6,1,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01270,blr-6,1,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00854,blr-6,1,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07114,blr-6,1,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07530,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00394,blr-6,1,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11210,blr-6,1,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10982,blr-6,1,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04268,blr-6,1,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08914,blr-6,1,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05833,blr-6,1,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10916,blr-6,1,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00021,blr-6,1,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11427,blr-6,1,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03613,blr-6,1,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09557,blr-6,1,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08420,blr-6,1,2026-11-24,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-10655,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11385,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05157,blr-6,1,2026-11-27,closed,Remove from the territory,Simulated demo history,1
+blr-06185,blr-6,1,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01462,blr-6,1,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02017,blr-6,1,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09543,blr-6,1,2026-11-26,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00854,blr-6,1,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00080,blr-6,1,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07698,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09944,blr-6,1,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11210,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09950,blr-6,1,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-03266,blr-6,1,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04252,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02894,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10477,blr-6,1,2026-11-26,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00362,blr-6,1,2026-11-27,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-01270,blr-6,1,2026-11-23,won,Hand over to onboarding,Simulated demo history,1
+blr-05813,blr-6,1,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07920,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07546,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11303,blr-6,1,2026-11-27,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03627,blr-6,1,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09534,blr-6,1,2026-11-24,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09882,blr-6,1,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-05139,blr-6,1,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-12040,blr-6,1,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-02881,blr-6,1,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03628,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06732,blr-6,1,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09547,blr-6,1,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08871,blr-6,1,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09379,blr-6,1,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-12316,blr-6,1,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11546,blr-6,1,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01817,blr-6,2,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09559,blr-6,2,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05643,blr-6,2,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05068,blr-6,2,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08275,blr-6,2,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00643,blr-6,2,2026-11-02,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-02892,blr-6,2,2026-11-03,closed,Remove from the territory,Simulated demo history,1
+blr-09376,blr-6,2,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07234,blr-6,2,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08457,blr-6,2,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-00681,blr-6,2,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-02736,blr-6,2,2026-11-03,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-03420,blr-6,2,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00361,blr-6,2,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05649,blr-6,2,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00383,blr-6,2,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01569,blr-6,2,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03625,blr-6,2,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04067,blr-6,2,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07521,blr-6,2,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-12168,blr-6,2,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03631,blr-6,2,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05638,blr-6,2,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00932,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-03536,blr-6,2,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08286,blr-6,2,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03754,blr-6,2,2026-11-03,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-06404,blr-6,2,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01697,blr-6,2,2026-11-05,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-10352,blr-6,2,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05121,blr-6,2,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05797,blr-6,2,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07508,blr-6,2,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11207,blr-6,2,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00264,blr-6,2,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09948,blr-6,2,2026-11-02,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-01819,blr-6,2,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07485,blr-6,2,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01817,blr-6,2,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05643,blr-6,2,2026-11-10,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-08275,blr-6,2,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00643,blr-6,2,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09376,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03420,blr-6,2,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00361,blr-6,2,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05649,blr-6,2,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00383,blr-6,2,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-03625,blr-6,2,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06432,blr-6,2,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02012,blr-6,2,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07098,blr-6,2,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-07209,blr-6,2,2026-11-12,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-11707,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06825,blr-6,2,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06815,blr-6,2,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12441,blr-6,2,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-09559,blr-6,2,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00632,blr-6,2,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06498,blr-6,2,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07771,blr-6,2,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00264,blr-6,2,2026-11-11,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-08899,blr-6,2,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05637,blr-6,2,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03042,blr-6,2,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01819,blr-6,2,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-09079,blr-6,2,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00360,blr-6,2,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04067,blr-6,2,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10486,blr-6,2,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06161,blr-6,2,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12111,blr-6,2,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-10472,blr-6,2,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00503,blr-6,2,2026-11-13,won,Hand over to onboarding,Simulated demo history,1
+blr-02680,blr-6,2,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09656,blr-6,2,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-12128,blr-6,2,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-01817,blr-6,2,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08275,blr-6,2,2026-11-17,closed,Remove from the territory,Simulated demo history,1
+blr-00643,blr-6,2,2026-11-18,closed,Remove from the territory,Simulated demo history,1
+blr-09376,blr-6,2,2026-11-19,won,Hand over to onboarding,Simulated demo history,1
+blr-05649,blr-6,2,2026-11-20,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06432,blr-6,2,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11707,blr-6,2,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06825,blr-6,2,2026-11-18,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-06815,blr-6,2,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00632,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09656,blr-6,2,2026-11-16,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-00383,blr-6,2,2026-11-17,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-07189,blr-6,2,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04577,blr-6,2,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-07771,blr-6,2,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11352,blr-6,2,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-12111,blr-6,2,2026-11-17,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-05680,blr-6,2,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-03415,blr-6,2,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-03536,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04394,blr-6,2,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10964,blr-6,2,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08362,blr-6,2,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07521,blr-6,2,2026-11-19,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03255,blr-6,2,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09540,blr-6,2,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06404,blr-6,2,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11059,blr-6,2,2026-11-18,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-11258,blr-6,2,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11865,blr-6,2,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01424,blr-6,2,2026-11-16,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07209,blr-6,2,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07326,blr-6,2,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11763,blr-6,2,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07034,blr-6,2,2026-11-20,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07314,blr-6,2,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-11262,blr-6,2,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06733,blr-6,2,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01817,blr-6,2,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05649,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06432,blr-6,2,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07771,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-11352,blr-6,2,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-05680,blr-6,2,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-03415,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04394,blr-6,2,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-10964,blr-6,2,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08362,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03642,blr-6,2,2026-11-23,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00040,blr-6,2,2026-11-24,closed,Remove from the territory,Simulated demo history,1
+blr-05638,blr-6,2,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05016,blr-6,2,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06404,blr-6,2,2026-11-27,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-02705,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09340,blr-6,2,2026-11-24,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02239,blr-6,2,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10733,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02075,blr-6,2,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00170,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05121,blr-6,2,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07485,blr-6,2,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02860,blr-6,2,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07326,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07098,blr-6,2,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07056,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08199,blr-6,2,2026-11-25,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-05641,blr-6,2,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-02203,blr-6,2,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00019,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10944,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-12114,blr-6,2,2026-11-25,won,Hand over to onboarding,Simulated demo history,1
+blr-04151,blr-6,2,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-01547,blr-6,2,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02170,blr-6,2,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-08286,blr-6,2,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00264,blr-6,2,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-03185,blr-6,3,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00082,blr-6,3,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00771,blr-6,3,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04931,blr-6,3,2026-11-05,closed,Remove from the territory,Simulated demo history,1
+blr-10933,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02287,blr-6,3,2026-11-02,closed,Remove from the territory,Simulated demo history,1
+blr-09914,blr-6,3,2026-11-03,closed,Remove from the territory,Simulated demo history,1
+blr-12373,blr-6,3,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00687,blr-6,3,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06464,blr-6,3,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06043,blr-6,3,2026-11-02,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-11558,blr-6,3,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06817,blr-6,3,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04534,blr-6,3,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05639,blr-6,3,2026-11-06,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00905,blr-6,3,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06722,blr-6,3,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-12388,blr-6,3,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08284,blr-6,3,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07867,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05981,blr-6,3,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01428,blr-6,3,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03637,blr-6,3,2026-11-04,won,Hand over to onboarding,Simulated demo history,1
+blr-08839,blr-6,3,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00679,blr-6,3,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-04712,blr-6,3,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06070,blr-6,3,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05001,blr-6,3,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-11995,blr-6,3,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07233,blr-6,3,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05795,blr-6,3,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01461,blr-6,3,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03223,blr-6,3,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06041,blr-6,3,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06069,blr-6,3,2026-11-06,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-01076,blr-6,3,2026-11-02,closed,Remove from the territory,Simulated demo history,1
+blr-00207,blr-6,3,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-09951,blr-6,3,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-03185,blr-6,3,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00771,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-12373,blr-6,3,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00687,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06043,blr-6,3,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11558,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06817,blr-6,3,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04534,blr-6,3,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01428,blr-6,3,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-08839,blr-6,3,2026-11-13,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07432,blr-6,3,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11290,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06845,blr-6,3,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-11717,blr-6,3,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05980,blr-6,3,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05657,blr-6,3,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-00905,blr-6,3,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07433,blr-6,3,2026-11-11,won,Hand over to onboarding,Simulated demo history,1
+blr-07867,blr-6,3,2026-11-12,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-12315,blr-6,3,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05152,blr-6,3,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-09289,blr-6,3,2026-11-10,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05795,blr-6,3,2026-11-11,closed,Remove from the territory,Simulated demo history,1
+blr-04430,blr-6,3,2026-11-12,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-04278,blr-6,3,2026-11-13,won,Hand over to onboarding,Simulated demo history,1
+blr-04258,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06919,blr-6,3,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00239,blr-6,3,2026-11-11,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-01113,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08401,blr-6,3,2026-11-13,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11468,blr-6,3,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08187,blr-6,3,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-03214,blr-6,3,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10035,blr-6,3,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06041,blr-6,3,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02506,blr-6,3,2026-11-09,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-07046,blr-6,3,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05628,blr-6,3,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03185,blr-6,3,2026-11-16,closed,Remove from the territory,Simulated demo history,1
+blr-00771,blr-6,3,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-12373,blr-6,3,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06043,blr-6,3,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11558,blr-6,3,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-04534,blr-6,3,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01428,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11290,blr-6,3,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05980,blr-6,3,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00905,blr-6,3,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09289,blr-6,3,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
+blr-06508,blr-6,3,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05628,blr-6,3,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06462,blr-6,3,2026-11-19,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07867,blr-6,3,2026-11-20,won,Hand over to onboarding,Simulated demo history,1
+blr-10914,blr-6,3,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11741,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02366,blr-6,3,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05039,blr-6,3,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00956,blr-6,3,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06722,blr-6,3,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05400,blr-6,3,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05639,blr-6,3,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03223,blr-6,3,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04429,blr-6,3,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06311,blr-6,3,2026-11-16,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05658,blr-6,3,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07093,blr-6,3,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04278,blr-6,3,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-02856,blr-6,3,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-08681,blr-6,3,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07529,blr-6,3,2026-11-17,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11995,blr-6,3,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01113,blr-6,3,2026-11-19,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-10995,blr-6,3,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01076,blr-6,3,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02893,blr-6,3,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05657,blr-6,3,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11290,blr-6,3,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00905,blr-6,3,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-05628,blr-6,3,2026-11-25,won,Hand over to onboarding,Simulated demo history,1
+blr-10914,blr-6,3,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05639,blr-6,3,2026-11-27,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-03223,blr-6,3,2026-11-23,closed,Remove from the territory,Simulated demo history,1
+blr-05658,blr-6,3,2026-11-24,closed,Remove from the territory,Simulated demo history,1
+blr-04278,blr-6,3,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08681,blr-6,3,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07529,blr-6,3,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11394,blr-6,3,2026-11-23,closed,Remove from the territory,Simulated demo history,1
+blr-12238,blr-6,3,2026-11-24,closed,Remove from the territory,Simulated demo history,1
+blr-10824,blr-6,3,2026-11-25,closed,Remove from the territory,Simulated demo history,1
+blr-08401,blr-6,3,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-03508,blr-6,3,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00576,blr-6,3,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10481,blr-6,3,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09318,blr-6,3,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-11754,blr-6,3,2026-11-26,closed,Remove from the territory,Simulated demo history,1
+blr-06465,blr-6,3,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06462,blr-6,3,2026-11-23,won,Hand over to onboarding,Simulated demo history,1
+blr-05980,blr-6,3,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-01110,blr-6,3,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01076,blr-6,3,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06851,blr-6,3,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07966,blr-6,3,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06010,blr-6,3,2026-11-24,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-02893,blr-6,3,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-11144,blr-6,3,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07513,blr-6,3,2026-11-27,won,Hand over to onboarding,Simulated demo history,1
+blr-08771,blr-6,3,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-02144,blr-6,3,2026-11-24,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00239,blr-6,3,2026-11-25,closed,Remove from the territory,Simulated demo history,1
+blr-09289,blr-6,3,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-04429,blr-6,3,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-12389,blr-6,3,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07046,blr-6,3,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09082,blr-6,3,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03636,blr-6,4,2026-11-02,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-05040,blr-6,4,2026-11-03,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10036,blr-6,4,2026-11-04,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05137,blr-6,4,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04179,blr-6,4,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03585,blr-6,4,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08761,blr-6,4,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08870,blr-6,4,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-03187,blr-6,4,2026-11-05,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10749,blr-6,4,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09739,blr-6,4,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03085,blr-6,4,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10767,blr-6,4,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-08609,blr-6,4,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10991,blr-6,4,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11443,blr-6,4,2026-11-02,closed,Remove from the territory,Simulated demo history,1
+blr-09539,blr-6,4,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11606,blr-6,4,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07038,blr-6,4,2026-11-05,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-09148,blr-6,4,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-04634,blr-6,4,2026-11-02,closed,Remove from the territory,Simulated demo history,1
+blr-06067,blr-6,4,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07911,blr-6,4,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09981,blr-6,4,2026-11-05,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11084,blr-6,4,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00286,blr-6,4,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06856,blr-6,4,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-01421,blr-6,4,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09977,blr-6,4,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07235,blr-6,4,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-12037,blr-6,4,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00907,blr-6,4,2026-11-03,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-09563,blr-6,4,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06829,blr-6,4,2026-11-05,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04546,blr-6,4,2026-11-06,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05834,blr-6,4,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05793,blr-6,4,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01108,blr-6,4,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03636,blr-6,4,2026-11-09,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-05040,blr-6,4,2026-11-10,closed,Remove from the territory,Simulated demo history,1
+blr-05137,blr-6,4,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04179,blr-6,4,2026-11-12,closed,Remove from the territory,Simulated demo history,1
+blr-08761,blr-6,4,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-03187,blr-6,4,2026-11-09,closed,Remove from the territory,Simulated demo history,1
+blr-09739,blr-6,4,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03085,blr-6,4,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10767,blr-6,4,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08609,blr-6,4,2026-11-13,won,Hand over to onboarding,Simulated demo history,1
+blr-09878,blr-6,4,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10602,blr-6,4,2026-11-10,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-01588,blr-6,4,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-11443,blr-6,4,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04440,blr-6,4,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08610,blr-6,4,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07193,blr-6,4,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07708,blr-6,4,2026-11-11,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01238,blr-6,4,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00959,blr-6,4,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-09685,blr-6,4,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05263,blr-6,4,2026-11-10,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-03993,blr-6,4,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-12297,blr-6,4,2026-11-12,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01050,blr-6,4,2026-11-13,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00017,blr-6,4,2026-11-09,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07420,blr-6,4,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09159,blr-6,4,2026-11-11,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05160,blr-6,4,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10846,blr-6,4,2026-11-13,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-05035,blr-6,4,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00939,blr-6,4,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04978,blr-6,4,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10480,blr-6,4,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-08602,blr-6,4,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11923,blr-6,4,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08759,blr-6,4,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-05261,blr-6,4,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03085,blr-6,4,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09878,blr-6,4,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01588,blr-6,4,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-11443,blr-6,4,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07708,blr-6,4,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01238,blr-6,4,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03993,blr-6,4,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
+blr-12297,blr-6,4,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00017,blr-6,4,2026-11-19,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07420,blr-6,4,2026-11-20,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-09148,blr-6,4,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
+blr-10991,blr-6,4,2026-11-17,closed,Remove from the territory,Simulated demo history,1
+blr-00957,blr-6,4,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06917,blr-6,4,2026-11-19,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-02558,blr-6,4,2026-11-20,closed,Remove from the territory,Simulated demo history,1
+blr-09880,blr-6,4,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03585,blr-6,4,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-04440,blr-6,4,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-02288,blr-6,4,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05642,blr-6,4,2026-11-20,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-04076,blr-6,4,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
+blr-00907,blr-6,4,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06511,blr-6,4,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07512,blr-6,4,2026-11-19,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-11440,blr-6,4,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04428,blr-6,4,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03187,blr-6,4,2026-11-17,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08760,blr-6,4,2026-11-18,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-08188,blr-6,4,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06313,blr-6,4,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04253,blr-6,4,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09958,blr-6,4,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-12152,blr-6,4,2026-11-18,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00931,blr-6,4,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-12450,blr-6,4,2026-11-20,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-03606,blr-6,4,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08761,blr-6,4,2026-11-17,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08366,blr-6,4,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01588,blr-6,4,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01238,blr-6,4,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00017,blr-6,4,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03585,blr-6,4,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00907,blr-6,4,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06511,blr-6,4,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11440,blr-6,4,2026-11-24,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03187,blr-6,4,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04253,blr-6,4,2026-11-26,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12152,blr-6,4,2026-11-27,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02236,blr-6,4,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05620,blr-6,4,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04636,blr-6,4,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07710,blr-6,4,2026-11-26,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-11740,blr-6,4,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08609,blr-6,4,2026-11-23,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06829,blr-6,4,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12037,blr-6,4,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03348,blr-6,4,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00957,blr-6,4,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-12405,blr-6,4,2026-11-23,won,Hand over to onboarding,Simulated demo history,1
+blr-11002,blr-6,4,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-09977,blr-6,4,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07235,blr-6,4,2026-11-26,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06188,blr-6,4,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06671,blr-6,4,2026-11-23,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-11599,blr-6,4,2026-11-24,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07193,blr-6,4,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-11984,blr-6,4,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-04546,blr-6,4,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03566,blr-6,4,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-10036,blr-6,4,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08366,blr-6,4,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-10763,blr-6,4,2026-11-26,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-03213,blr-6,4,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00678,blr-6,4,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10602,blr-6,4,2026-11-24,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-09668,blr-6,4,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-03244,blr-6,5,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-00906,blr-6,5,2026-11-03,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08283,blr-6,5,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-03971,blr-6,5,2026-11-05,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02025,blr-6,5,2026-11-06,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08276,blr-6,5,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08604,blr-6,5,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-08766,blr-6,5,2026-11-04,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06793,blr-6,5,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04662,blr-6,5,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01499,blr-6,5,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00501,blr-6,5,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-03215,blr-6,5,2026-11-04,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-03805,blr-6,5,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07361,blr-6,5,2026-11-06,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11475,blr-6,5,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09849,blr-6,5,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-09566,blr-6,5,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09983,blr-6,5,2026-11-05,won,Hand over to onboarding,Simulated demo history,1
+blr-08971,blr-6,5,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07935,blr-6,5,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11212,blr-6,5,2026-11-03,closed,Remove from the territory,Simulated demo history,1
+blr-11609,blr-6,5,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02169,blr-6,5,2026-11-05,closed,Remove from the territory,Simulated demo history,1
+blr-08314,blr-6,5,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09949,blr-6,5,2026-11-02,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-08703,blr-6,5,2026-11-03,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11441,blr-6,5,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04254,blr-6,5,2026-11-05,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01425,blr-6,5,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07322,blr-6,5,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-06306,blr-6,5,2026-11-03,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07276,blr-6,5,2026-11-04,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-07492,blr-6,5,2026-11-05,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-06416,blr-6,5,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08242,blr-6,5,2026-11-02,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-04412,blr-6,5,2026-11-03,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06713,blr-6,5,2026-11-04,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03244,blr-6,5,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00906,blr-6,5,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03971,blr-6,5,2026-11-11,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-02025,blr-6,5,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08276,blr-6,5,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04662,blr-6,5,2026-11-09,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01499,blr-6,5,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07361,blr-6,5,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-11475,blr-6,5,2026-11-12,won,Hand over to onboarding,Simulated demo history,1
+blr-08971,blr-6,5,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00803,blr-6,5,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-01208,blr-6,5,2026-11-10,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06416,blr-6,5,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-06724,blr-6,5,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01425,blr-6,5,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09316,blr-6,5,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-08326,blr-6,5,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07367,blr-6,5,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04300,blr-6,5,2026-11-12,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04464,blr-6,5,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09378,blr-6,5,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-05075,blr-6,5,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-09008,blr-6,5,2026-11-11,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06403,blr-6,5,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01766,blr-6,5,2026-11-13,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06628,blr-6,5,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07276,blr-6,5,2026-11-10,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01109,blr-6,5,2026-11-11,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06783,blr-6,5,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03818,blr-6,5,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-11212,blr-6,5,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02454,blr-6,5,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01551,blr-6,5,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-12413,blr-6,5,2026-11-12,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06636,blr-6,5,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-00366,blr-6,5,2026-11-09,won,Hand over to onboarding,Simulated demo history,1
+blr-02970,blr-6,5,2026-11-10,closed,Remove from the territory,Simulated demo history,1
+blr-00935,blr-6,5,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03244,blr-6,5,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-04662,blr-6,5,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01499,blr-6,5,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07361,blr-6,5,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-08971,blr-6,5,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01208,blr-6,5,2026-11-16,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06724,blr-6,5,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01425,blr-6,5,2026-11-18,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07367,blr-6,5,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-04300,blr-6,5,2026-11-20,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05796,blr-6,5,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09564,blr-6,5,2026-11-17,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04421,blr-6,5,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05975,blr-6,5,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00906,blr-6,5,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-02055,blr-6,5,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11578,blr-6,5,2026-11-17,closed,Remove from the territory,Simulated demo history,1
+blr-06673,blr-6,5,2026-11-18,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10945,blr-6,5,2026-11-19,won,Hand over to onboarding,Simulated demo history,1
+blr-04990,blr-6,5,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00926,blr-6,5,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10732,blr-6,5,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-08720,blr-6,5,2026-11-18,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07261,blr-6,5,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-08703,blr-6,5,2026-11-20,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01858,blr-6,5,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11476,blr-6,5,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02013,blr-6,5,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-10050,blr-6,5,2026-11-19,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-11479,blr-6,5,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07828,blr-6,5,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03186,blr-6,5,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05879,blr-6,5,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04432,blr-6,5,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-07935,blr-6,5,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08242,blr-6,5,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03971,blr-6,5,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06189,blr-6,5,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01499,blr-6,5,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07361,blr-6,5,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-08971,blr-6,5,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01208,blr-6,5,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01425,blr-6,5,2026-11-27,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05796,blr-6,5,2026-11-23,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00906,blr-6,5,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04990,blr-6,5,2026-11-25,closed,Remove from the territory,Simulated demo history,1
+blr-10732,blr-6,5,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-07261,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04464,blr-6,5,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-08166,blr-6,5,2026-11-24,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03084,blr-6,5,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06059,blr-6,5,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09949,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11609,blr-6,5,2026-11-23,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-01814,blr-6,5,2026-11-24,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-06306,blr-6,5,2026-11-25,won,Hand over to onboarding,Simulated demo history,1
+blr-04284,blr-6,5,2026-11-26,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07179,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12437,blr-6,5,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09316,blr-6,5,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02055,blr-6,5,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08326,blr-6,5,2026-11-26,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-07692,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04655,blr-6,5,2026-11-23,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09868,blr-6,5,2026-11-24,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-04421,blr-6,5,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01551,blr-6,5,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08242,blr-6,5,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01109,blr-6,5,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06940,blr-6,5,2026-11-24,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04276,blr-6,5,2026-11-25,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-06713,blr-6,5,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01182,blr-6,5,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09077,blr-6,5,2026-11-23,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01619,blr-6,5,2026-11-24,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-09625,blr-6,5,2026-11-25,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09549,blr-6,6,2026-11-02,closed,Remove from the territory,Simulated demo history,1
+blr-05168,blr-6,6,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10601,blr-6,6,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-08125,blr-6,6,2026-11-05,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-06663,blr-6,6,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01477,blr-6,6,2026-11-02,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03087,blr-6,6,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06190,blr-6,6,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06662,blr-6,6,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01431,blr-6,6,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08755,blr-6,6,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01503,blr-6,6,2026-11-03,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11216,blr-6,6,2026-11-04,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05166,blr-6,6,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-10743,blr-6,6,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-01119,blr-6,6,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01077,blr-6,6,2026-11-03,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-11600,blr-6,6,2026-11-04,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08288,blr-6,6,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03330,blr-6,6,2026-11-06,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04267,blr-6,6,2026-11-02,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-10074,blr-6,6,2026-11-03,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-07262,blr-6,6,2026-11-04,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05627,blr-6,6,2026-11-05,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07192,blr-6,6,2026-11-06,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10998,blr-6,6,2026-11-02,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-03020,blr-6,6,2026-11-03,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-03291,blr-6,6,2026-11-04,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10799,blr-6,6,2026-11-05,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06830,blr-6,6,2026-11-06,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09876,blr-6,6,2026-11-02,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-08956,blr-6,6,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-09369,blr-6,6,2026-11-04,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06467,blr-6,6,2026-11-05,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-05265,blr-6,6,2026-11-06,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11329,blr-6,6,2026-11-02,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-00209,blr-6,6,2026-11-03,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-03329,blr-6,6,2026-11-04,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-05168,blr-6,6,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10601,blr-6,6,2026-11-10,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06663,blr-6,6,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03087,blr-6,6,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06662,blr-6,6,2026-11-13,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-01431,blr-6,6,2026-11-09,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05166,blr-6,6,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01119,blr-6,6,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-03330,blr-6,6,2026-11-12,closed,Remove from the territory,Simulated demo history,1
+blr-10074,blr-6,6,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03329,blr-6,6,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-05974,blr-6,6,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-03071,blr-6,6,2026-11-11,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-05651,blr-6,6,2026-11-12,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-11705,blr-6,6,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00933,blr-6,6,2026-11-09,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04950,blr-6,6,2026-11-10,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01179,blr-6,6,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-02548,blr-6,6,2026-11-12,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04489,blr-6,6,2026-11-13,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05345,blr-6,6,2026-11-09,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01077,blr-6,6,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06186,blr-6,6,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-05045,blr-6,6,2026-11-12,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06435,blr-6,6,2026-11-13,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09546,blr-6,6,2026-11-09,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-02032,blr-6,6,2026-11-10,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-04661,blr-6,6,2026-11-11,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-07260,blr-6,6,2026-11-12,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-04141,blr-6,6,2026-11-13,closed,Remove from the territory,Simulated demo history,1
+blr-06193,blr-6,6,2026-11-09,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-08897,blr-6,6,2026-11-10,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09055,blr-6,6,2026-11-11,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-04173,blr-6,6,2026-11-12,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-10075,blr-6,6,2026-11-13,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-06006,blr-6,6,2026-11-09,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-00247,blr-6,6,2026-11-10,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05049,blr-6,6,2026-11-11,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-10601,blr-6,6,2026-11-16,closed,Remove from the territory,Simulated demo history,1
+blr-06663,blr-6,6,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10074,blr-6,6,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11705,blr-6,6,2026-11-19,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-00933,blr-6,6,2026-11-20,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-04950,blr-6,6,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-04489,blr-6,6,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05345,blr-6,6,2026-11-18,won,Hand over to onboarding,Simulated demo history,1
+blr-06186,blr-6,6,2026-11-19,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06435,blr-6,6,2026-11-20,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-02141,blr-6,6,2026-11-16,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04173,blr-6,6,2026-11-17,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-07194,blr-6,6,2026-11-18,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10406,blr-6,6,2026-11-19,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-11085,blr-6,6,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-11145,blr-6,6,2026-11-16,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06662,blr-6,6,2026-11-17,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-01826,blr-6,6,2026-11-18,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09369,blr-6,6,2026-11-19,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00247,blr-6,6,2026-11-20,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-05037,blr-6,6,2026-11-16,won,Hand over to onboarding,Simulated demo history,1
+blr-08900,blr-6,6,2026-11-17,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-12449,blr-6,6,2026-11-18,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-09666,blr-6,6,2026-11-19,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07192,blr-6,6,2026-11-20,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-11532,blr-6,6,2026-11-16,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-11216,blr-6,6,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-00368,blr-6,6,2026-11-18,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-01112,blr-6,6,2026-11-19,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-04462,blr-6,6,2026-11-20,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-09546,blr-6,6,2026-11-16,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01690,blr-6,6,2026-11-17,won,Hand over to onboarding,Simulated demo history,1
+blr-07434,blr-6,6,2026-11-18,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-06006,blr-6,6,2026-11-19,closed,Remove from the territory,Simulated demo history,1
+blr-04584,blr-6,6,2026-11-20,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-09055,blr-6,6,2026-11-16,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-05045,blr-6,6,2026-11-17,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-10363,blr-6,6,2026-11-18,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10074,blr-6,6,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-11705,blr-6,6,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-00933,blr-6,6,2026-11-25,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-06186,blr-6,6,2026-11-26,won,Hand over to onboarding,Simulated demo history,1
+blr-11085,blr-6,6,2026-11-27,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01826,blr-6,6,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-09369,blr-6,6,2026-11-24,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00247,blr-6,6,2026-11-25,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-08900,blr-6,6,2026-11-26,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-07192,blr-6,6,2026-11-27,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-06006,blr-6,6,2026-11-23,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07400,blr-6,6,2026-11-24,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02533,blr-6,6,2026-11-25,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-06435,blr-6,6,2026-11-26,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1
+blr-12407,blr-6,6,2026-11-27,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-02750,blr-6,6,2026-11-23,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-09549,blr-6,6,2026-11-24,met_owner,Come back with the billing-only plan,Simulated demo history,1
+blr-07099,blr-6,6,2026-11-25,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-01119,blr-6,6,2026-11-26,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10764,blr-6,6,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-09055,blr-6,6,2026-11-23,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-06467,blr-6,6,2026-11-24,revisit,Owner was out: come back after 3 pm,Simulated demo history,1
+blr-00575,blr-6,6,2026-11-25,closed,Remove from the territory,Simulated demo history,1
+blr-10601,blr-6,6,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-01112,blr-6,6,2026-11-27,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10406,blr-6,6,2026-11-23,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-10075,blr-6,6,2026-11-24,demo_booked,Bring the inventory module to the demo,Simulated demo history,1
+blr-10334,blr-6,6,2026-11-25,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-03811,blr-6,6,2026-11-26,revisit,Manager asked to return on a weekday afternoon,Simulated demo history,1
+blr-07773,blr-6,6,2026-11-27,demo_booked,Demo on a tablet at the counter,Simulated demo history,1
+blr-02057,blr-6,6,2026-11-23,trial_started,Check the trial set-up in 3 days,Simulated demo history,1
+blr-04661,blr-6,6,2026-11-24,won,Hand over to onboarding,Simulated demo history,1
+blr-10799,blr-6,6,2026-11-25,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-00924,blr-6,6,2026-11-26,trial_started,Train the cashier on KOT printing,Simulated demo history,1
+blr-11329,blr-6,6,2026-11-27,met_owner,Share a 2-minute demo video,Simulated demo history,1
+blr-03329,blr-6,6,2026-11-23,won,Hand over to onboarding,Simulated demo history,1
+blr-06830,blr-6,6,2026-11-24,not_interested,Re-check in 6 months,Simulated demo history,1
+blr-04483,blr-6,6,2026-11-25,met_owner,Send the price sheet on WhatsApp,Simulated demo history,1

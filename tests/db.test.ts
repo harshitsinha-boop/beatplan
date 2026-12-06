@@ -18,9 +18,16 @@ describe('db (pglite in memory, auto-migrated)', () => {
   });
   it('bulk loads data/processed CSVs', async () => {
     const counts = await loadProcessed();
-    expect(counts.accounts).toBeGreaterThan(100);
-    const [r] = await query<{ n: string }>('SELECT count(*) n FROM accounts WHERE risk_score BETWEEN 0 AND 100');
-    expect(Number(r.n)).toBe(counts.accounts);
+    expect(counts.accounts).toBeGreaterThan(10000);
+    expect(counts.icp_scores).toBe(counts.accounts + counts.market_accounts);
+    const [r] = await query<{ n: string }>(`SELECT count(*) n FROM icp_scores WHERE icp_score BETWEEN 0 AND 100 AND tier IN ('A', 'B', 'C')`);
+    expect(Number(r.n)).toBe(counts.icp_scores);
+    const [p] = await query<{ n: string }>(`SELECT count(*) n FROM beat_plans WHERE plan_id = 'blr-6'`);
+    expect(Number(p.n)).toBeGreaterThan(0);
+  });
+  it('stores no phone numbers (no phone-like column anywhere)', async () => {
+    const cols = await query<{ column_name: string }>(`SELECT column_name FROM information_schema.columns WHERE table_schema = 'public' AND column_name ILIKE '%phone%'`);
+    expect(cols).toEqual([]);
   });
   it('parses CSV quirks', () => {
     expect(parseCsv('a,b\n"x,1","he said ""hi"""\r\n')).toEqual([['a', 'b'], ['x,1', 'he said "hi"']]);

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import '@coreui/coreui/dist/css/coreui.min.css';
+import 'leaflet/dist/leaflet.css';
 import './globals.css';
 import { APP } from '@/app.config';
 import { AppShell } from '@/components/AppShell';

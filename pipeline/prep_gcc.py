@@ -103,7 +103,12 @@ def riyadh() -> tuple[pd.DataFrame, dict]:
     df["tech_ready"] = (parts["digital"] >= 70).astype(int)
     df = score_frame(df, parts, "ruh")
     df["id"] = [f"ruh-{i + 1:05d}" for i in range(len(df))]
-    return df, dict(rows_in=n_in, rows_unique=len(df))
+    # A web link or a bare coordinate pair is not a name a rep can look for: drop those rows. Done after numbering
+    # (and scoring) so every other venue keeps its id and score. All such rows are C-tier, so no plan changes.
+    junk = df["name"].str.contains(r"^(?:https?://|www\.)|^-?\d{1,3}\.\d+\s*,\s*-?\d{1,3}\.\d+$", case=False, regex=True)
+    unique = len(df)
+    df = df.loc[~junk].reset_index(drop=True)
+    return df, dict(rows_in=n_in, rows_unique=unique, dropped_bad_name=int(junk.sum()))
 
 
 def uae() -> tuple[pd.DataFrame, dict]:

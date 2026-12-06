@@ -1,0 +1,24 @@
+{
+  "task": "territory_review",
+  "_note": "Saved example answer for the offline demo (AI_MODE=mock), keyed by plan|month|visits. Any other month gets the rules-based review. Regenerate from live Gemini with `npm run ai:record`.",
+  "responses": {
+    "default": {
+      "headline": "November: 598 of 2,883 A-tier restaurants visited (21%); Reps 3 and 4 are furthest behind. Simulated demo history.",
+      "findings": ["The team logged 912 visits (152 per rep) and reached 21% of its A-tier list. These visits are a simulated demo history, not field data.", "Penetration ranges from 19% (Reps 3 and 4) to 23% (Rep 5). The gap is territory size, not effort: Rep 4 holds 534 A-tier restaurants and Rep 3 holds 517, against 440 for Rep 5.", "Outcomes: 237 owner meetings, 192 demos booked and 66 trials started; 185 visits found the owner away, so visit timing matters.", "33 restaurants signed; Rep 3 has the most wins (8) despite the lowest penetration."],
+      "rebalancing": [
+        { "action": "Move Koramangala 4th Block from Rep 4 to Rep 5", "why": "Rep 4 has 431 A-tier restaurants left to visit against Rep 5's 339; Koramangala 4th Block holds 46 A-tier and is 0.7 km from Rep 5's territory." },
+        { "action": "Move Jeevan Bhima Nagar from Rep 3 to Rep 6", "why": "Rep 3 has 419 A-tier restaurants left against Rep 6's 362; Jeevan Bhima Nagar holds 25 A-tier and is 2.2 km from Rep 6's nearest locality." }
+      ],
+      "focus_next_month": ["Reps 3 and 4: unvisited A-tier restaurants first; keep B-tier for gaps in the route.", "Schedule revisits for the 185 owner-away visits at a different time of day.", "Turn the 192 demos into trials, and log real outcomes so December's review runs on field data."]
+    },
+    "blr-6|2026-11|912": {
+      "headline": "November: 598 of 2,883 A-tier restaurants visited (21%); Reps 3 and 4 are furthest behind. Simulated demo history.",
+      "findings": ["The team logged 912 visits (152 per rep) and reached 21% of its A-tier list. These visits are a simulated demo history, not field data.", "Penetration ranges from 19% (Reps 3 and 4) to 23% (Rep 5). The gap is territory size, not effort: Rep 4 holds 534 A-tier restaurants and Rep 3 holds 517, against 440 for Rep 5.", "Outcomes: 237 owner meetings, 192 demos booked and 66 trials started; 185 visits found the owner away, so visit timing matters.", "33 restaurants signed; Rep 3 has the most wins (8) despite the lowest penetration."],
+      "rebalancing": [
+        { "action": "Move Koramangala 4th Block from Rep 4 to Rep 5", "why": "Rep 4 has 431 A-tier restaurants left to visit against Rep 5's 339; Koramangala 4th Block holds 46 A-tier and is 0.7 km from Rep 5's territory." },
+        { "action": "Move Jeevan Bhima Nagar from Rep 3 to Rep 6", "why": "Rep 3 has 419 A-tier restaurants left against Rep 6's 362; Jeevan Bhima Nagar holds 25 A-tier and is 2.2 km from Rep 6's nearest locality." }
+      ],
+      "focus_next_month": ["Reps 3 and 4: unvisited A-tier restaurants first; keep B-tier for gaps in the route.", "Schedule revisits for the 185 owner-away visits at a different time of day.", "Turn the 192 demos into trials, and log real outcomes so December's review runs on field data."]
+    }
+  }
+}

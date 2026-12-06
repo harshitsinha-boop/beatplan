@@ -24,6 +24,8 @@ export interface AiOptions {
   grounding?: boolean;
   system?: string;
   temperature?: number;
+  /** Skip the llm_cache read (live only), e.g. when re-recording fixtures. The answer is still cached. */
+  noCache?: boolean;
 }
 
 export interface AiMeta {
@@ -231,7 +233,7 @@ async function generateJSONInner<S extends z.ZodType>(
   const jsonSchema = z.toJSONSchema(schema) as Record<string, unknown>;
   delete jsonSchema.$schema;
   const key = cacheKey(model, prompt, JSON.stringify(jsonSchema));
-  const hit = await cacheGet(key);
+  const hit = opts.noCache ? null : await cacheGet(key);
   if (hit) {
     await logEvent('ai_cache_hit', { task: opts.task });
     return { data: schema.parse(JSON.parse(hit)), meta: { mode: 'cache', model, latencyMs: Date.now() - t0 } };

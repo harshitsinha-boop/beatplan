@@ -29,15 +29,33 @@ COLS = ["address", "name", "online_order", "book_table", "rate", "votes", "locat
 
 
 def fix_text(s):
-    """Undo the UTF-8-read-as-Latin-1 mojibake that appears in a few Zomato names (e.g. 'CafÃ©')."""
+    """Undo the UTF-8-read-as-Latin-1 mojibake in some Zomato names and addresses.
+
+    The same restaurant can appear with the damage applied a different number of times on different listing
+    rows ('CafÃ©', 'CafÃÂ©', ...), which would also hide duplicates from the (name, address) de-dup, so we undo it
+    repeatedly until the text stops changing, then map stray Windows-1252 punctuation (e.g. \x92) to real characters.
+    """
     if not isinstance(s, str):
         return s
-    if "Ã" in s or "Â" in s:
+    for _ in range(40):
+        if "Ã" not in s and "Â" not in s:
+            break
         try:
-            return s.encode("latin-1").decode("utf-8")
+            t = s.encode("latin-1").decode("utf-8")
         except (UnicodeEncodeError, UnicodeDecodeError):
-            return s
-    return s
+            break
+        if t == s:
+            break
+        s = t
+
+    def c1(ch):
+        if "\x80" <= ch <= "\x9f":
+            try:
+                return bytes([ord(ch)]).decode("cp1252")
+            except UnicodeDecodeError:
+                return ""
+        return ch
+    return "".join(c1(ch) for ch in s)
 
 
 def norm_name(s: str) -> str:

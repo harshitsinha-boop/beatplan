@@ -1,0 +1,150 @@
+{
+  "task": "pitch_coach",
+  "_note": "Saved example answers for the offline demo (AI_MODE=mock), one per featured account. Regenerate from live Gemini with `npm run ai:record`. Every entry must pass the facts-only check in lib/tasks.ts (npm run eval).",
+  "responses": {
+    "default": {
+      "why": ["Delivery brand with 4 outlets in Bangalore: one POS with shared stock and menus across kitchens is the main hook", "Already takes online orders on Zomato, and its profile scores 92% on tech-readiness: the team is used to order apps", "Busy: 1,135 Zomato votes, in the top 3% of Bangalore restaurants"],
+      "pains": ["Orders from several delivery apps landing on separate tablets and re-keyed by hand at peak hours", "Keeping biryani and kebab stock, menus and out-of-stock items in sync across 4 kitchens"],
+      "opener": "Hi, I help delivery brands like Potful take orders from every app on one screen and track stock across all their kitchens. Who looks after operations for your 4 outlets?",
+      "questions": ["How many delivery apps does this kitchen take orders from, and how do they reach the cooks?", "When an item runs out, how do you switch it off on every app at once?", "How do you compare food cost and wastage between your 4 kitchens?"],
+      "objection": { "objection": "The delivery apps already give us dashboards, we don't need another system.", "answer": "They do, but each app shows only its own orders. We pull all of them into one screen and tie them to stock, so you see the whole kitchen, and all 4 outlets, in one report." },
+      "channel": "call",
+      "channel_reason": "A 4-outlet delivery brand decides centrally and the kitchen has no front counter: book a short meeting with the operations head first, then visit the Domlur kitchen between lunch and dinner."
+    },
+    "blr-08609": {
+      "why": ["Delivery brand with 4 outlets in Bangalore: one POS with shared stock and menus across kitchens is the main hook", "Already takes online orders on Zomato, and its profile scores 92% on tech-readiness: the team is used to order apps", "Busy: 1,135 Zomato votes, in the top 3% of Bangalore restaurants"],
+      "pains": ["Orders from several delivery apps landing on separate tablets and re-keyed by hand at peak hours", "Keeping biryani and kebab stock, menus and out-of-stock items in sync across 4 kitchens"],
+      "opener": "Hi, I help delivery brands like Potful take orders from every app on one screen and track stock across all their kitchens. Who looks after operations for your 4 outlets?",
+      "questions": ["How many delivery apps does this kitchen take orders from, and how do they reach the cooks?", "When an item runs out, how do you switch it off on every app at once?", "How do you compare food cost and wastage between your 4 kitchens?"],
+      "objection": { "objection": "The delivery apps already give us dashboards, we don't need another system.", "answer": "They do, but each app shows only its own orders. We pull all of them into one screen and tie them to stock, so you see the whole kitchen, and all 4 outlets, in one report." },
+      "channel": "call",
+      "channel_reason": "A 4-outlet delivery brand decides centrally and the kitchen has no front counter: book a short meeting with the operations head first, then visit the Domlur kitchen between lunch and dinner."
+    },
+    "blr-12152": {
+      "why": ["10 outlets in Bangalore: shared stock, recipes and menus across outlets is a strong hook", "Already sells online through Zomato (94% tech-readiness): order-app integration is an easy first conversation", "Busy and well rated: 895 votes at 4.3/5, in the top 4% of Bangalore restaurants"],
+      "pains": ["Short shelf life: planning each day's baking against orders to cut wastage", "Running menus, prices and out-of-stock items for 10 outlets across several delivery apps"],
+      "opener": "Hi, I work with delivery bakeries on stock, wastage and orders from every app on one screen. With 10 outlets, who decides on systems for Warm Oven?",
+      "questions": ["How do you plan each day's baking against expected orders, and how much is left over?", "How do the 10 outlets share stock and recipes today?", "How do delivery-app orders reach your bakers: one screen or a tablet per app?"],
+      "objection": { "objection": "We already use a billing tool across our outlets.", "answer": "That's a good start. The usual gap is production and wastage tracking for short-shelf-life items. We can import your menu and run on one outlet first so you can compare the numbers side by side." },
+      "channel": "call",
+      "channel_reason": "With 10 outlets, decisions sit with head office: call to book a meeting with operations, then show the wastage report on a demo outlet."
+    },
+    "blr-11468": {
+      "why": ["4 outlets in Bangalore: one POS with shared stock and menus across outlets is a strong hook", "Very busy: 2,008 Zomato votes, in the top 2% of Bangalore restaurants, so peak-hour speed matters", "Takes table bookings, and its profile matches restaurants that take online orders (85%), though this listing shows no online ordering yet"],
+      "pains": ["A full dining room at peak hours: table orders and kitchen tickets going missing or wrong", "Stock and dish costing kept consistent across 4 outlets"],
+      "opener": "Hi, I help busy multi-outlet restaurants run tables, kitchen tickets and stock on one system. Could I have two minutes with the manager?",
+      "questions": ["When every table is full, how do orders get from the floor to the kitchen?", "How do your 4 outlets share menus, prices and stock today?", "Your listing doesn't show online ordering: is delivery something you have considered?"],
+      "objection": { "objection": "We are full most evenings, we don't need delivery or new software.", "answer": "That's a good problem to have. The main gain is speed when you are full: fewer wrong kitchen tickets and faster billing, plus stock across all 4 outlets. Delivery can wait until you want it." },
+      "channel": "walk-in",
+      "channel_reason": "Walk in on Tuesday after the lunch rush, meet the outlet manager, and ask who decides for all 4 outlets."
+    },
+    "blr-06506": {
+      "why": ["Extremely busy: 3,307 Zomato votes, in the top 1% of Bangalore restaurants", "4 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook", "Takes table bookings and online orders: tables, kitchen and delivery apps all have to work together"],
+      "pains": ["Turning tables fast on busy evenings while delivery orders compete for the same kitchen", "Recipe costing and stock for a premium menu (₹1,400 for two) across 4 outlets"],
+      "opener": "Hi, I work with busy multi-outlet restaurants on table service, kitchen tickets and delivery orders in one system. Could I speak with the manager for two minutes?",
+      "questions": ["On a busy evening, how do table orders and delivery orders share the kitchen?", "How do you track ingredient costs and stock across your 4 outlets?", "How long does it take to close and reconcile the day?"],
+      "objection": { "objection": "We already have a POS that works.", "answer": "Understood. The usual reason to switch is kitchen tickets, stock and delivery orders in one place, with one report for all 4 outlets. We can run alongside your current POS at one outlet for a short trial." },
+      "channel": "walk-in",
+      "channel_reason": "Walk in on Tuesday between lunch and dinner service, then ask the manager for an introduction to whoever runs operations across the 4 outlets."
+    },
+    "blr-07045": {
+      "why": ["4 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook", "Very busy: 1,774 Zomato votes, in the top 2% of Bangalore restaurants, so peak-hour speed matters", "Takes both table bookings and online orders: tables, kitchen tickets and delivery apps all need to work together"],
+      "pains": ["Peak-hour rush: getting orders from tables and delivery apps to the kitchen without lost or wrong KOTs", "Closing the day across 4 outlets: matching cash, card and delivery-app payouts"],
+      "opener": "Hi, I work with busy biryani and multi-cuisine restaurants on faster kitchen tickets and delivery orders on one screen. Could I have two minutes with the manager?",
+      "questions": ["At your busiest hour, how do table orders and delivery-app orders reach the kitchen?", "How long does it take to close and reconcile the day across your 4 outlets?", "How do you track biryani ingredients and wastage between outlets?"],
+      "objection": { "objection": "We already have a POS and our staff know it.", "answer": "Understood. Restaurants usually switch for kitchen tickets, stock and delivery orders in one place. We can run alongside your current POS at this outlet for a short trial so your team can compare." },
+      "channel": "walk-in",
+      "channel_reason": "The Indiranagar outlet is on Tuesday's beat: walk in after the lunch rush, meet the manager, and ask who decides for all 4 outlets."
+    },
+    "blr-06845": {
+      "why": ["Busy and well rated: 711 Zomato votes at 4.4/5, in the top 6% of Bangalore restaurants", "Takes table bookings: table management and kitchen tickets are daily pain points", "Already takes online orders (87% tech-readiness), so the team is used to order apps"],
+      "pains": ["Tracking fresh seafood purchases against dishes sold, and the wastage", "Keeping table service fast while delivery orders come in at the same time"],
+      "opener": "Hi, I help seafood restaurants track fresh stock and run tables, kitchen and delivery orders on one system. Could I have two minutes?",
+      "questions": ["How do you decide how much fresh fish to buy each day?", "When the restaurant is full, how do delivery orders fit into the kitchen?", "Who looks after dish costing, and how often is it updated?"],
+      "objection": { "objection": "We are happy with what we have.", "answer": "Fair enough. Many restaurants keep billing as it is and add stock and recipe costing first. We can run alongside your current setup for a short trial, with no change for your counter staff." },
+      "channel": "walk-in",
+      "channel_reason": "With 2 outlets the owner is often on site: walk in on Tuesday after the lunch rush."
+    },
+    "blr-11995": {
+      "why": ["3 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook", "Already takes online orders (93% tech-readiness): delivery-app sync is an easy first conversation", "Busy: 537 Zomato votes, in the top 8% of Bangalore restaurants, with a 4-cuisine menu that makes stock tracking complex"],
+      "pains": ["Many dishes sharing the same fresh ingredients: tracking stock and wastage across a 4-cuisine menu", "Delivery orders and table orders hitting the kitchen at the same time"],
+      "opener": "Hi, I help restaurants with broad menus keep stock, kitchen tickets and delivery orders on one screen. Could I have two minutes with the manager?",
+      "questions": ["How do you track shared ingredients across the Vietnamese, Thai and momo dishes?", "How do delivery-app orders reach the kitchen today?", "How do your 3 outlets compare food cost and wastage?"],
+      "objection": { "objection": "We already use the delivery apps' tablets, they work.", "answer": "They work for taking orders, but each app is separate. We bring every order onto one screen and link it to stock, so you see the whole kitchen and all 3 outlets at once." },
+      "channel": "walk-in",
+      "channel_reason": "Walk in on Tuesday between lunch and dinner and ask for the manager; follow up with whoever runs operations for the 3 outlets."
+    },
+    "blr-10930": {
+      "why": ["4 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook", "Already takes online orders (94% tech-readiness): order-app integration is an easy first topic", "Busy: 739 Zomato votes, in the top 6% of Bangalore restaurants"],
+      "pains": ["Peak-hour queues: fast counter billing while delivery orders keep arriving", "Keeping rolls and fast-food stock and prices consistent across 4 outlets"],
+      "opener": "Hi, I work with quick-service chains on faster counter billing and delivery orders on one screen. Who looks after operations for Tayabbs?",
+      "questions": ["How long does billing one order take when the queue is longest?", "Do delivery orders come into the same system as counter orders, or onto a tablet per app?", "How do you keep menus and prices the same across your 4 outlets?"],
+      "objection": { "objection": "We already have a billing machine.", "answer": "That covers billing. We add delivery orders, stock and one report for all 4 outlets on the same screen, and can run on one counter first so you can compare." },
+      "channel": "walk-in",
+      "channel_reason": "A quick-service counter can tell you in minutes who decides: walk in mid-afternoon on Tuesday, when the queue is short."
+    },
+    "blr-03189": {
+      "why": ["5 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook", "Already takes online orders (93% tech-readiness), so the team knows order apps", "Busy: 652 Zomato votes, in the top 6% of Bangalore restaurants"],
+      "pains": ["Delivery orders from several apps on separate tablets, re-keyed at peak hours", "Stock and food cost for momos and wok dishes, compared across 5 outlets"],
+      "opener": "Hi, I help restaurant chains bring delivery orders, kitchen tickets and stock onto one screen. Who looks after operations for your 5 outlets?",
+      "questions": ["How many delivery apps do you take orders from, and how do they reach the kitchen?", "How do you compare stock and food cost between your 5 outlets?", "What slows the kitchen down most at your busiest hour?"],
+      "objection": { "objection": "Head office decides these things.", "answer": "Understood. Could you introduce me to whoever runs operations? One report and shared stock across 5 outlets is usually what they care about." },
+      "channel": "call",
+      "channel_reason": "With 5 outlets, decisions sit with head office: call to book a meeting with operations, and use Tuesday's visit to learn how this outlet works."
+    },
+    "blr-01115": {
+      "why": ["10 outlets in Bangalore: a large chain where one POS with shared inventory across outlets is the hook", "Exceptionally busy: 7,270 Zomato votes at 4.7/5, in the top 1% of Bangalore restaurants", "Takes table bookings: table management and kitchen tickets are daily pain points"],
+      "pains": ["Reservations, table turns and kitchen tickets on packed evenings", "Food cost and wastage on a 5-cuisine menu, compared across 10 outlets"],
+      "opener": "Hi, I work with large restaurant chains on reservations, kitchen tickets and outlet-level stock reports. Who looks after systems and operations for your outlets in Bangalore?",
+      "questions": ["How are reservations, table turns and kitchen tickets connected today?", "How do you compare food cost and wastage between your 10 outlets?", "Who decides on restaurant systems: each outlet or head office?"],
+      "objection": { "objection": "We have a corporate system, decided at head office.", "answer": "Understood. Could you introduce me to the operations team? A pilot of stock and wastage reporting at one outlet is a low-risk way to compare, without touching the corporate system." },
+      "channel": "call",
+      "channel_reason": "A 10-outlet chain decides at head office: ask the outlet manager for the operations contact on Tuesday, then call to book a meeting."
+    },
+    "ruh-09492": {
+      "why": ["Very active online: 15,467 photos and 988 tips on Foursquare, so customers already find it through apps", "3 outlets in Riyadh: one POS with shared inventory across outlets is a strong hook", "Popular: 5,894 Foursquare likes, in the top 1% of Riyadh venues, rated 9/10"],
+      "pains": ["Fast counter service with add-ons when the café is busy", "Fresh pastry and bakery stock: planning daily production across 3 outlets and cutting wastage"],
+      "opener": "Hi, I work with cafés and bakeries in Riyadh on faster counter billing and pastry stock across outlets. Do you have two minutes?",
+      "questions": ["What slows the counter down most at your busiest time?", "How do you plan daily pastry production across your 3 outlets?", "Do delivery orders come into the same system as counter orders?"],
+      "objection": { "objection": "We are happy with our current system.", "answer": "Understood. Cafés usually start with us on stock and wastage: daily production, bakery stock and one report for all 3 outlets. You can try it on one counter first." },
+      "channel": "walk-in",
+      "channel_reason": "A café manager can decide on the spot or pass you to the owner: visit outside the busiest hours.",
+      "arabic": {
+        "opener": "مرحباً، نعمل مع المقاهي والمخابز في الرياض لتسريع الطلبات عند الكاشير ومتابعة مخزون المعجنات بين الفروع. هل لديك دقيقتان؟",
+        "questions": ["ما أكثر ما يبطئ الكاشير في أوقات الذروة؟", "كيف تخططون لإنتاج المعجنات اليومي بين فروعكم الثلاثة؟", "هل تصل طلبات التوصيل إلى النظام نفسه مع طلبات الكاشير؟"],
+        "objection": "نحن راضون عن نظامنا الحالي.",
+        "answer": "مفهوم. أغلب المقاهي تبدأ معنا بمتابعة المخزون والهدر: الإنتاج اليومي ومخزون المخبوزات وتقرير واحد لكل الفروع. يمكنكم تجربته على نقطة بيع واحدة أولاً."
+      }
+    },
+    "shj-00033": {
+      "why": ["4 outlets in Sharjah: one POS with shared inventory across outlets is a strong hook", "Already digital: its OpenStreetMap listing shows a website", "Detailed listing with opening hours and cuisine: an organised operator"],
+      "pains": ["A busy dining room: getting orders from tables to the kitchen without lost tickets", "Stock and dish costing for one menu across 4 outlets"],
+      "opener": "Hi, I work with multi-outlet restaurants in Sharjah on tables, kitchen tickets and stock in one system, in Arabic and English. Could I speak to the manager for two minutes?",
+      "questions": ["How do orders travel from a table to the kitchen when you are full?", "How do your 4 outlets share menus, prices and stock today?", "Do delivery-app orders come into the same system as dine-in orders?"],
+      "objection": { "objection": "Head office decides on systems.", "answer": "Understood. Could you introduce me to whoever runs operations? One report and shared stock across 4 outlets is usually what they care about." },
+      "channel": "call",
+      "channel_reason": "A 4-outlet chain decides centrally: call to book a meeting with operations, and use this outlet to see the floor first.",
+      "arabic": {
+        "opener": "مرحباً، نعمل مع المطاعم متعددة الفروع في الشارقة لربط الطاولات بالمطبخ ومتابعة المخزون في نظام واحد باللغتين العربية والإنجليزية. هل يمكنني التحدث مع المدير لدقيقتين؟",
+        "questions": ["كيف تنتقل الطلبات من الطاولة إلى المطبخ عندما يكون المطعم ممتلئاً؟", "كيف تتشارك فروعكم الأربعة القوائم والأسعار والمخزون اليوم؟", "هل تصل طلبات تطبيقات التوصيل إلى النظام نفسه مع طلبات الصالة؟"],
+        "objection": "الإدارة الرئيسية هي التي تقرر بشأن الأنظمة.",
+        "answer": "مفهوم. هل يمكنك أن تعرّفني على مدير العمليات؟ تقرير واحد ومخزون موحد بين الفروع الأربعة هو ما يهمه عادةً."
+      }
+    },
+    "auh-01614": {
+      "why": ["3 outlets in Abu Dhabi: one POS with shared inventory across outlets is a strong hook", "Already digital: its OpenStreetMap listing shows a website", "A seafood menu across 3 cuisines makes fresh stock and recipe costing complex"],
+      "pains": ["Fresh fish and seafood: tracking daily purchases against dishes sold, and the wastage", "Keeping menus, prices and stock in line across 3 outlets"],
+      "opener": "Hi, I help seafood restaurants in Abu Dhabi track fresh stock and run all their outlets on one system, in Arabic and English. Could I have two minutes with the manager?",
+      "questions": ["How do you decide how much fresh fish to buy each day, and what happens to what is left?", "How do your 3 outlets share menus, prices and stock today?", "How do orders reach the kitchen when the restaurant is busy?"],
+      "objection": { "objection": "We have used the same system for years.", "answer": "That makes sense. We can import your menu and run alongside it at one outlet for a short trial, so your team can compare stock and wastage reports before deciding." },
+      "channel": "walk-in",
+      "channel_reason": "Visit outside meal times to meet the manager, then ask who decides for all 3 outlets.",
+      "arabic": {
+        "opener": "مرحباً، نساعد مطاعم المأكولات البحرية في أبوظبي على متابعة المخزون الطازج وإدارة جميع الفروع بنظام واحد باللغتين العربية والإنجليزية. هل يمكنني التحدث مع المدير لدقيقتين؟",
+        "questions": ["كيف تحددون كمية السمك الطازج التي تشترونها يومياً، وماذا يحدث لما يتبقى؟", "كيف تتشارك فروعكم الثلاثة القوائم والأسعار والمخزون اليوم؟", "كيف تصل الطلبات إلى المطبخ عندما يكون المطعم مزدحماً؟"],
+        "objection": "نستخدم النظام نفسه منذ سنوات.",
+        "answer": "هذا مفهوم. يمكننا استيراد قائمتكم وتشغيل نظامنا بجانبه في فرع واحد لفترة تجربة قصيرة، ليقارن فريقكم تقارير المخزون والهدر قبل اتخاذ القرار."
+      }
+    }
+  }
+}

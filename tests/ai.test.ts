@@ -1,18 +1,40 @@
 import { describe, expect, it } from 'vitest';
+import fs from 'node:fs';
+import path from 'node:path';
 import { z } from 'zod';
-import { generateJSON, generateText, enqueue, is429, withBackoff, modelFor } from '@/lib/ai';
-import { generateDraft, type AccountFacts } from '@/lib/tasks';
-
-const acct: AccountFacts = { id: 'acct-001', name: 'X', segment: 'SMB', risk_score: 80, months_active: 5, missed_payments: 2, support_tickets: 3, last_login_days: 20, driver_1: 'a', driver_2: 'b', driver_3: 'c' };
+import { enqueue, fixturesDir, generateJSON, generateText, is429, modelFor, readFixture, withBackoff } from '@/lib/ai';
+import { memoSchema, pitchSchema, pitchSchemaGcc, reviewSchema } from '@/lib/tasks';
 
 describe('ai (mock mode)', () => {
-  it('returns a validated fixture without any key', async () => {
-    const { data, meta } = await generateDraft(acct);
+  it('returns a validated saved answer without any key', async () => {
+    const { data, meta } = await generateJSON('x', pitchSchema, { task: 'pitch_coach', key: 'blr-08609' });
     expect(meta.mode).toBe('mock');
-    expect(data.body.length).toBeGreaterThan(40);
+    expect(data.opener.length).toBeGreaterThan(20);
+    expect(data.questions).toHaveLength(3);
+  });
+  it('every saved answer matches its schema, and every fixture has a default', () => {
+    const schemas: Record<string, (key: string) => z.ZodType> = {
+      pitch_coach: (key) => (key === 'default' || key.startsWith('blr-') ? pitchSchema : pitchSchemaGcc),
+      launch_memo: () => memoSchema,
+      territory_review: () => reviewSchema,
+      coach_chat: () => z.object({ reply: z.string().min(20) }),
+    };
+    const files = fs.readdirSync(fixturesDir()).filter((f) => f.endsWith('.json')).map((f) => path.basename(f, '.json'));
+    expect(files.sort()).toEqual(Object.keys(schemas).sort());
+    for (const task of files) {
+      const fx = readFixture(task);
+      expect(fx.responses.default, `${task} needs a default`).toBeDefined();
+      for (const [key, v] of Object.entries(fx.responses)) expect(() => schemas[task](key).parse(v), `${task}/${key}`).not.toThrow();
+    }
+  });
+  it('GCC pitches carry an Arabic version', () => {
+    const fx = readFixture('pitch_coach');
+    const gcc = Object.entries(fx.responses).filter(([k]) => !k.startsWith('blr-') && k !== 'default');
+    expect(gcc.length).toBeGreaterThan(0);
+    for (const [, v] of gcc) expect((v as { arabic?: { opener: string } }).arabic?.opener).toMatch(/[؀-ۿ]/);
   });
   it('throws when the fixture does not match the schema', async () => {
-    await expect(generateJSON('x', z.object({ nope: z.string() }), { task: 'example_draft' })).rejects.toThrow();
+    await expect(generateJSON('x', z.object({ nope: z.string() }), { task: 'pitch_coach' })).rejects.toThrow();
   });
   it('explains a missing fixture', async () => {
     await expect(generateText('x', { task: 'does_not_exist' })).rejects.toThrow(/No fixture/);
