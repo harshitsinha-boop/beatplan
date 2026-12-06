@@ -169,3 +169,25 @@ export function balancedTerritories(units: Unit[], n: number, opts: TerritoryOpt
   }
   return summarise(units, bestAssign, n, 'balanced');
 }
+
+/**
+ * A plan from a given unit → rep assignment (the planner's manual edits). Unlike the solvers it keeps the rep
+ * numbers exactly as given, so "Rep 3" stays Rep 3 after you move one locality.
+ */
+export function planFromAssignment(units: Unit[], assignment: Record<string, number>, n: number, method: TerritoryPlan['method'] = 'balanced'): TerritoryPlan {
+  const reps: RepSummary[] = [];
+  for (let rep = 1; rep <= n; rep++) {
+    const mine = units.filter((u) => assignment[u.id] === rep);
+    const centre = mine.length ? centroid(mine.map((u) => ({ lat: u.lat, lon: u.lon, w: u.potential }))) : centroid(units);
+    let anchor = mine[0];
+    let bd = Infinity;
+    for (const u of mine) { const d = haversineKm(u, centre); if (d < bd && u.potential > 0) { bd = d; anchor = u; } }
+    reps.push({ rep, potential: +mine.reduce((s, u) => s + u.potential, 0).toFixed(1), units: mine.length, centre, anchorId: anchor?.id ?? '', anchorName: anchor?.name ?? anchor?.id ?? '' });
+  }
+  const totalPot = units.reduce((s, u) => s + u.potential, 0) || 1;
+  const comp = units.reduce((s, u) => {
+    const r = reps[(assignment[u.id] ?? 0) - 1];
+    return s + (r ? u.potential * haversineKm(u, r.centre) : 0);
+  }, 0) / totalPot;
+  return { n, method, assignment: { ...assignment }, reps, cv: +cv(reps.map((r) => r.potential)).toFixed(4), compactnessKm: +comp.toFixed(2) };
+}

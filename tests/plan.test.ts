@@ -1,5 +1,6 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { balancedTerritories, naiveTerritories, type Unit } from '@/lib/plan/territory';
+import { balancedTerritories, naiveTerritories, planFromAssignment, type Unit } from '@/lib/plan/territory';
+import { customPlanSchema } from '@/lib/custom-plan';
 import { DEFAULT_BEAT, orderDay, pathKm, planWeek, scheduleDay, toMin, type BeatAccount } from '@/lib/plan/beats';
 import { haversineKm, rng } from '@/lib/plan/geo';
 import { rebalanceHints } from '@/lib/plan/review';
@@ -59,6 +60,53 @@ describe('territories', () => {
   it('is deterministic for the same seed', () => {
     const units = skewedCity();
     expect(balancedTerritories(units, 4).assignment).toEqual(balancedTerritories(units, 4).assignment);
+  });
+  it('rebuilding a plan from its own assignment gives the same numbers, and a hand move is scored honestly', () => {
+    const units = skewedCity();
+    const bal = balancedTerritories(units, 6);
+    const same = planFromAssignment(units, bal.assignment, 6);
+    expect(same.cv).toBeCloseTo(bal.cv, 3);
+    expect(same.reps.map((r) => r.potential)).toEqual(bal.reps.map((r) => r.potential));
+    // Move the richest area of the richest rep to the poorest rep: the split gets less fair, and the rep numbers stay.
+    const rich = [...same.reps].sort((a, b) => b.potential - a.potential);
+    const top = units.filter((u) => bal.assignment[u.id] === rich[0].rep).sort((a, b) => b.potential - a.potential)[0];
+    const moved = planFromAssignment(units, { ...bal.assignment, [top.id]: rich[rich.length - 1].rep }, 6);
+    expect(moved.cv).toBeGreaterThan(same.cv);
+    expect(moved.reps.map((r) => r.rep)).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(moved.reps.reduce((s, r) => s + r.units, 0)).toBe(units.length);
+    // Each rep starts from one of their own areas.
+    for (const r of moved.reps) expect(moved.assignment[r.anchorId]).toBe(r.rep);
+  });
+  it('a rep whose areas have no potential still gets a centre and a start', () => {
+    const units: Unit[] = [
+      { id: 'a', lat: 12.9, lon: 77.6, potential: 0 },
+      { id: 'b', lat: 12.91, lon: 77.61, potential: 0 },
+      { id: 'c', lat: 13.0, lon: 77.7, potential: 100 },
+    ];
+    const plan = planFromAssignment(units, { a: 1, b: 1, c: 2 }, 2);
+    expect(Number.isFinite(plan.reps[0].centre.lat)).toBe(true);
+    expect(['a', 'b']).toContain(plan.reps[0].anchorId);
+    expect(plan.reps[1].potential).toBe(100);
+  });
+});
+
+describe('saved plan input', () => {
+  it('accepts what the planner sends and fills defaults', () => {
+    const p = customPlanSchema.parse({ n: 6, assignment: { 'blr-l001': 1, 'blr-l002': 6 } });
+    expect(p).toMatchObject({ tiers: 'AB', segments: null, moved: 0 });
+  });
+  it('rejects bad input before anything is saved', () => {
+    const bad = [
+      { n: 1, assignment: {} },
+      { n: 13, assignment: {} },
+      { n: 6, assignment: { 'ruh-00001': 1 } },
+      { n: 6, assignment: { 'blr-l001': 13 } },
+      { n: 6, assignment: { 'blr-l001': 1 }, tiers: 'C' },
+      { n: 6, assignment: { 'blr-l001': 1 }, segments: [] },
+      { n: 6, assignment: { 'blr-l001': 1 }, segments: ['Nightclub'] },
+      { n: 6, assignment: { 'blr-l001': 1 }, moved: -1 },
+    ];
+    for (const b of bad) expect(customPlanSchema.safeParse(b).success, JSON.stringify(b)).toBe(false);
   });
 });
 

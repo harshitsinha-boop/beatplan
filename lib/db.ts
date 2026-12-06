@@ -58,6 +58,19 @@ async function rawQuery<T>(text: string, params: unknown[]): Promise<T[]> {
   return res.rows as T[];
 }
 
+/** Bulk insert plain objects (batched so each statement stays under the parameter limit). */
+export async function insertRows(table: string, cols: string[], rows: Record<string, unknown>[]): Promise<number> {
+  if (!/^[a-z_][a-z0-9_]*$/.test(table) || cols.some((c) => !/^[a-z_][a-z0-9_]*$/.test(c))) throw new Error('Bad table or column name');
+  const batch = Math.max(1, Math.floor(30000 / cols.length));
+  for (let i = 0; i < rows.length; i += batch) {
+    const chunk = rows.slice(i, i + batch);
+    const params: unknown[] = [];
+    const tuples = chunk.map((r) => `(${cols.map((c) => { params.push(r[c] ?? null); return `$${params.length}`; }).join(',')})`);
+    await query(`INSERT INTO ${table} (${cols.join(',')}) VALUES ${tuples.join(',')}`, params);
+  }
+  return rows.length;
+}
+
 /** Run a script with several statements (migrations). */
 export async function exec(script: string): Promise<void> {
   if (dbMode() === 'neon') {

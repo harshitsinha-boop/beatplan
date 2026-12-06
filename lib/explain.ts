@@ -25,6 +25,7 @@ export const GLOSSARY: Record<string, string> = {
   potential: 'The sum of the ICP scores of a territory’s A- and B-tier restaurants: how much good business a rep can chase there.',
   territory: 'The set of neighbourhoods one rep owns. BeatPlan balances territories by potential, so every rep gets a fair share.',
   'balance cv': 'Coefficient of variation: how unequal the reps’ potential is, as a % of the average. 0% = perfectly equal; under 15% is the target.',
+  compactness: 'Average distance, weighted by potential, from each area to the centre of its rep’s territory. Lower = tighter territories and shorter drives; evening out potential usually costs a little compactness.',
   'naive split': 'The simple alternative: cut the city into compact areas by geography alone, ignoring where the good restaurants are.',
   'beat plan': 'A rep’s Monday–Friday visit plan: which restaurants, in what order, at what time.',
   'route km': 'Kilometres driven in a day from the rep’s start point through every stop. Estimated plans use straight lines; road plans use real roads.',
