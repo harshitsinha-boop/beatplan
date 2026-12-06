@@ -148,7 +148,7 @@ CREATE TABLE IF NOT EXISTS beat_routes (
   order_kind   TEXT NOT NULL,                    -- optimised | random | nearest | ors-optimised
   stops        INTEGER NOT NULL,
   km           DOUBLE PRECISION NOT NULL,        -- estimated: straight-line km; ors: road km
-  minutes      DOUBLE PRECISION NOT NULL,        -- estimated: modelled drive minutes; ors: road drive minutes
+  minutes      DOUBLE PRECISION NOT NULL,        -- estimated: modelled drive minutes; ors: road drive minutes (both + parking per stop)
   straight_km  DOUBLE PRECISION NOT NULL,        -- straight-line km of the same visit order
   geometry     TEXT NOT NULL DEFAULT '',         -- ors: [[lat,lon],…] road line; estimated: ''
   start_lat    DOUBLE PRECISION NOT NULL,

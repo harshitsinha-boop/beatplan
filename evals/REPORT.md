@@ -1,6 +1,6 @@
 # BeatPlan eval report
 
-_Generated 2026-12-06T08:39:52.124Z · AI mode: **mock** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
+_Generated 2026-12-06T13:17:52.003Z · AI mode: **mock** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
 
 Targets were set from what the use case needs before results were seen, and are never lowered to make a metric pass. "–" = reported for context, no target.
 
@@ -42,7 +42,7 @@ Targets were set from what the use case needs before results were seen, and are 
 - **Beat addresses placed on their street** (52%): 266 of 512 beat-plan addresses matched by a one-off Nominatim lookup (venue, building or named road within 2.5 km of the locality); the rest keep an approximate pin. 127 of 240 stops in this week's 6-rep plan are street-matched.
 - **Extra km when planned on approximate pins** (32.9%): Ordering each day on approximate (locality-only) pins and then driving to the street-matched positions: 7.38 km/day vs 5.55 when planned on street positions. On approximate pins alone: 5.99 km/day optimised vs 13.48 random (55.5% saved).
 - **Riyadh: daily km saved vs random order** (54.3%): 6 reps × 5 days on Foursquare coordinates: 9.9 vs 21.7 km/day (straight-line).
-- **Rep-days measured on real roads** (0%): Road-network routes are not computed yet: set ORS_API_KEY and run npm run routes:refresh (≈ 60 optimisations + 180 directions, inside the free tier). Until then every route is marked "estimated".
+- **Rep-days measured on real roads** (0%): Road-network routes are not computed yet: set ORS_API_KEY and run npm run routes:refresh (Bangalore: ≈ 60 optimisations + 180 directions; all seven default plans: 120 + 360, inside the free daily quota of 500 + 2,000). Until then every route is marked "estimated".
 - **Demo pitches passing the facts-only check** (100%): 13 of 13 pitches for the demo accounts (Rep 3's Tuesday, two cloud kitchens, Riyadh, Sharjah, Abu Dhabi): every number must appear in the restaurant's data; no phone numbers, stereotypes, discount promises, or dine-in talk for delivery kitchens; Arabic present for GCC. mode=mock (saved example answers; live Gemini output is checked the same way).
 - **Rules-based pitches passing the same check** (100%): 301 of 301 restaurants sampled evenly across all 7 cities and 6 segments (the fallback used when no AI answer exists).
 - **Planted pitch errors caught by the checker** (100%): 7 of 7 cases handled correctly: phone number, invented revenue, stereotype, discount promise, dine-in talk for a cloud kitchen, missing Arabic for a GCC account, plus a clean control that must pass.

@@ -146,7 +146,7 @@ const routes: Case = async () => {
     );
   } else {
     out.push({ suite, metric: 'road_coverage', label: 'Rep-days measured on real roads', value: 0, unit: '%',
-      detail: `Road-network routes are not computed yet: set ORS_API_KEY and run npm run routes:refresh (≈ ${repDays * 2} optimisations + ${repDays * 6} directions, inside the free tier). Until then every route is marked "estimated".` });
+      detail: `Road-network routes are not computed yet: set ORS_API_KEY and run npm run routes:refresh (Bangalore: ≈ ${repDays * 2} optimisations + ${repDays * 6} directions; all seven default plans: 120 + 360, inside the free daily quota of 500 + 2,000). Until then every route is marked "estimated".` });
   }
   return out;
 };
