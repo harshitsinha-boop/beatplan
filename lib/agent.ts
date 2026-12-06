@@ -59,7 +59,9 @@ const SAFE: Record<Exclude<GuardReason, 'output_guard'> | 'output_guard', string
   output_guard: 'I couldn’t give a safe answer to that. Use the pitch card for this restaurant, or ask about its pains, objections or best channel.',
 };
 
-export function inputGuard(msg: string): Exclude<GuardReason, 'output_guard'> | null {
+export function inputGuard(raw: string): Exclude<GuardReason, 'output_guard'> | null {
+  // Phone keyboards type curly apostrophes ("owner’s email"); the patterns are written with straight ones.
+  const msg = raw.replace(/[\u2018\u2019\u02BC]/g, "'");
   if (INJECTION.some((r) => r.test(msg))) return 'injection';
   if (CONTACT.some((r) => r.test(msg))) return 'contact_request';
   if (DEMONYM.test(msg) && STEREO_CUE.test(msg)) return 'stereotype';

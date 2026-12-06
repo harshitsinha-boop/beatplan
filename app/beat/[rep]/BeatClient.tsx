@@ -19,7 +19,7 @@ import {
 } from '@/lib/beat';
 import { waLink } from '@/lib/integrations/walink';
 import type { BeatStopRow, BeatView, VisitRow } from '@/lib/queries';
-import { LogVisitModal } from './LogVisitModal';
+import { LogVisitModal } from '@/components/LogVisitModal';
 import { PitchPanel, type PitchTarget } from './PitchPanel';
 
 export interface PlanOption { planId: string; nReps: number; label: string }

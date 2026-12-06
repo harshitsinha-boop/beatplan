@@ -3,7 +3,9 @@ import { useEffect, useState } from 'react';
 import { CAlert, CButton, CFormInput, CFormLabel, CFormSelect, CFormTextarea, CModal, CModalBody, CModalFooter, CModalHeader, CModalTitle } from '@coreui/react';
 import { OUTCOMES } from '@/lib/domain';
 import type { VisitRow } from '@/lib/queries';
-import type { PitchTarget } from './PitchPanel';
+
+/** The restaurant the visit is for. */
+export interface VisitTarget { id: string; name: string }
 
 /** Today in the viewer's time zone, as YYYY-MM-DD. */
 const localToday = () => {
@@ -14,9 +16,10 @@ const localToday = () => {
 const EMPTY = { visited_on: '', outcome: 'met_owner', next_step: '', note: '' };
 
 export function LogVisitModal({ target, planId, rep, onClose, onSaved }: {
-  target: PitchTarget | null;
+  target: VisitTarget | null;
+  /** The plan and rep the visit counts towards; '' and null when the restaurant is in no plan. */
   planId: string;
-  rep: number;
+  rep: number | null;
   onClose: () => void;
   onSaved: (visit: VisitRow, redacted: boolean) => void;
 }) {

@@ -1,5 +1,6 @@
 'use client';
 import { COffcanvas, COffcanvasBody, COffcanvasHeader, COffcanvasTitle, CCloseButton } from '@coreui/react';
+import { usePanelKeyboard } from './usePanelKeyboard';
 
 /** "Why?" side panel: the top drivers behind any number, in plain words. */
 export function WhyPanel({
@@ -17,15 +18,16 @@ export function WhyPanel({
   drivers: string[];
   basedOn?: string[];
 }) {
+  const closeRef = usePanelKeyboard(open, onClose);
   return (
     <COffcanvas placement="end" visible={open} onHide={onClose} aria-label="Why this number">
       <COffcanvasHeader>
         <COffcanvasTitle>Why? {title}</COffcanvasTitle>
-        <CCloseButton className="text-reset" onClick={onClose} />
+        <CCloseButton ref={closeRef} className="text-reset" onClick={onClose} aria-label="Close" />
       </COffcanvasHeader>
       <COffcanvasBody>
         {value && <p className="display-6 mb-1">{value}</p>}
-        <p className="text-body-secondary">The three biggest reasons, in plain words:</p>
+        <p className="text-body-secondary">{drivers.length >= 3 ? 'The three biggest reasons' : 'The biggest reasons'}, in plain words:</p>
         <ol className="driver-list ps-3">
           {drivers.slice(0, 3).map((d, i) => (
             <li key={i} className="fw-semibold">{d}</li>

@@ -13,6 +13,9 @@ export const GLOSSARY: Record<string, string> = {
 
   icp: 'Ideal customer profile: how closely a restaurant matches the kind of business that buys and keeps a restaurant POS.',
   'icp score': 'A 0–100 score: 75% business fit (outlets, price, popularity, rating, menu breadth, bookings) plus 25% tech-readiness.',
+  'fit score': 'The business-fit half of the ICP score: outlets, price, popularity, rating, menu breadth and table bookings, using whichever of these the source lists.',
+  points: 'Each part of the score is first turned into 0–100 points (e.g. votes become a percentile in the city), then weighted.',
+  'ask the coach': 'Ask a question about this restaurant before a visit. Questions asking for phone numbers, invented facts, stereotypes or discounts are blocked before any AI runs.',
   tier: 'A = best fit, visit first (score 68+). B = good fit, visit when nearby (52–67). C = weak fit for now.',
   'a-tier': 'Restaurants scoring 68 or more out of 100: the best fit for a restaurant POS. Reps visit these first.',
   'tech-readiness': 'How likely the restaurant already uses restaurant tech, predicted from its profile (Bangalore) or its online footprint (Gulf).',

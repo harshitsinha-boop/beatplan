@@ -150,20 +150,40 @@ export async function getAccount(id: string): Promise<AccountView | null> {
   };
 }
 
-export interface PeerRow { id: string; name: string; segment: string; tier: string; score: number; km: number }
+export interface PeerRow { id: string; name: string; segment: string; tier: string; score: number; km: number; lat: number; lon: number; quality: string }
 /** Best-scoring neighbours: same locality (Bangalore) or the same and adjacent grid cells (GCC). */
 export async function nearbyPeers(a: AccountView, limit = 8): Promise<PeerRow[]> {
   const box = 0.02;
   const sql = a.market === 'blr'
-    ? `SELECT a.id, a.name, a.segment, a.lat, a.lon, i.tier, i.icp_score FROM accounts a JOIN icp_scores i ON i.account_id = a.id
+    ? `SELECT a.id, a.name, a.segment, a.lat, a.lon, a.position_quality, i.tier, i.icp_score FROM accounts a JOIN icp_scores i ON i.account_id = a.id
        WHERE a.locality_id = $1 AND a.id <> $2 ORDER BY i.icp_score DESC LIMIT 60`
-    : `SELECT m.id, m.name, m.segment, m.lat, m.lon, i.tier, i.icp_score FROM market_accounts m JOIN icp_scores i ON i.account_id = m.id
+    : `SELECT m.id, m.name, m.segment, m.lat, m.lon, m.position_quality, i.tier, i.icp_score FROM market_accounts m JOIN icp_scores i ON i.account_id = m.id
        WHERE m.city_key = $1 AND m.id <> $2 AND m.lat BETWEEN $3 AND $4 AND m.lon BETWEEN $5 AND $6 ORDER BY i.icp_score DESC LIMIT 60`;
   const params = a.market === 'blr' ? [a.localityId, a.id] : [a.cityKey, a.id, a.lat - box, a.lat + box, a.lon - box, a.lon + box];
   const rows = await query<any>(sql, params);
   return rows
-    .map((r) => ({ id: r.id, name: r.name, segment: r.segment, tier: r.tier, score: Number(r.icp_score), km: +haversineKm(a, { lat: Number(r.lat), lon: Number(r.lon) }).toFixed(2) }))
+    .map((r) => {
+      const pos = { lat: Number(r.lat), lon: Number(r.lon) };
+      return { id: r.id, name: r.name, segment: r.segment, tier: r.tier, score: Number(r.icp_score), km: +haversineKm(a, pos).toFixed(2), ...pos, quality: r.position_quality };
+    })
     .slice(0, limit);
+}
+
+export interface Placement { planId: string; nReps: number; rep: number | null; day: number | null; seq: number | null; arrive: string | null }
+/** Where a restaurant sits in its city's default plan: whose territory, and the beat slot if it is visited this week. */
+export async function accountPlacement(a: AccountView): Promise<Placement | null> {
+  const conf = cityByKey(a.cityKey);
+  if (!conf) return null;
+  const planId = `${conf.key}-${conf.defaultN}`;
+  const [t] = await query<any>(`SELECT rep FROM territories WHERE plan_id = $1 AND locality_id = $2`, [planId, a.localityId]);
+  const [b] = await query<any>(
+    `SELECT rep, day, seq, arrive FROM beat_plans WHERE plan_id = $1 AND account_id = $2 AND positions = $3 AND source = 'estimated'`,
+    [planId, a.id, a.market === 'blr' ? 'street' : 'source']);
+  if (!t && !b) return null;
+  return {
+    planId, nReps: conf.defaultN, rep: b ? Number(b.rep) : t ? Number(t.rep) : null,
+    day: b ? Number(b.day) : null, seq: b ? Number(b.seq) : null, arrive: b ? String(b.arrive) : null,
+  };
 }
 
 export interface VisitRow { id: number; account_id: string; plan_id: string; rep: number | null; visited_on: string; outcome: string; next_step: string; note: string; simulated: number }

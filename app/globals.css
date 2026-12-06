@@ -44,6 +44,15 @@ body { background: var(--cui-tertiary-bg); }
 @media (min-width: 992px) { .sticky-lg { position: sticky; top: 5rem; } }
 .route-table td { white-space: nowrap; }
 .route-table thead th { vertical-align: bottom; }
+/* Account card */
+.map-box.xs { height: 280px; min-height: 240px; border-radius: .375rem .375rem 0 0; }
+.placement { border-left: 4px solid var(--cui-success); background: var(--cui-tertiary-bg); padding: .5rem .75rem; border-radius: .25rem; }
+.placement.muted { border-left-color: var(--cui-secondary-color); }
+.coach-log { max-height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: .5rem; }
+.coach-msg { padding: .5rem .75rem; border-radius: .5rem; max-width: 92%; }
+.coach-msg.rep { align-self: flex-end; background: var(--cui-primary-bg-subtle); color: var(--cui-primary-text-emphasis); }
+.coach-msg.coach { align-self: flex-start; background: var(--cui-tertiary-bg); }
+.coach-msg.blocked { border-left: 3px solid var(--cui-danger); }
 
 @media print {
   .sidebar, .header, .footer, .no-print, .skip-link, .driver-popover, .toaster { display: none !important; }

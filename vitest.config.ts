@@ -7,5 +7,7 @@ export default defineConfig({
     environment: 'node',
     env: { DB_MODE: 'pglite', PGLITE_DIR: 'memory://', AI_MODE: 'mock' },
     testTimeout: 30000,
+    // Several files load the full processed dataset into in-memory Postgres at once; that can take over 10 s under load.
+    hookTimeout: 60000,
   },
 });
