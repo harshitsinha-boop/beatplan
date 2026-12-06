@@ -1,0 +1,507 @@
+id,matched,lat,lon,match_type,km_from_locality,query
+blr-00019,0,,,none,,
+blr-00020,1,13.005474,77.569939,street,0.311,"15th Cross, Malleshwaram, Bengaluru"
+blr-00021,0,,,none,,
+blr-00022,1,12.927714,77.58615,venue,0.443,"1947, Jayanagar, Bengaluru"
+blr-00050,0,,,none,,
+blr-00080,0,,,none,,
+blr-00082,0,,,none,,
+blr-00083,0,,,none,,
+blr-00170,0,,,none,,
+blr-00242,1,12.914771,77.606591,street,0.442,"31st Main, BTM, Bengaluru"
+blr-00243,0,,,none,,
+blr-00360,0,,,none,,
+blr-00363,1,13.001334,77.571307,street,0.187,"Sampige Road, Malleshwaram, Bengaluru"
+blr-00369,1,12.926289,77.600373,street,1.976,"Bannerghatta Road, Jayanagar, Bengaluru"
+blr-00441,1,12.952641,77.605063,street,1.135,"5th Cross, Bannerghatta Road, Bengaluru"
+blr-00575,0,,,none,,
+blr-00623,0,,,none,,
+blr-00643,0,,,none,,
+blr-00705,1,12.937746,77.625521,street,0.233,"6th Cross, Koramangala 6th Block, Bengaluru"
+blr-00706,0,,,none,,
+blr-00734,0,,,none,,
+blr-00808,1,12.987585,77.553335,street,1.492,"50th Cross, Rajajinagar, Bengaluru"
+blr-00831,1,12.912352,77.635129,street,0.417,"9th Main, HSR, Bengaluru"
+blr-00906,1,12.91995,77.636954,street,0.952,"6th D Cross, HSR, Bengaluru"
+blr-00907,1,12.951745,77.603951,street,1.015,"3rd Cross, Bannerghatta Road, Bengaluru"
+blr-00919,0,,,none,,
+blr-00933,0,,,none,,
+blr-00935,1,12.852531,77.657162,street,1.047,"Doddathoguru Road, Electronic City, Bengaluru"
+blr-00936,1,12.914202,77.609909,building,0.66,"Liss Arcade, BTM, Bengaluru"
+blr-00956,1,12.980496,77.637201,street,0.876,"Double Road, Indiranagar, Bengaluru"
+blr-00957,1,12.937253,77.614115,street,0.107,"1st Main, Koramangala 7th Block, Bengaluru"
+blr-00960,0,,,none,,
+blr-00975,0,,,none,,
+blr-01094,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-01095,0,,,none,,
+blr-01106,0,,,none,,
+blr-01108,0,,,none,,
+blr-01110,1,12.973441,77.621771,building,0.589,"Lido Mall, Ulsoor, Bengaluru"
+blr-01111,1,12.994516,77.555321,street,0.909,"Dr Rajkumar Road, Rajajinagar, Bengaluru"
+blr-01112,0,,,none,,
+blr-01113,1,13.021582,77.640325,venue,0.058,"Barbeque Nation, Kalyan Nagar, Bengaluru"
+blr-01115,1,12.951942,77.639748,venue,2.376,"Barbeque Nation, Indiranagar, Bengaluru"
+blr-01116,1,12.906431,77.596865,venue,1.17,"Barbeque Nation, JP Nagar, Bengaluru"
+blr-01117,1,12.925515,77.637076,venue,0.523,"Barbeque Nation, Koramangala 1st Block, Bengaluru"
+blr-01118,0,,,none,,
+blr-01119,0,,,none,,
+blr-01149,0,,,none,,
+blr-01179,0,,,none,,
+blr-01182,0,,,none,,
+blr-01192,0,,,none,,
+blr-01193,1,12.910108,77.653631,street,1.605,"17th Cross, HSR, Bengaluru"
+blr-01194,1,12.911997,77.614822,street,1.111,"29th Main Road, BTM, Bengaluru"
+blr-01327,0,,,none,,
+blr-01328,0,,,none,,
+blr-01422,0,,,none,,
+blr-01423,0,,,none,,
+blr-01424,1,12.920331,77.61147,street,1.25,"17th Main, BTM, Bengaluru"
+blr-01425,0,,,none,,
+blr-01426,1,12.964669,77.716016,street,0.213,"AECS Layout Main Road, Brookefield, Bengaluru"
+blr-01428,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-01449,1,12.915506,77.607412,street,0.558,"9th Main Road, BTM, Bengaluru"
+blr-01460,0,,,none,,
+blr-01461,1,13.01519,77.649811,street,0.252,"100 Feet Road, Banaswadi, Bengaluru"
+blr-01462,1,13.069641,77.585725,street,1.037,"1st Main Road, Sahakara Nagar, Bengaluru"
+blr-01474,1,12.911675,77.635037,venue,0.419,"Biriyani Zone, HSR, Bengaluru"
+blr-01475,0,,,none,,
+blr-01476,0,,,none,,
+blr-01477,0,,,none,,
+blr-01478,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-01499,0,,,none,,
+blr-01503,1,12.955563,77.69794,street,0.058,"Tulsi Theatre Road, Marathahalli, Bengaluru"
+blr-01540,1,12.913766,77.643412,street,0.545,"15th Cross, HSR, Bengaluru"
+blr-01690,1,12.976932,77.751089,street,2.214,"Whitefield Main Road, Whitefield, Bengaluru"
+blr-01817,0,,,none,,
+blr-01821,1,13.011285,77.555316,venue,1.35,"Burger King, Rajajinagar, Bengaluru"
+blr-01830,0,,,none,,
+blr-01834,1,13.001334,77.571307,street,0.187,"Sampige Road, Malleshwaram, Bengaluru"
+blr-01842,1,13.033717,77.568979,venue,0.255,"Burp, New BEL Road, Bengaluru"
+blr-01894,0,,,none,,
+blr-02017,0,,,none,,
+blr-02018,0,,,none,,
+blr-02019,0,,,none,,
+blr-02054,1,12.979878,77.639358,venue,0.742,"Cafe Terra, Indiranagar, Bengaluru"
+blr-02055,0,,,none,,
+blr-02056,1,12.924295,77.674322,venue,1.38,"Cafe Thulp, Bellandur, Bengaluru"
+blr-02057,0,,,none,,
+blr-02075,1,12.911352,77.651526,street,1.369,"18th Cross, HSR, Bengaluru"
+blr-02076,1,12.90828,77.59188,street,0.594,"14th Main, JP Nagar, Bengaluru"
+blr-02077,0,,,none,,
+blr-02079,0,,,none,,
+blr-02081,0,,,none,,
+blr-02083,0,,,none,,
+blr-02088,0,,,none,,
+blr-02090,0,,,none,,
+blr-02151,0,,,none,,
+blr-02152,1,12.91359,77.618574,street,1.536,"6th Cross, BTM, Bengaluru"
+blr-02178,1,12.927697,77.593508,street,1.217,"26th Main, Jayanagar, Bengaluru"
+blr-02179,1,12.910108,77.653631,street,1.605,"17th Cross, HSR, Bengaluru"
+blr-02376,1,12.967954,77.652729,street,0.441,"10th Main Road, Jeevan Bhima Nagar, Bengaluru"
+blr-02506,1,12.994151,77.58038,street,0.618,"Serpentine Road, Seshadripuram, Bengaluru"
+blr-02513,0,,,none,,
+blr-02515,0,,,none,,
+blr-02518,1,13.00034,77.617964,street,0.553,"MM Road, Frazer Town, Bengaluru"
+blr-02519,0,,,none,,
+blr-02520,1,13.019311,77.639452,street,0.323,"5th Main, Kalyan Nagar, Bengaluru"
+blr-02558,0,,,none,,
+blr-02560,0,,,none,,
+blr-02597,0,,,none,,
+blr-02710,1,13.002389,77.569314,street,0.112,"Margosa Road, Malleshwaram, Bengaluru"
+blr-02717,0,,,none,,
+blr-02763,0,,,none,,
+blr-02811,1,13.01409,77.638258,street,0.09,"Nehru Road, Kammanahalli, Bengaluru"
+blr-02871,1,12.910611,77.583072,street,0.396,"9th Cross, JP Nagar, Bengaluru"
+blr-02902,1,13.021488,77.641231,street,0.122,"CMR Road, Kalyan Nagar, Bengaluru"
+blr-02903,1,12.906282,77.589706,street,0.508,"15th Cross, JP Nagar, Bengaluru"
+blr-02906,0,,,none,,
+blr-02907,1,12.912482,77.638632,venue,0.102,"Cream Stone, HSR, Bengaluru"
+blr-02908,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-02909,0,,,none,,
+blr-03053,0,,,none,,
+blr-03054,0,,,none,,
+blr-03098,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-03196,0,,,none,,
+blr-03197,0,,,none,,
+blr-03198,0,,,none,,
+blr-03199,1,12.998567,77.617943,venue,0.472,"Delicacy, Frazer Town, Bengaluru"
+blr-03200,1,12.967954,77.652729,street,0.441,"10th Main, Jeevan Bhima Nagar, Bengaluru"
+blr-03266,1,12.919991,77.577253,street,1.176,"40th Cross, Jayanagar, Bengaluru"
+blr-03302,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-03360,0,,,none,,
+blr-03361,0,,,none,,
+blr-03426,1,12.929315,77.552023,street,0.524,"80 Feet Road, Banashankari, Bengaluru"
+blr-03520,0,,,none,,
+blr-03521,1,12.972241,77.606608,building,0.26,"Mota Royal Arcade, Brigade Road, Bengaluru"
+blr-03522,0,,,none,,
+blr-03606,1,12.983156,77.598711,venue,0.782,"Eden Park, Cunningham Road, Bengaluru"
+blr-03635,1,12.91519,77.635537,venue,0.541,"Empire Restaurant, HSR, Bengaluru"
+blr-03639,0,,,none,,
+blr-03640,1,12.975404,77.602778,venue,0.279,"Empire Restaurant, Church Street, Bengaluru"
+blr-03642,1,12.92928,77.600641,street,1.509,"1st Cross, Bannerghatta Road, Bengaluru"
+blr-03643,1,12.933059,77.581753,venue,0.424,"Empire Restaurant, Jayanagar, Bengaluru"
+blr-03644,0,,,none,,
+blr-03646,1,12.92451,77.673846,street,1.406,"Bellandur Outer Ring Road, Bellandur, Bengaluru"
+blr-03647,1,13.0145,77.635717,venue,0.273,"Empire Restaurant, Kammanahalli, Bengaluru"
+blr-03653,1,12.93106,77.631479,street,0.297,"7th Main, Koramangala 4th Block, Bengaluru"
+blr-03654,0,,,none,,
+blr-03765,0,,,none,,
+blr-03766,1,12.916183,77.617845,street,1.535,"Outer Ring Road, BTM, Bengaluru"
+blr-03781,0,,,none,,
+blr-03830,0,,,none,,
+blr-03904,0,,,none,,
+blr-03965,1,12.84138,77.648563,street,0.826,"Neeladri Road, Electronic City, Bengaluru"
+blr-03983,0,,,none,,
+blr-04002,1,12.940133,77.551141,street,1.494,"7th Main, Banashankari, Bengaluru"
+blr-04157,0,,,none,,
+blr-04195,1,12.937253,77.614115,street,0.107,"1st Main, Koramangala 7th Block, Bengaluru"
+blr-04267,1,12.967346,77.716796,street,0.267,"ITPL Main Road, Brookefield, Bengaluru"
+blr-04268,0,,,none,,
+blr-04269,0,,,none,,
+blr-04270,0,,,none,,
+blr-04283,1,12.976932,77.751089,street,2.214,"Whitefield Main Road, Whitefield, Bengaluru"
+blr-04289,1,12.942097,77.622116,street,0.39,"80 Feet Road, Koramangala 6th Block, Bengaluru"
+blr-04291,1,12.922608,77.584646,venue,0.783,"Go Native, Jayanagar, Bengaluru"
+blr-04292,0,,,none,,
+blr-04300,0,,,none,,
+blr-04316,0,,,none,,
+blr-04426,0,,,none,,
+blr-04437,0,,,none,,
+blr-04444,0,,,none,,
+blr-04445,0,,,none,,
+blr-04538,0,,,none,,
+blr-04539,0,,,none,,
+blr-04575,1,12.927317,77.669088,venue,1.729,"Happy Endings, Bellandur, Bengaluru"
+blr-04628,0,,,none,,
+blr-04652,0,,,none,,
+blr-04671,1,12.911789,77.643267,venue,0.474,"Helloo Delhi, HSR, Bengaluru"
+blr-04947,0,,,none,,
+blr-04993,0,,,none,,
+blr-04994,0,,,none,,
+blr-05017,0,,,none,,
+blr-05051,0,,,none,,
+blr-05053,0,,,none,,
+blr-05054,1,12.982463,77.752148,street,1.598,"Varthur Main Road, Whitefield, Bengaluru"
+blr-05056,0,,,none,,
+blr-05057,0,,,none,,
+blr-05059,1,13.00965,77.635338,street,0.661,"Kammanahalli Main Road, Kammanahalli, Bengaluru"
+blr-05084,0,,,none,,
+blr-05155,0,,,none,,
+blr-05172,1,12.975513,77.636065,venue,0.54,"Imperial Restaurant, Indiranagar, Bengaluru"
+blr-05173,1,12.953689,77.543512,venue,1.648,"Imperial Restaurant, Mysore Road, Bengaluru"
+blr-05174,1,12.991258,77.593679,venue,0.258,"Imperial Restaurant, Vasanth Nagar, Bengaluru"
+blr-05175,1,12.983219,77.603289,street,0.349,"Central Street, Shivajinagar, Bengaluru"
+blr-05176,1,12.936408,77.62508,venue,0.32,"Imperial Restaurant, Koramangala 6th Block, Bengaluru"
+blr-05177,0,,,none,,
+blr-05178,0,,,none,,
+blr-05181,0,,,none,,
+blr-05182,1,12.962282,77.716574,venue,0.355,"Imperio Restaurant, Brookefield, Bengaluru"
+blr-05183,1,13.016247,77.643026,street,0.715,"7th Main Road, Kalyan Nagar, Bengaluru"
+blr-05184,0,,,none,,
+blr-05260,1,12.987011,77.594789,building,0.182,"Shah Sultan Complex, Cunningham Road, Bengaluru"
+blr-05261,1,12.971302,77.636702,building,0.468,"ESI Hospital Road, Indiranagar, Bengaluru"
+blr-05277,1,12.935616,77.613851,street,0.105,"1st Cross, Koramangala 7th Block, Bengaluru"
+blr-05333,1,12.964582,77.716121,venue,0.205,"Jade, Brookefield, Bengaluru"
+blr-05356,1,12.99892,77.552547,venue,0.364,"Jalpaan, Rajajinagar, Bengaluru"
+blr-05357,1,12.92545,77.576891,venue,0.735,"Jalpaan, Jayanagar, Bengaluru"
+blr-05358,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-05359,1,12.926346,77.564763,venue,0.899,"Jalsa, Banashankari, Bengaluru"
+blr-05395,0,,,none,,
+blr-05642,1,13.014988,77.559675,street,1.787,"8th Main, Malleshwaram, Bengaluru"
+blr-05653,1,12.911833,77.601974,street,0.291,"1st Main, BTM, Bengaluru"
+blr-05654,0,,,none,,
+blr-05655,0,,,none,,
+blr-05659,0,,,none,,
+blr-05660,0,,,none,,
+blr-05661,1,12.955729,77.691581,street,0.74,"Varthur Rd, Marathahalli, Bengaluru"
+blr-05673,0,,,none,,
+blr-05674,0,,,none,,
+blr-05812,1,12.908029,77.651933,venue,1.467,"Kapoor's Cafe, HSR, Bengaluru"
+blr-05814,0,,,none,,
+blr-05825,0,,,none,,
+blr-05829,1,12.999724,77.616152,venue,0.355,"Karama Restaurant, Frazer Town, Bengaluru"
+blr-05849,0,,,none,,
+blr-05933,1,12.921258,77.610962,street,1.304,"16th Main, BTM, Bengaluru"
+blr-05934,0,,,none,,
+blr-06060,0,,,none,,
+blr-06084,0,,,none,,
+blr-06086,1,12.978533,77.643749,street,0.68,"CMH Road, Indiranagar, Bengaluru"
+blr-06087,0,,,none,,
+blr-06157,0,,,none,,
+blr-06158,0,,,none,,
+blr-06160,0,,,none,,
+blr-06178,1,12.927935,77.585781,street,0.397,"10th B Main, Jayanagar, Bengaluru"
+blr-06205,0,,,none,,
+blr-06206,1,12.841795,77.646522,venue,0.802,"Kritunga Restaurant, Electronic City, Bengaluru"
+blr-06207,0,,,none,,
+blr-06208,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-06246,1,12.907473,77.637071,street,0.5,"14th Main, HSR, Bengaluru"
+blr-06330,0,,,none,,
+blr-06420,0,,,none,,
+blr-06431,0,,,none,,
+blr-06448,1,12.98822,77.53551,street,0.464,"11th Main Road, Basaveshwara Nagar, Bengaluru"
+blr-06450,1,12.982067,77.645331,street,1.096,"4th Cross, Thippasandra, Bengaluru"
+blr-06453,1,12.967346,77.716796,street,0.267,"ITPL Main Road, Brookefield, Bengaluru"
+blr-06482,1,12.96911,77.648907,venue,0.868,"Leon Grill, Jeevan Bhima Nagar, Bengaluru"
+blr-06483,1,12.911788,77.643793,venue,0.531,"Leon Grill, HSR, Bengaluru"
+blr-06484,1,13.019598,77.637395,street,0.42,"4th Cross, Kalyan Nagar, Bengaluru"
+blr-06485,1,12.980475,77.641051,venue,0.8,"Leon Grill, Indiranagar, Bengaluru"
+blr-06486,1,12.927429,77.586327,street,0.474,"11th Main Road, Jayanagar, Bengaluru"
+blr-06487,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-06488,0,,,none,,
+blr-06489,0,,,none,,
+blr-06526,0,,,none,,
+blr-06527,1,12.977395,77.640698,venue,0.456,"Little Italy, Indiranagar, Bengaluru"
+blr-06528,0,,,none,,
+blr-06529,0,,,none,,
+blr-06657,0,,,none,,
+blr-06682,0,,,none,,
+blr-06687,0,,,none,,
+blr-06745,0,,,none,,
+blr-06750,1,12.920135,77.583511,venue,1.026,"Mainland China, Jayanagar, Bengaluru"
+blr-06764,0,,,none,,
+blr-06802,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-06837,1,12.995101,77.614561,street,0.293,"Coles Road, Frazer Town, Bengaluru"
+blr-06843,0,,,none,,
+blr-06847,1,12.967954,77.652729,street,0.441,"10th Main, Jeevan Bhima Nagar, Bengaluru"
+blr-06851,0,,,none,,
+blr-06866,1,12.978533,77.643749,street,0.68,"CMH Road, Indiranagar, Bengaluru"
+blr-06889,0,,,none,,
+blr-06916,0,,,none,,
+blr-07059,0,,,none,,
+blr-07064,1,12.937486,77.619962,street,0.316,"1st Cross, Koramangala 5th Block, Bengaluru"
+blr-07066,1,12.978533,77.643749,street,0.68,"CMH Road, Indiranagar, Bengaluru"
+blr-07067,1,12.972822,77.609182,venue,0.041,"Meghana Foods, Residency Road, Bengaluru"
+blr-07077,0,,,none,,
+blr-07118,1,12.942097,77.622116,street,0.39,"80 Feet Road, Koramangala 6th Block, Bengaluru"
+blr-07119,1,12.915309,77.60609,street,0.474,"7th Main Road, BTM, Bengaluru"
+blr-07120,0,,,none,,
+blr-07238,1,12.93921,77.632271,street,0.843,"Srinivagilu Main Road, Ejipura, Bengaluru"
+blr-07256,1,12.913806,77.607602,street,0.428,"7th Cross, BTM, Bengaluru"
+blr-07282,1,12.976878,77.754069,street,2.134,"Main Road, Whitefield, Bengaluru"
+blr-07283,0,,,none,,
+blr-07284,1,12.964779,77.717752,venue,0.049,"Moriz Restaurant, Brookefield, Bengaluru"
+blr-07285,0,,,none,,
+blr-07286,0,,,none,,
+blr-07300,0,,,none,,
+blr-07301,0,,,none,,
+blr-07302,0,,,none,,
+blr-07338,0,,,none,,
+blr-07339,0,,,none,,
+blr-07340,1,12.900945,77.585852,street,0.977,"24th Main Road, JP Nagar, Bengaluru"
+blr-07346,1,12.915629,77.651798,street,1.468,"27th Main Road, HSR, Bengaluru"
+blr-07350,0,,,none,,
+blr-07352,1,12.964669,77.716016,street,0.213,"60 Feet Main Road, Brookefield, Bengaluru"
+blr-07384,0,,,none,,
+blr-07392,1,12.906949,77.644236,street,0.776,"18th Main, HSR, Bengaluru"
+blr-07424,0,,,none,,
+blr-07444,1,12.934572,77.619954,venue,0.106,"Naati Manae, Koramangala 5th Block, Bengaluru"
+blr-07458,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-07517,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-07530,0,,,none,,
+blr-07531,1,12.952943,77.700179,street,0.325,"Outer Ring Road, Marathahalli, Bengaluru"
+blr-07532,1,12.900945,77.585852,street,0.977,"24th Main, JP Nagar, Bengaluru"
+blr-07533,0,,,none,,
+blr-07534,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-07535,1,12.93344,77.623402,street,0.654,"100 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-07536,0,,,none,,
+blr-07537,1,13.00965,77.635338,street,0.661,"Kammanahalli Main Road, Kammanahalli, Bengaluru"
+blr-07544,0,,,none,,
+blr-07546,0,,,none,,
+blr-07547,0,,,none,,
+blr-07552,1,13.031437,77.570312,venue,0.037,"Nandhini Deluxe, New BEL Road, Bengaluru"
+blr-07553,1,12.974026,77.634646,street,0.639,"A Cross, Indiranagar, Bengaluru"
+blr-07554,0,,,none,,
+blr-07581,0,,,none,,
+blr-07582,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-07737,0,,,none,,
+blr-07794,0,,,none,,
+blr-07891,0,,,none,,
+blr-07898,0,,,none,,
+blr-07901,0,,,none,,
+blr-07934,0,,,none,,
+blr-07935,0,,,none,,
+blr-07936,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-07944,0,,,none,,
+blr-08096,1,12.913351,77.605789,street,0.262,"6th Main, BTM, Bengaluru"
+blr-08109,1,12.967346,77.716796,street,0.267,"ITPL Main Road, Brookefield, Bengaluru"
+blr-08110,1,13.029237,77.570838,venue,0.285,"Onesta, New BEL Road, Bengaluru"
+blr-08111,1,12.912278,77.651712,venue,1.391,"Onesta, HSR, Bengaluru"
+blr-08119,0,,,none,,
+blr-08121,0,,,none,,
+blr-08127,1,12.900945,77.585852,street,0.977,"24th Main Road, JP Nagar, Bengaluru"
+blr-08149,0,,,none,,
+blr-08212,0,,,none,,
+blr-08213,0,,,none,,
+blr-08215,1,12.975642,77.60288,building,0.275,"Kalpak Arcade, Church Street, Bengaluru"
+blr-08223,1,12.913806,77.607602,street,0.428,"7th cross, BTM, Bengaluru"
+blr-08266,1,12.848258,77.662532,venue,1.544,"Pallavi Restaurant, Electronic City, Bengaluru"
+blr-08300,1,12.912369,77.644694,street,0.634,"19th Main, HSR, Bengaluru"
+blr-08307,1,12.865738,77.645392,venue,1.91,"Paradise, Electronic City, Bengaluru"
+blr-08310,1,12.910301,77.585887,venue,0.102,"Paradise, JP Nagar, Bengaluru"
+blr-08311,0,,,none,,
+blr-08312,1,12.986849,77.736729,venue,2.496,"Paradise, Whitefield, Bengaluru"
+blr-08354,1,12.911352,77.651526,street,1.369,"18th Cross Road, HSR, Bengaluru"
+blr-08379,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-08380,1,12.9884,77.593703,venue,0.021,"Pasta Street, Cunningham Road, Bengaluru"
+blr-08423,0,,,none,,
+blr-08626,0,,,none,,
+blr-08627,0,,,none,,
+blr-08628,1,12.840164,77.660633,venue,1.646,"Pot Biryani, Electronic City, Bengaluru"
+blr-08633,1,12.958215,77.641331,street,0.585,"Inner Ring Road, Domlur, Bengaluru"
+blr-08634,0,,,none,,
+blr-08635,0,,,none,,
+blr-08693,0,,,none,,
+blr-08694,1,12.981243,77.640774,street,0.884,"100 feet Road, Indiranagar, Bengaluru"
+blr-08745,0,,,none,,
+blr-08787,0,,,none,,
+blr-08861,1,13.001334,77.571307,street,0.187,"Sampige Road, Malleshwaram, Bengaluru"
+blr-08863,1,12.983244,77.608547,street,0.119,"Narayana Pillai Street, Commercial Street, Bengaluru"
+blr-08893,0,,,none,,
+blr-08894,1,12.95238,77.590779,street,0.389,"KH Double Road, Shanti Nagar, Bengaluru"
+blr-08896,0,,,none,,
+blr-08897,1,13.000752,77.613125,venue,0.356,"Rahhams, Frazer Town, Bengaluru"
+blr-08918,0,,,none,,
+blr-08921,1,12.982463,77.752148,street,1.598,"Varthur Main Road, Whitefield, Bengaluru"
+blr-08922,0,,,none,,
+blr-08924,1,12.976932,77.751089,street,2.214,"Whitefield Main Road, Whitefield, Bengaluru"
+blr-09039,1,12.965136,77.715413,street,0.27,"1st Main, Brookefield, Bengaluru"
+blr-09079,0,,,none,,
+blr-09103,1,12.899448,77.585931,venue,1.142,"Roll Over, JP Nagar, Bengaluru"
+blr-09105,1,12.930769,77.58496,street,0.322,"27th Cross, Jayanagar, Bengaluru"
+blr-09106,1,12.969494,77.638327,street,0.484,"12th Main, Indiranagar, Bengaluru"
+blr-09107,1,13.021488,77.641231,street,0.122,"CMR Road, Kalyan Nagar, Bengaluru"
+blr-09108,1,13.002389,77.569314,street,0.112,"Margosa Road, Malleshwaram, Bengaluru"
+blr-09226,1,12.924543,77.672869,venue,1.491,"Ruh, Bellandur, Bengaluru"
+blr-09365,1,12.913806,77.607602,street,0.428,"7th Cross, BTM, Bengaluru"
+blr-09395,0,,,none,,
+blr-09403,1,12.910108,77.653631,street,1.605,"17th Cross, HSR, Bengaluru"
+blr-09448,0,,,none,,
+blr-09564,1,12.931039,77.600947,venue,1.311,"Savoury - Sea Shell Restaurant, Bannerghatta Road, Bengaluru"
+blr-09565,1,12.916208,77.603158,street,0.568,"1st Cross, BTM, Bengaluru"
+blr-09567,1,13.00965,77.635338,street,0.661,"Kammanahalli Main Road, Kammanahalli, Bengaluru"
+blr-09568,1,12.999452,77.615763,venue,0.304,"Savoury Restaurant, Frazer Town, Bengaluru"
+blr-09569,0,,,none,,
+blr-09570,0,,,none,,
+blr-09581,0,,,none,,
+blr-09584,1,12.931736,77.552736,street,0.606,"9th Main, Banashankari, Bengaluru"
+blr-09588,1,12.930636,77.599549,venue,1.384,"Seasons, Bannerghatta Road, Bengaluru"
+blr-09591,1,12.912381,77.635252,street,0.405,"17th Cross Road, HSR, Bengaluru"
+blr-09592,1,12.912381,77.635252,street,0.405,"17th Cross Road, HSR, Bengaluru"
+blr-09647,1,12.926631,77.589697,street,0.845,"18th Main, Jayanagar, Bengaluru"
+blr-09651,0,,,none,,
+blr-09692,0,,,none,,
+blr-09695,1,12.957239,77.674283,street,0.005,"6th Cross Road, Old Airport Road, Bengaluru"
+blr-09697,0,,,none,,
+blr-09711,0,,,none,,
+blr-09712,1,12.996908,77.613995,venue,0.083,"Sharief Bhai, Frazer Town, Bengaluru"
+blr-09875,1,12.912369,77.644694,street,0.634,"19th Main, HSR, Bengaluru"
+blr-09876,0,,,none,,
+blr-09881,0,,,none,,
+blr-09906,0,,,none,,
+blr-09975,1,12.915629,77.651798,street,1.468,"27th Main Road, HSR, Bengaluru"
+blr-09976,0,,,none,,
+blr-09977,1,12.969494,77.638327,street,0.484,"12th Main, Indiranagar, Bengaluru"
+blr-09978,0,,,none,,
+blr-09979,0,,,none,,
+blr-09980,0,,,none,,
+blr-09984,1,12.937253,77.614115,street,0.107,"1st Main, Koramangala 7th Block, Bengaluru"
+blr-09985,0,,,none,,
+blr-10007,0,,,none,,
+blr-10008,0,,,none,,
+blr-10010,0,,,none,,
+blr-10059,1,12.976932,77.751089,street,2.214,"Whitefield Main Road, Whitefield, Bengaluru"
+blr-10062,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-10130,1,13.016247,77.643026,street,0.715,"7th Main Road, Kalyan Nagar, Bengaluru"
+blr-10378,1,12.918656,77.57801,venue,1.276,"Sri Udupi Food Hub, Jayanagar, Bengaluru"
+blr-10389,1,12.955724,77.697915,venue,0.071,"Sri Udupi Park, Marathahalli, Bengaluru"
+blr-10431,0,,,none,,
+blr-10432,0,,,none,,
+blr-10499,1,12.931736,77.552736,street,0.606,"9th Main, Banashankari, Bengaluru"
+blr-10502,1,12.915437,77.643254,street,0.636,"12th Cross, HSR, Bengaluru"
+blr-10505,0,,,none,,
+blr-10506,0,,,none,,
+blr-10507,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-10508,0,,,none,,
+blr-10605,1,12.907663,77.644467,street,0.745,"19th Main Road, HSR, Bengaluru"
+blr-10609,0,,,none,,
+blr-10627,1,12.97522,77.755581,street,2.291,"3rd Road, Whitefield, Bengaluru"
+blr-10628,0,,,none,,
+blr-10629,1,12.970248,77.635769,venue,0.615,"Suryawanshi, Indiranagar, Bengaluru"
+blr-10651,1,12.845288,77.659001,building,1.224,"Panchayati Building, Electronic City, Bengaluru"
+blr-10685,0,,,none,,
+blr-10759,1,12.936087,77.56156,street,1.067,"Mount Joy Road, Banashankari, Bengaluru"
+blr-10790,0,,,none,,
+blr-10792,0,,,none,,
+blr-10793,0,,,none,,
+blr-10794,1,12.981243,77.640774,street,0.884,"100 Feet Road, Indiranagar, Bengaluru"
+blr-10956,1,12.976555,77.646695,street,0.763,"80 Feet Road, Indiranagar, Bengaluru"
+blr-10959,1,12.967854,77.652787,venue,0.435,"Taza Tawa, Jeevan Bhima Nagar, Bengaluru"
+blr-10970,1,12.930976,77.59188,street,1.044,"5th Main Road, Jayanagar, Bengaluru"
+blr-10971,1,12.910108,77.653631,street,1.605,"17th Cross, HSR, Bengaluru"
+blr-10990,1,12.915309,77.60609,street,0.474,"7th Main, BTM, Bengaluru"
+blr-11017,0,,,none,,
+blr-11018,1,13.026365,77.571904,street,0.625,"1st Cross, New BEL Road, Bengaluru"
+blr-11019,1,12.956661,77.702657,venue,0.486,"Thalassery Restaurant, Marathahalli, Bengaluru"
+blr-11021,1,13.019493,77.636929,venue,0.529,"Thalassery Restaurant, Kammanahalli, Bengaluru"
+blr-11022,0,,,none,,
+blr-11023,1,12.841888,77.645285,venue,0.835,"Thalassery Restaurant, Electronic City, Bengaluru"
+blr-11024,1,12.984366,77.749887,venue,1.53,"Thalassery Restaurant, Whitefield, Bengaluru"
+blr-11025,1,13.019493,77.636929,venue,0.529,"Thalassery Restaurant, Kammanahalli, Bengaluru"
+blr-11076,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-11077,0,,,none,,
+blr-11170,0,,,none,,
+blr-11171,1,13.019598,77.637395,street,0.42,"4th Cross, Kalyan Nagar, Bengaluru"
+blr-11184,1,12.900945,77.585852,street,0.977,"24th Main, JP Nagar, Bengaluru"
+blr-11234,1,12.906282,77.589706,street,0.508,"15th Cross, JP Nagar, Bengaluru"
+blr-11330,1,12.989478,77.550574,street,1.23,"Chord Road, Rajajinagar, Bengaluru"
+blr-11356,0,,,none,,
+blr-11454,0,,,none,,
+blr-11494,1,12.911827,77.638433,venue,0.057,"The Punjabi Rasoi, HSR, Bengaluru"
+blr-11495,0,,,none,,
+blr-11502,1,12.926579,77.678419,venue,0.877,"The Rasaganga, Bellandur, Bengaluru"
+blr-11506,1,12.910108,77.653631,street,1.605,"17th Cross, HSR, Bengaluru"
+blr-11507,1,12.84138,77.648563,street,0.826,"Neeladri Road, Electronic City, Bengaluru"
+blr-11626,0,,,none,,
+blr-11627,0,,,none,,
+blr-11630,1,12.927429,77.586327,street,0.474,"11th Main Road, Jayanagar, Bengaluru"
+blr-11631,1,12.927429,77.586327,street,0.474,"11th Main Road, Jayanagar, Bengaluru"
+blr-11633,0,,,none,,
+blr-11707,1,12.934597,77.690107,street,0.692,"Outer Ring Road, Bellandur, Bengaluru"
+blr-11730,0,,,none,,
+blr-11731,0,,,none,,
+blr-11732,0,,,none,,
+blr-11733,0,,,none,,
+blr-11734,1,12.93837,77.586516,street,1.103,"7th Cross, Jayanagar, Bengaluru"
+blr-11744,1,12.971754,77.647042,venue,0.729,"Treat, Indiranagar, Bengaluru"
+blr-11765,1,12.980697,77.640565,venue,0.823,"Truffles, Indiranagar, Bengaluru"
+blr-11766,0,,,none,,
+blr-11767,0,,,none,,
+blr-11768,1,13.019311,77.639452,street,0.323,"5th Main, Kalyan Nagar, Bengaluru"
+blr-11769,0,,,none,,
+blr-12015,1,12.93344,77.623402,street,0.654,"80 Feet Road, Koramangala 4th Block, Bengaluru"
+blr-12026,0,,,none,,
+blr-12050,0,,,none,,
+blr-12051,0,,,none,,
+blr-12068,1,12.959443,77.638465,street,0.341,"7th Cross, Domlur, Bengaluru"
+blr-12069,1,13.032924,77.569261,venue,0.164,"Vinny's, New BEL Road, Bengaluru"
+blr-12070,1,12.924355,77.564898,venue,0.977,"Vinny's, Banashankari, Bengaluru"
+blr-12071,0,,,none,,
+blr-12161,1,12.924028,77.567256,street,1.229,"24th Cross, Banashankari, Bengaluru"
+blr-12185,0,,,none,,
+blr-12201,0,,,none,,
+blr-12256,0,,,none,,
+blr-12350,0,,,none,,
+blr-12352,0,,,none,,
+blr-12408,0,,,none,,
+blr-12415,0,,,none,,
+blr-12416,1,12.903081,77.585579,venue,0.744,"Zaitoon, JP Nagar, Bengaluru"
+blr-12423,1,13.022391,77.637934,venue,0.258,"Zamindar, Kalyan Nagar, Bengaluru"
+blr-12436,1,12.912381,77.635252,street,0.405,"17th Cross Road, HSR, Bengaluru"
+blr-12438,1,12.900643,77.586789,street,1.007,"18th Cross, JP Nagar, Bengaluru"
+blr-12439,1,12.915309,77.60609,street,0.474,"7th Main Road, BTM, Bengaluru"
+blr-12440,1,12.936715,77.612947,street,0.065,"Someshwara Temple Road, Koramangala 7th Block, Bengaluru"
+blr-12471,0,,,none,,
+blr-12472,1,12.934597,77.690107,street,0.692,"Outer Ring Road, Bellandur, Bengaluru"
+blr-12473,0,,,none,,
+blr-12476,1,12.911997,77.614822,street,1.111,"29th Main, BTM, Bengaluru"

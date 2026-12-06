@@ -8,9 +8,9 @@ chains_blr,587,Chains (same name at 3+ addresses),3664 outlets,dedup
 localities,93,Bangalore localities geocoded,"Nominatim, one request per unique locality, cached",geo
 localities_nominatim,85,Localities matched by Nominatim,,geo
 localities_zone,8,Localities placed at their Zomato zone centroid,Vague names like 'North Bangalore',geo
-street_attempted,0,Beat-plan addresses sent to Nominatim,"One-off, 1 request/second, cached",geo
-street_matched,0,Addresses matched to a street,"Within 2.5 km of the locality, street-level or finer",geo
-street_match_rate,0,Street match rate,,geo
+street_attempted,506,Beat-plan addresses sent to Nominatim,"One-off, 1 request/second, cached",geo
+street_matched,251,Addresses matched to a street,"Within 2.5 km of the locality, street-level or finer",geo
+street_match_rate,0.496047,Street match rate,,geo
 model_auc_oof,0.7948,Propensity AUC (5-fold grouped CV),Every restaurant scored by a model that never saw it or its chain,model
 model_auc_holdout,0.7823,Propensity AUC (single 80/20 grouped hold-out),,model
 model_auc_votes_rule,0.6967,Baseline AUC: rank by Zomato votes,The simple rule a manager might use,model
