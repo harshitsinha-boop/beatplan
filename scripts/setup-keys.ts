@@ -9,7 +9,7 @@ import { Writable } from 'node:stream';
  * Safe to re-run: every step can be skipped and values are only written to .env.local (gitignored) or Vercel.
  * Keys, tokens and connection strings are typed with hidden input and never printed.
  * Order: Gemini → Neon → OpenRouteService road routes (offline, into Neon) → optional integrations + CRON_SECRET
- *        → GitHub (push the existing history) → Vercel (env + deploy) → smoke test on the production URL.
+ *        → Vercel env → GitHub push (the Vercel project is connected, so this deploys) → Vercel production deploy → smoke test.
  */
 // Output goes through a stream that can be muted, so secrets are not echoed while typed or pasted.
 let muted = false;
@@ -67,7 +67,7 @@ if (await yes('Set up Neon now?')) {
     sh('neonctl', ['projects', 'create', '--name', repoName]);
     url = await askSecret('Paste the connection string neonctl printed (pooled)');
   } else {
-    console.log(`Create a project named "${repoName}" at https://console.neon.tech → Connect → copy the pooled connection string.`);
+    console.log(`Open the "${repoName}" project at https://console.neon.tech (create it if missing) → Connect → keep "Connection pooling" on → copy the connection string.`);
     url = await askSecret('Paste DATABASE_URL');
   }
   if (url) {
@@ -113,7 +113,7 @@ async function optional(name: string, help: string, fields: { k: string; q: stri
   if (test) {
     const r = sh('npx', ['tsx', 'scripts/test-send.ts', test]);
     summary[name] = r.ok ? 'ok' : 'FAILED';
-    console.log(r.ok ? `✅ ${name} test sent (Vercel gets the values in step 6)` : `❌ ${name} test failed: read the message above, fix .env.local and re-run`);
+    console.log(r.ok ? `✅ ${name} test sent (Vercel gets the values in step 5)` : `❌ ${name} test failed: read the message above, fix .env.local and re-run`);
   }
 }
 await optional('Slack', 'Create an incoming webhook: https://api.slack.com/messaging/webhooks', [{ k: 'SLACK_WEBHOOK_URL', q: 'SLACK_WEBHOOK_URL', secret: true }, { k: 'SLACK_CHANNEL_LABEL', q: 'Channel name to show in the UI', def: '#beat-plans' }], 'slack');
@@ -124,8 +124,25 @@ await optional('Langfuse tracing', 'Free Hobby project: https://cloud.langfuse.c
 if (!process.env.CRON_SECRET && (await yes('Generate a CRON_SECRET (lets Vercel Cron run the Monday job)?', true))) { setEnv('CRON_SECRET', (await import('node:crypto')).randomBytes(24).toString('hex')); console.log('✅ CRON_SECRET generated (not printed).'); }
 if (await yes('Set a DEMO_PASSCODE (required to press "Run now" once live sending is on)?', false)) { const p = await askSecret('DEMO_PASSCODE'); if (p) setEnv('DEMO_PASSCODE', p); }
 
-// 5 ── GitHub
-step(5, 'GitHub repo');
+// 5 ── Vercel env (before the push: the Vercel project is connected to GitHub, so a push deploys)
+step(5, 'Vercel project env (Hobby)');
+let vercelReady = false;
+if (await yes('Send the env values to the Vercel project now?')) {
+  if (!has('vercel')) console.log('Install the CLI first: npm i -g vercel');
+  else {
+    sh('vercel', ['link', '--yes', '--project', repoName]);
+    for (const k of ENV_KEYS) {
+      const v = process.env[k];
+      if (!v) continue;
+      sh('vercel', ['env', 'rm', k, 'production', '--yes'], { quiet: true });
+      sh('vercel', ['env', 'add', k, 'production'], { input: v + '\n' });
+    }
+    vercelReady = true;
+  }
+}
+
+// 6 ── GitHub
+step(6, 'GitHub repo');
 let repoUrl = '';
 if (await yes('Create the public GitHub repo (if needed) and push?')) {
   if (!sh('gh', ['auth', 'status'], { quiet: true }).ok) { console.log('Run `gh auth login` in another terminal, then continue.'); await ask('Press Enter when done'); }
@@ -141,41 +158,31 @@ if (await yes('Create the public GitHub repo (if needed) and push?')) {
   summary.github = r.ok ? repoUrl : 'FAILED';
 }
 
-// 6 ── Vercel
-step(6, 'Vercel (Hobby)');
+// 7 ── Vercel deploy
+step(7, 'Vercel production deploy');
 let liveUrl = '';
-if (await yes('Deploy to Vercel now?')) {
-  if (!has('vercel')) console.log('Install the CLI first: npm i -g vercel');
-  else {
-    sh('vercel', ['link', '--yes', '--project', repoName]);
-    for (const k of ENV_KEYS) {
-      const v = process.env[k];
-      if (!v) continue;
-      sh('vercel', ['env', 'rm', k, 'production', '--yes'], { quiet: true });
-      sh('vercel', ['env', 'add', k, 'production'], { input: v + '\n' });
-    }
-    console.log('Building on Vercel (2–4 minutes)…');
-    const d = sh('vercel', ['--prod', '--yes'], { quiet: true });
-    const deployment = (d.out.match(/https:\/\/[^\s]+\.vercel\.app/g) ?? []).pop() ?? '';
-    // The deployment's own URL can sit behind Vercel's login; the production alias (shortest *.vercel.app) is public.
-    const ins = sh('vercel', ['inspect', deployment], { quiet: true });
-    const aliases = [...new Set(`${ins.out}\n${ins.err}`.match(/https:\/\/[a-z0-9-]+\.vercel\.app/g) ?? [])].filter((u) => u !== deployment).sort((a, b) => a.length - b.length);
-    liveUrl = aliases[0] ?? deployment;
-    console.log(d.ok ? `✅ Deployed: ${liveUrl}` : `❌ Deploy failed – run \`vercel --prod\` to see the log\n${d.err.split('\n').slice(-15).join('\n')}`);
-    if (d.ok && repoUrl) sh('gh', ['repo', 'edit', '--homepage', liveUrl], { quiet: true });
-    summary.vercel = d.ok ? liveUrl : 'FAILED';
-  }
+if (vercelReady && (await yes('Deploy to production now?'))) {
+  console.log('Building on Vercel (2–4 minutes)…');
+  const d = sh('vercel', ['--prod', '--yes'], { quiet: true });
+  const deployment = (d.out.match(/https:\/\/[^\s]+\.vercel\.app/g) ?? []).pop() ?? '';
+  // The deployment's own URL can sit behind Vercel's login; the production alias (shortest *.vercel.app) is public.
+  const ins = sh('vercel', ['inspect', deployment], { quiet: true });
+  const aliases = [...new Set(`${ins.out}\n${ins.err}`.match(/https:\/\/[a-z0-9-]+\.vercel\.app/g) ?? [])].filter((u) => u !== deployment).sort((a, b) => a.length - b.length);
+  liveUrl = aliases[0] ?? deployment;
+  console.log(d.ok ? `✅ Deployed: ${liveUrl}` : `❌ Deploy failed – run \`vercel --prod\` to see the log\n${d.err.split('\n').slice(-15).join('\n')}`);
+  if (d.ok && repoUrl) sh('gh', ['repo', 'edit', '--homepage', liveUrl], { quiet: true });
+  summary.vercel = d.ok ? liveUrl : 'FAILED';
 }
 
-// 7 ── Smoke test
-step(7, 'Smoke test the production URL');
+// 8 ── Smoke test
+step(8, 'Smoke test the production URL');
 if (liveUrl && (await yes('Run the smoke test against production?'))) {
   const r = sh('npx', ['tsx', 'scripts/smoke-test.ts', liveUrl, ...(process.env.AI_MODE === 'live' ? ['--live'] : [])]);
   summary.smoke = r.ok ? 'passed' : 'FAILED';
 }
 
-// 8 ── Summary
-step(8, 'Done');
+// 9 ── Summary
+step(9, 'Done');
 console.log(`Live URL : ${liveUrl || '(not deployed)'}\nRepo URL : ${repoUrl || '(not created)'}\nChecks   : ${JSON.stringify(summary)}`);
 console.log('\nNext (Claude can do these): re-record the saved AI answers and re-run the tests, regenerate the pitch hand-check with live pitches, a small live eval, and the hub entry. Demo script: docs/DEMO.md.');
 rl.close();
