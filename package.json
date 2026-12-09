@@ -18,6 +18,7 @@
     "test": "vitest run",
     "db:migrate": "tsx scripts/db-migrate.ts",
     "db:load": "tsx scripts/db-load.ts",
+    "db:count": "tsx scripts/db-count.ts",
     "data:prep": "if [ -x .venv/bin/python ]; then .venv/bin/python pipeline/run.py; else python3 pipeline/run.py; fi",
     "plans:build": "tsx scripts/build-plans.ts",
     "routes:refresh": "tsx scripts/routes-refresh.ts",

@@ -87,7 +87,7 @@ if (await yes('Set up Neon now?')) {
     console.log('Creating tables and loading data/processed (a few minutes)…');
     sh('npm', ['run', 'db:migrate']);
     sh('npm', ['run', 'db:load']);
-    const count = sh('npx', ['tsx', '-e', `import './scripts/_env'; const {tableCount}=await import('./lib/db'); console.log('accounts rows:', await tableCount('accounts'))`]);
+    const count = sh('npx', ['tsx', 'scripts/db-count.ts']);
     console.log(count.ok ? '✅ Neon row-count check done (see above)' : '❌ Row-count check failed');
     summary.neon = count.ok ? 'ok' : 'FAILED';
   }
