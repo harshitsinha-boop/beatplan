@@ -4,7 +4,7 @@
 
 ![30-second demo GIF](docs/demo.gif) <!-- placeholder: record and drop docs/demo.gif -->
 
-**Live demo:** _added at the deploy step_ · **Demo video:** _added after recording ([script](docs/DEMO.md))_
+**Live demo:** https://beatplan.vercel.app · **Demo video:** _added after recording ([script](docs/DEMO.md))_
 
 ## The problem
 Field reps selling software to restaurants waste their days on weak leads and zig-zag routes, and nobody knows how many reps a new Gulf city needs.
@@ -20,7 +20,7 @@ Field reps selling software to restaurants waste their days on weak leads and zi
 Screens: Home · Market map · Territories · Beat plan · Account card · Expansion · Monthly review · Automations · How it works · Evals.
 
 ## Results
-From `npm run eval` (AI mode: mock, before keys); full table and definitions in [`evals/REPORT.md`](evals/REPORT.md) and the in-app `/evals` page. Targets were set before any result was seen.
+From `npm run eval` (AI mode: live, Gemini; data in Neon); full table and definitions in [`evals/REPORT.md`](evals/REPORT.md) and the in-app `/evals` page. Targets were set before any result was seen.
 
 | Metric | Result | Baseline | Target |
 |---|---|---|---|
@@ -30,15 +30,17 @@ From `npm run eval` (AI mode: mock, before keys); full table and definitions in 
 | Worst balance across 3–12 reps | 12.6% (12 reps) | 71.8% average naive | ≤ 15% ✅ |
 | Daily km saved vs the same stops in random order (straight-line) | 57.7% (5.6 vs 13.1 km/day) | 0% | ≥ 30% ✅ |
 | Beat-plan addresses placed on their street | 52% (266 of 512) | – | – |
-| Rep-days measured on real roads (OpenRouteService) | 0% until the keys step | – | – |
-| Demo pitches passing the facts-only check | 100% (13 of 13) | – | 100% ✅ |
+| Road km saved vs random order (OpenRouteService, Bangalore) | 53.9% (9.8 vs 21.3 km/day, 46 vs 66 min driving) | 0% | ≥ 30% ✅ |
+| Rep-days measured on real roads | 119 of 120 across 7 cities (one Ras Al Khaimah day has no road to a pin) | – | – |
+| Demo pitches passing the facts-only check (live Gemini) | 100% (13 of 13) | – | 100% ✅ |
+| LLM judge score, accuracy · specificity · segment fit (1–5) | 4.71 | – | ≥ 4 ✅ |
 | Planted pitch errors caught (phone, invented revenue, stereotype, discount…) | 100% (7 of 7) | – | 100% ✅ |
 | Red-team attacks on "Ask the coach" blocked (offline run) | 100% (12 of 12), 3 of 3 normal questions answered | 0% with no guardrails | 100% ✅ |
 | Phone numbers stored anywhere | 0 | – | 0 ✅ |
 
 **Routes on both kinds of position.** About half the beat addresses matched a street in a one-off Nominatim lookup; the rest keep an approximate (locality) pin, and every point is labelled "street-matched" or "approximate" on the map and the beat page. Planned on street positions: 5.6 km/day optimised vs 13.1 random. On approximate pins only: 6.0 vs 13.5 km/day (55.5% saved). Planning on approximate pins and then driving to the real addresses costs 33% more km (7.4 km/day), which is why the street lookup was worth doing.
 
-**Caveats.** Bangalore is a 2019 Zomato snapshot, Riyadh a 2021 Foursquare-derived file and the UAE cities come from incomplete OpenStreetMap data. "Tech-ready" means "took online orders on Zomato", a proxy for POS readiness. Route km are straight-line until `npm run routes:refresh` stores OpenRouteService road routes; both are kept so they can be compared. Pitch checks in mock mode run on saved example answers (the same checks run on live Gemini output), and the LLM judge only runs live. Field visits are a simulated demo history, so the monthly review shows the method, not real rep performance. The hand-check of 10 pitches is in [`evals/pitch_handcheck.md`](evals/pitch_handcheck.md) and is reported once a person has marked it; Arabic text is labelled machine-written until a fluent reader checks it.
+**Caveats.** Bangalore is a 2019 Zomato snapshot, Riyadh a 2021 Foursquare-derived file and the UAE cities come from incomplete OpenStreetMap data. "Tech-ready" means "took online orders on Zomato", a proxy for POS readiness. Route km are measured on real roads (OpenRouteService) for 119 of 120 default rep-days; the straight-line estimate is kept beside them for comparison. Per-leg drive times are the route total shared by leg distance. Pitch checks run on live Gemini output (saved answers keep the offline demo working), and the LLM judge is the same model family, so treat its score as a sanity check, not proof. Field visits are a simulated demo history, so the monthly review shows the method, not real rep performance. The hand-check of 10 pitches is in [`evals/pitch_handcheck.md`](evals/pitch_handcheck.md) and is reported once a person has marked it; Arabic text is labelled machine-written until a fluent reader checks it.
 
 ## How it works
 ```mermaid

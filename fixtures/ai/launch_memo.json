@@ -3,26 +3,64 @@
   "_note": "Saved example answer for the offline demo (AI_MODE=mock), keyed by the demo scenario (lib/plan/launch.ts DEMO_SCENARIO). Other inputs get the rules-based memo. Regenerate from live Gemini with `npm run ai:record`.",
   "responses": {
     "default": {
-      "title": "Launch memo: Abu Dhabi + Sharjah, 6 months",
-      "summary": "Go, but with 2 reps rather than 3, and target A- and B-tier restaurants from day one. The data lists 437 A- and B-tier restaurants across the two cities (115 of them A-tier). Two reps in Abu Dhabi would give every target there a first visit in 3 months and one rep covers Sharjah in 2, after which the team uses only 27% (Abu Dhabi) and 18% (Sharjah) of its visit capacity, because OpenStreetMap lists just 2,175 venues in Abu Dhabi and 1,030 in Sharjah. At a 30% demo rate and 25% win rate the model expects about 33 customers by month 6; targeting A-tier alone would give about 8.",
-      "target_segments": ["Casual dining first: 56 A-tier and 171 B-tier restaurants, the largest group in both cities.", "QSR next: 32 A-tier and 85 B-tier, mostly in Abu Dhabi (27 A, 52 B).", "Cafés: 26 A-tier and 65 B-tier; counter billing and bakery stock are the hooks."],
-      "territories": ["Abu Dhabi: 2 territories balanced by ICP potential (the balanced split in the territory planner) if the third rep is hired; with 1 rep, start from the densest cluster of A-tier restaurants and work outwards.", "Sharjah: one rep for the whole city, starting where A-tier casual-dining restaurants cluster (20 of Sharjah's 33 A-tier restaurants are casual dining)."],
-      "reps_needed": "2 for the first 6 months, one per city. The capacity model needs 1 rep in each city to give every A- and B-tier target a first visit within 6 months. A third rep only pays off if the real market is much larger than OpenStreetMap shows: test that with the market multiplier before hiring.",
-      "months_to_cover": "Abu Dhabi: 3 months for all 331 A- and B-tier targets with 2 reps (A-tier alone: 1 month). Sharjah: 2 months for all 106 targets with 1 rep (A-tier alone: 1 month).",
-      "risks": ["Data coverage: OpenStreetMap is incomplete (2,175 venues in Abu Dhabi, 1,030 in Sharjah) and has no ratings or prices, so tiers lean on fewer signals than in Bangalore.", "Idle capacity: first coverage uses only 27% (Abu Dhabi) and 18% (Sharjah) of visit capacity over 6 months, so reps need a second list (C-tier upgrades, Ajman or Al Ain) by month 3.", "Conversion: the 30% demo and 25% win rates are planning assumptions, untested in the UAE; re-plan after the first month of real visits.", "Chains (17% of Abu Dhabi and 14% of Sharjah restaurants) decide at head office: plan meetings with operations teams, not only counter walk-ins."],
-      "collateral": ["Bilingual leave-behind and price sheet, Arabic first.", "Arabic demo script, objection handling and WhatsApp follow-ups, checked by a fluent speaker before use (the app's Arabic pitches are machine-written).", "A demo tablet with an Arabic menu, Arabic kitchen tickets and a bilingual invoice."],
-      "next_steps": ["Scout the A-tier list first (82 restaurants in Abu Dhabi, 33 in Sharjah) to check it against what is really on the street.", "Hire 2 bilingual reps, one per city, Abu Dhabi first; decide on a third after month 2 using real demo and win rates.", "Load each rep's first beat plan from the territory planner and review A-tier coverage every month."]
+      "title": "GCC Expansion Memo: Abu Dhabi and Sharjah Launch Plan",
+      "summary": "The planned 3-rep deployment across Abu Dhabi and Sharjah is oversized for the mapped target list, utilizing only 27% of capacity in Abu Dhabi (2 reps) and 18% in Sharjah (1 rep) over 6 months. A leaner deployment of 2 reps total (1 rep in Abu Dhabi, 1 rep in Sharjah) is sufficient to cover all A- and B-tier targets within 6 months while generating an expected 33 customers (25 in Abu Dhabi, 8 in Sharjah). Target lists should immediately prioritize Casual Dining, QSR, and Cafe categories across both cities.",
+      "target_segments": [
+        "Casual Dining (182 targets in Abu Dhabi: 36 A, 146 B; 45 targets in Sharjah: 20 A, 25 B)",
+        "Quick Service Restaurants / QSR (79 targets in Abu Dhabi: 27 A, 52 B; 38 targets in Sharjah: 5 A, 33 B)",
+        "Cafes (69 targets in Abu Dhabi: 18 A, 51 B; 22 targets in Sharjah: 8 A, 14 B)"
+      ],
+      "territories": [
+        "Abu Dhabi: Split the 331 A- and B-tier targets evenly between the 2 reps (~165 targets per rep, averaging 5.5 minutes travel between accounts), or assign all 331 to a single rep to optimize capacity.",
+        "Sharjah: Assign all 106 A- and B-tier accounts to the single dedicated rep (averaging 6.2 minutes travel between accounts)."
+      ],
+      "reps_needed": "2 reps needed in total (1 rep for Abu Dhabi and 1 rep for Sharjah) to cover all A- and B-tier targets within 6 months, rather than the proposed 3 reps.",
+      "months_to_cover": "3 months to cover Abu Dhabi A- and B-tier accounts with 2 reps (1 month for A-tier alone); 2 months to cover Sharjah A- and B-tier accounts with 1 rep (1 month for A-tier alone).",
+      "risks": [
+        "OpenStreetMap coverage is incomplete and varies by city, meaning listings represent a floor rather than a full market census.",
+        "Low tech-readiness proxies (21% in Abu Dhabi, 16% in Sharjah) indicate a limited base with digital or delivery presence.",
+        "Severe rep underutilization under the 3-rep structure, with visit capacity utilization at only 27% in Abu Dhabi and 18% in Sharjah over 6 months."
+      ],
+      "collateral": [
+        "Bilingual Arabic and English product demonstration decks tailored for Casual Dining and QSR workflows",
+        "Bilingual Arabic and English feature sheets covering delivery and takeaway integrations for tech-ready venues",
+        "Bilingual Arabic and English pricing, terms, and onboarding agreements"
+      ],
+      "next_steps": [
+        "Right-size the team to 2 reps total (1 in Abu Dhabi, 1 in Sharjah) or expand target lists beyond the current OSM baseline.",
+        "Focus month 1 field visits strictly on the 82 A-tier targets in Abu Dhabi and 33 A-tier targets in Sharjah.",
+        "Enrich OpenStreetMap floor data during field visits to uncover unmapped restaurant targets."
+      ]
     },
     "Abu Dhabi:2+Sharjah:1|6|8|AB|0.3|0.25|3|2|1": {
-      "title": "Launch memo: Abu Dhabi + Sharjah, 6 months",
-      "summary": "Go, but with 2 reps rather than 3, and target A- and B-tier restaurants from day one. The data lists 437 A- and B-tier restaurants across the two cities (115 of them A-tier). Two reps in Abu Dhabi would give every target there a first visit in 3 months and one rep covers Sharjah in 2, after which the team uses only 27% (Abu Dhabi) and 18% (Sharjah) of its visit capacity, because OpenStreetMap lists just 2,175 venues in Abu Dhabi and 1,030 in Sharjah. At a 30% demo rate and 25% win rate the model expects about 33 customers by month 6; targeting A-tier alone would give about 8.",
-      "target_segments": ["Casual dining first: 56 A-tier and 171 B-tier restaurants, the largest group in both cities.", "QSR next: 32 A-tier and 85 B-tier, mostly in Abu Dhabi (27 A, 52 B).", "Cafés: 26 A-tier and 65 B-tier; counter billing and bakery stock are the hooks."],
-      "territories": ["Abu Dhabi: 2 territories balanced by ICP potential (the balanced split in the territory planner) if the third rep is hired; with 1 rep, start from the densest cluster of A-tier restaurants and work outwards.", "Sharjah: one rep for the whole city, starting where A-tier casual-dining restaurants cluster (20 of Sharjah's 33 A-tier restaurants are casual dining)."],
-      "reps_needed": "2 for the first 6 months, one per city. The capacity model needs 1 rep in each city to give every A- and B-tier target a first visit within 6 months. A third rep only pays off if the real market is much larger than OpenStreetMap shows: test that with the market multiplier before hiring.",
-      "months_to_cover": "Abu Dhabi: 3 months for all 331 A- and B-tier targets with 2 reps (A-tier alone: 1 month). Sharjah: 2 months for all 106 targets with 1 rep (A-tier alone: 1 month).",
-      "risks": ["Data coverage: OpenStreetMap is incomplete (2,175 venues in Abu Dhabi, 1,030 in Sharjah) and has no ratings or prices, so tiers lean on fewer signals than in Bangalore.", "Idle capacity: first coverage uses only 27% (Abu Dhabi) and 18% (Sharjah) of visit capacity over 6 months, so reps need a second list (C-tier upgrades, Ajman or Al Ain) by month 3.", "Conversion: the 30% demo and 25% win rates are planning assumptions, untested in the UAE; re-plan after the first month of real visits.", "Chains (17% of Abu Dhabi and 14% of Sharjah restaurants) decide at head office: plan meetings with operations teams, not only counter walk-ins."],
-      "collateral": ["Bilingual leave-behind and price sheet, Arabic first.", "Arabic demo script, objection handling and WhatsApp follow-ups, checked by a fluent speaker before use (the app's Arabic pitches are machine-written).", "A demo tablet with an Arabic menu, Arabic kitchen tickets and a bilingual invoice."],
-      "next_steps": ["Scout the A-tier list first (82 restaurants in Abu Dhabi, 33 in Sharjah) to check it against what is really on the street.", "Hire 2 bilingual reps, one per city, Abu Dhabi first; decide on a third after month 2 using real demo and win rates.", "Load each rep's first beat plan from the territory planner and review A-tier coverage every month."]
+      "title": "GCC Expansion Memo: Abu Dhabi and Sharjah Launch Plan",
+      "summary": "The planned 3-rep deployment across Abu Dhabi and Sharjah is oversized for the mapped target list, utilizing only 27% of capacity in Abu Dhabi (2 reps) and 18% in Sharjah (1 rep) over 6 months. A leaner deployment of 2 reps total (1 rep in Abu Dhabi, 1 rep in Sharjah) is sufficient to cover all A- and B-tier targets within 6 months while generating an expected 33 customers (25 in Abu Dhabi, 8 in Sharjah). Target lists should immediately prioritize Casual Dining, QSR, and Cafe categories across both cities.",
+      "target_segments": [
+        "Casual Dining (182 targets in Abu Dhabi: 36 A, 146 B; 45 targets in Sharjah: 20 A, 25 B)",
+        "Quick Service Restaurants / QSR (79 targets in Abu Dhabi: 27 A, 52 B; 38 targets in Sharjah: 5 A, 33 B)",
+        "Cafes (69 targets in Abu Dhabi: 18 A, 51 B; 22 targets in Sharjah: 8 A, 14 B)"
+      ],
+      "territories": [
+        "Abu Dhabi: Split the 331 A- and B-tier targets evenly between the 2 reps (~165 targets per rep, averaging 5.5 minutes travel between accounts), or assign all 331 to a single rep to optimize capacity.",
+        "Sharjah: Assign all 106 A- and B-tier accounts to the single dedicated rep (averaging 6.2 minutes travel between accounts)."
+      ],
+      "reps_needed": "2 reps needed in total (1 rep for Abu Dhabi and 1 rep for Sharjah) to cover all A- and B-tier targets within 6 months, rather than the proposed 3 reps.",
+      "months_to_cover": "3 months to cover Abu Dhabi A- and B-tier accounts with 2 reps (1 month for A-tier alone); 2 months to cover Sharjah A- and B-tier accounts with 1 rep (1 month for A-tier alone).",
+      "risks": [
+        "OpenStreetMap coverage is incomplete and varies by city, meaning listings represent a floor rather than a full market census.",
+        "Low tech-readiness proxies (21% in Abu Dhabi, 16% in Sharjah) indicate a limited base with digital or delivery presence.",
+        "Severe rep underutilization under the 3-rep structure, with visit capacity utilization at only 27% in Abu Dhabi and 18% in Sharjah over 6 months."
+      ],
+      "collateral": [
+        "Bilingual Arabic and English product demonstration decks tailored for Casual Dining and QSR workflows",
+        "Bilingual Arabic and English feature sheets covering delivery and takeaway integrations for tech-ready venues",
+        "Bilingual Arabic and English pricing, terms, and onboarding agreements"
+      ],
+      "next_steps": [
+        "Right-size the team to 2 reps total (1 in Abu Dhabi, 1 in Sharjah) or expand target lists beyond the current OSM baseline.",
+        "Focus month 1 field visits strictly on the 82 A-tier targets in Abu Dhabi and 33 A-tier targets in Sharjah.",
+        "Enrich OpenStreetMap floor data during field visits to uncover unmapped restaurant targets."
+      ]
     }
   }
 }

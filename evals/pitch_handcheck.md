@@ -1,6 +1,6 @@
 # Pitch hand-check (10 pitches)
 
-_Generated 2026-12-06 by `npm run eval:handcheck` · AI mode when generated: **mock**._
+_Generated 2026-12-09 by `npm run eval:handcheck` · AI mode when generated: **live**._
 
 For each pitch, replace `Verdict: ☐` with `Verdict: pass` (a rep could use it as it is, or with small edits) or `Verdict: fail`, and add a short note. `npm run eval` reports the share marked pass (target ≥ 90%). Leave a verdict unmarked to skip it.
 
@@ -14,7 +14,7 @@ Arabic text is machine-written. Unless a fluent reader checks it, judge the Engl
 
 ## 1. The Punjabi Rasoi (blr-11468)
 
-Casual dining · Indiranagar, Bangalore · tier A (score 89.9) · pitch source: saved example answer
+Casual dining · Indiranagar, Bangalore · tier A (score 89.9) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -33,26 +33,26 @@ Casual dining · Indiranagar, Bangalore · tier A (score 89.9) · pitch source: 
 
 </details>
 
-**Opener:** Hi, I help busy multi-outlet restaurants run tables, kitchen tickets and stock on one system. Could I have two minutes with the manager?
+**Opener:** Hi, your 2019 listing shows 4 outlets across Bangalore and high customer volume on Zomato, so I wanted to stop by and show you how a unified POS can sync your multi-outlet inventory and kitchen tickets.
 
 **Why visit:**
-- 4 outlets in Bangalore: one POS with shared stock and menus across outlets is a strong hook
-- Very busy: 2,008 Zomato votes, in the top 2% of Bangalore restaurants, so peak-hour speed matters
-- Takes table bookings, and its profile matches restaurants that take online orders (85%), though this listing shows no online ordering yet
+- Your 2019 listing shows you have 4 outlets in Bangalore, making a centralized POS with shared inventory a strong hook for your chain.
+- Your 2019 listing shows 2,008 Zomato votes, indicating a busy restaurant that needs fast kitchen order ticketing during peak rushes.
+- Your 2019 listing shows a 4.1 rating and active table bookings on Zomato, meaning table turnover and reservation management are critical.
 
 **Pains to probe:**
-- A full dining room at peak hours: table orders and kitchen tickets going missing or wrong
-- Stock and dish costing kept consistent across 4 outlets
+- Managing inventory and stock levels manually across 4 different locations without a shared system.
+- Keeping Zomato table bookings and in-house orders synchronized during busy dinner rushes.
 
 **Questions:**
-1. When every table is full, how do orders get from the floor to the kitchen?
-2. How do your 4 outlets share menus, prices and stock today?
-3. Your listing doesn't show online ordering: is delivery something you have considered?
+1. How are you currently managing inventory levels across your 4 locations?
+2. How does your kitchen handle order tickets during peak rushes when table bookings are coming in?
+3. What system are you using to track Zomato table bookings alongside walk-in customers?
 
-**Likely objection:** We are full most evenings, we don't need delivery or new software.  
-**Answer:** That's a good problem to have. The main gain is speed when you are full: fewer wrong kitchen tickets and faster billing, plus stock across all 4 outlets. Delivery can wait until you want it.
+**Likely objection:** We already have a billing system and do not want to switch.  
+**Answer:** We completely understand, but our system connects your 4 Bangalore outlets so you can track shared inventory and kitchen tickets in one place without disrupting your current workflow.
 
-**First channel:** walk-in: Walk in on Tuesday after the lunch rush, meet the outlet manager, and ask who decides for all 4 outlets.
+**First channel:** walk-in: Visiting the casual dining outlet in person allows a direct conversation with the manager during non-peak hours.
 
 Verdict: ☐
 Note:
@@ -61,7 +61,7 @@ Note:
 
 ## 2. Little Italy (blr-06506)
 
-Casual dining · Indiranagar, Bangalore · tier A (score 87.4) · pitch source: saved example answer
+Casual dining · Indiranagar, Bangalore · tier A (score 87.4) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -80,26 +80,26 @@ Casual dining · Indiranagar, Bangalore · tier A (score 87.4) · pitch source: 
 
 </details>
 
-**Opener:** Hi, I work with busy multi-outlet restaurants on table service, kitchen tickets and delivery orders in one system. Could I speak with the manager for two minutes?
+**Opener:** Hi, I am here to talk about streamlining table management and inventory sync across your four Bangalore locations.
 
 **Why visit:**
-- Extremely busy: 3,307 Zomato votes, in the top 1% of Bangalore restaurants
-- 4 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook
-- Takes table bookings and online orders: tables, kitchen and delivery apps all have to work together
+- Your listing shows you manage 4 outlets in Bangalore, making shared inventory and one POS across locations a strong hook.
+- Your listing shows 3,307 Zomato votes, indicating high volume and busy operations.
+- Your listing shows you take table bookings on Zomato, meaning table management and KOTs are daily pain points.
 
 **Pains to probe:**
-- Turning tables fast on busy evenings while delivery orders compete for the same kitchen
-- Recipe costing and stock for a premium menu (₹1,400 for two) across 4 outlets
+- Managing inventory consistency and stock levels across multiple outlets simultaneously.
+- Handling table bookings, order flow, and kitchen tickets efficiently during peak service hours.
 
 **Questions:**
-1. On a busy evening, how do table orders and delivery orders share the kitchen?
-2. How do you track ingredient costs and stock across your 4 outlets?
-3. How long does it take to close and reconcile the day?
+1. How do you currently track inventory levels across your four outlets?
+2. How does your kitchen handle order tickets during busy shifts?
+3. How do you manage table bookings alongside online orders?
 
-**Likely objection:** We already have a POS that works.  
-**Answer:** Understood. The usual reason to switch is kitchen tickets, stock and delivery orders in one place, with one report for all 4 outlets. We can run alongside your current POS at one outlet for a short trial.
+**Likely objection:** Our current system works fine for us.  
+**Answer:** That is good to hear, but as you operate four outlets with high order volumes, our POS can help centralize your inventory and kitchen tickets more efficiently.
 
-**First channel:** walk-in: Walk in on Tuesday between lunch and dinner service, then ask the manager for an introduction to whoever runs operations across the 4 outlets.
+**First channel:** walk-in: Casual dining restaurants with high Zomato votes are best approached in person during non-peak hours.
 
 Verdict: ☐
 Note:
@@ -108,7 +108,7 @@ Note:
 
 ## 3. Meghana Foods (blr-07045)
 
-Casual dining · Indiranagar, Bangalore · tier A (score 95.5) · pitch source: saved example answer
+Casual dining · Indiranagar, Bangalore · tier A (score 95.5) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -127,26 +127,26 @@ Casual dining · Indiranagar, Bangalore · tier A (score 95.5) · pitch source: 
 
 </details>
 
-**Opener:** Hi, I work with busy biryani and multi-cuisine restaurants on faster kitchen tickets and delivery orders on one screen. Could I have two minutes with the manager?
+**Opener:** Hi, I noticed from your listing that you operate multiple outlets in Bangalore and handle heavy order volumes, so I wanted to show you how a unified POS manages shared inventory.
 
 **Why visit:**
-- 4 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook
-- Very busy: 1,774 Zomato votes, in the top 2% of Bangalore restaurants, so peak-hour speed matters
-- Takes both table bookings and online orders: tables, kitchen tickets and delivery apps all need to work together
+- Your 2019 listing shows four outlets in Bangalore, making a single POS with shared inventory across outlets a strong hook.
+- Your listing shows high customer volume with 1,774 Zomato votes.
+- Your profile matches restaurants that already take online orders with high tech-readiness.
 
 **Pains to probe:**
-- Peak-hour rush: getting orders from tables and delivery apps to the kitchen without lost or wrong KOTs
-- Closing the day across 4 outlets: matching cash, card and delivery-app payouts
+- Managing inventory levels and recipe costs accurately across multiple locations without manual reconciliation errors.
+- Keeping kitchen tickets, online orders, and table bookings synchronized during peak rush hours.
 
 **Questions:**
-1. At your busiest hour, how do table orders and delivery-app orders reach the kitchen?
-2. How long does it take to close and reconcile the day across your 4 outlets?
-3. How do you track biryani ingredients and wastage between outlets?
+1. How are you currently managing inventory and menu updates across your four locations?
+2. What process do you use to sync online orders from Zomato with your kitchen ticket generation?
+3. How do you track table bookings alongside your regular walk-in and delivery orders during busy hours?
 
-**Likely objection:** We already have a POS and our staff know it.  
-**Answer:** Understood. Restaurants usually switch for kitchen tickets, stock and delivery orders in one place. We can run alongside your current POS at this outlet for a short trial so your team can compare.
+**Likely objection:** We already have a billing system and it works fine for us.  
+**Answer:** Many multi-outlet restaurants find standard billing works for single counters, but managing shared inventory and multi-location reporting requires a system built to connect all your branches together.
 
-**First channel:** walk-in: The Indiranagar outlet is on Tuesday's beat: walk in after the lunch rush, meet the manager, and ask who decides for all 4 outlets.
+**First channel:** walk-in: Visiting the casual dining location in person allows a direct conversation with the manager during non-peak hours.
 
 Verdict: ☐
 Note:
@@ -155,7 +155,7 @@ Note:
 
 ## 4. Maravanthe (blr-06845)
 
-Casual dining · Indiranagar, Bangalore · tier A (score 88.4) · pitch source: saved example answer
+Casual dining · Indiranagar, Bangalore · tier A (score 88.4) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -174,26 +174,25 @@ Casual dining · Indiranagar, Bangalore · tier A (score 88.4) · pitch source: 
 
 </details>
 
-**Opener:** Hi, I help seafood restaurants track fresh stock and run tables, kitchen and delivery orders on one system. Could I have two minutes?
+**Opener:** Hi, since your listing shows you manage both dine-in table bookings and online orders for your seafood and Mangalorean dishes, I wanted to show you how our POS streamlines kitchen tickets and inventory sync.
 
 **Why visit:**
-- Busy and well rated: 711 Zomato votes at 4.4/5, in the top 6% of Bangalore restaurants
-- Takes table bookings: table management and kitchen tickets are daily pain points
-- Already takes online orders (87% tech-readiness), so the team is used to order apps
+- Your 2019 Zomato listing shows a strong 4.4 out of 5 rating from 711 votes, placing you among the busy outlets in Bangalore.
+- Your 2019 Zomato listing indicates that you take table bookings, making table management and kitchen order tickets daily operational focus areas.
 
 **Pains to probe:**
-- Tracking fresh seafood purchases against dishes sold, and the wastage
-- Keeping table service fast while delivery orders come in at the same time
+- Managing both dine-in table allocations and active online orders during peak service hours without bottlenecks
+- Tracking Mangalorean and seafood inventory accurately to prevent wastage and stockouts
 
 **Questions:**
-1. How do you decide how much fresh fish to buy each day?
-2. When the restaurant is full, how do delivery orders fit into the kitchen?
-3. Who looks after dish costing, and how often is it updated?
+1. How does your current system handle the flow between incoming online orders and dine-in table bookings?
+2. What process do you use right now to track daily inventory for your seafood and Mangalorean menu items?
+3. How quickly do kitchen tickets reach your staff when orders come in from multiple channels?
 
-**Likely objection:** We are happy with what we have.  
-**Answer:** Fair enough. Many restaurants keep billing as it is and add stock and recipe costing first. We can run alongside your current setup for a short trial, with no change for your counter staff.
+**Likely objection:** Our current system works fine for our setup.  
+**Answer:** That is completely fair. Many busy casual dining restaurants with high vote counts find that as order volumes grow, having kitchen tickets, inventory, and online orders synced in one place reduces manual errors and saves time during peak hours.
 
-**First channel:** walk-in: With 2 outlets the owner is often on site: walk in on Tuesday after the lunch rush.
+**First channel:** walk-in: A walk-in allows the sales rep to visit the Indiranagar location directly and speak with the manager about the 2019 listing details during off-peak hours.
 
 Verdict: ☐
 Note:
@@ -202,7 +201,7 @@ Note:
 
 ## 5. Vietnamese Kitchen (blr-11995)
 
-Casual dining · Indiranagar, Bangalore · tier A (score 95.4) · pitch source: saved example answer
+Casual dining · Indiranagar, Bangalore · tier A (score 95.4) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -221,26 +220,39 @@ Casual dining · Indiranagar, Bangalore · tier A (score 95.4) · pitch source: 
 
 </details>
 
-**Opener:** Hi, I help restaurants with broad menus keep stock, kitchen tickets and delivery orders on one screen. Could I have two minutes with the manager?
+**Opener:** I noticed from your Zomato listing that you run 3 outlets in Bangalore, and I wanted to see how you currently handle inventory sync between them.
 
 **Why visit:**
-- 3 outlets in Bangalore: one POS with shared inventory across outlets is a strong hook
-- Already takes online orders (93% tech-readiness): delivery-app sync is an easy first conversation
-- Busy: 537 Zomato votes, in the top 8% of Bangalore restaurants, with a 4-cuisine menu that makes stock tracking complex
+- Your listing shows 3 outlets in Bangalore, making a unified POS with shared inventory across locations a strong hook.
+- Your listing shows high customer engagement with 537 Zomato votes, placing you in the top 8% in Bangalore.
 
 **Pains to probe:**
-- Many dishes sharing the same fresh ingredients: tracking stock and wastage across a 4-cuisine menu
-- Delivery orders and table orders hitting the kitchen at the same time
+- Managing shared inventory and order coordination smoothly across your 3 Bangalore locations
+- Keeping online orders from Zomato synchronized with your kitchen tickets during busy hours
 
 **Questions:**
-1. How do you track shared ingredients across the Vietnamese, Thai and momo dishes?
-2. How do delivery-app orders reach the kitchen today?
-3. How do your 3 outlets compare food cost and wastage?
+1. How do you currently track inventory levels across your 3 Bangalore locations?
+2. When you receive online orders on Zomato, how do they get transferred to your kitchen staff?
+3. What system are you using right now to handle your billing and daily sales reporting?
 
-**Likely objection:** We already use the delivery apps' tablets, they work.  
-**Answer:** They work for taking orders, but each app is separate. We bring every order onto one screen and link it to stock, so you see the whole kitchen and all 3 outlets at once.
+**Likely objection:** We already have a billing system and do not want to change it.  
+**Answer:** I completely understand that switching systems is a big step. Our POS is built specifically to handle multi-outlet inventory sharing and online order sync, which can save you significant time across your 3 locations.
 
-**First channel:** walk-in: Walk in on Tuesday between lunch and dinner and ask for the manager; follow up with whoever runs operations for the 3 outlets.
+**First channel:** walk-in: As a casual dining outlet with table bookings, visiting in person allows the rep to speak directly with the manager during off-peak hours.
+
+**Arabic (machine-written):**
+
+<div dir="rtl">
+
+لاحظت من قائمتكم أن لديكم 3 فروع في بنغالور، وأردت معرفة كيف تديرون المخزون المشترك بينها.
+
+1. كيف تقومون حالياً بتتبع مستويات المخزون عبر فروعكم الثلاثة؟
+2. عندما تستقبلون طلبات عبر الإنترنت، كيف تصل إلى طاهي المطبخ؟
+3. ما هو النظام الذي تستخدمونه حالياً لعمليات الفوترة والتقارير اليومية؟
+
+لدينا نظام فوترة حالياً ولا نرغب في تغييره. ← أتفتماماً أن تغيير النظام خطوة كبيرة، ولكن نظامنا مصمم خصيصاً لإدارة المخزون المشترك لعدة فروع وربط طلبات الإنترنت لتوفير وقتكم.
+
+</div>
 
 Verdict: ☐
 Note:
@@ -249,7 +261,7 @@ Note:
 
 ## 6. Potful (blr-08609)
 
-Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 89) · pitch source: saved example answer
+Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 89) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -268,26 +280,26 @@ Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 89) · pitch sour
 
 </details>
 
-**Opener:** Hi, I help delivery brands like Potful take orders from every app on one screen and track stock across all their kitchens. Who looks after operations for your 4 outlets?
+**Opener:** Hi, I noticed from your listing that you operate 4 cloud kitchen outlets in Bangalore for Potful, and I wanted to show you how a unified POS can manage your shared inventory.
 
 **Why visit:**
-- Delivery brand with 4 outlets in Bangalore: one POS with shared stock and menus across kitchens is the main hook
-- Already takes online orders on Zomato, and its profile scores 92% on tech-readiness: the team is used to order apps
-- Busy: 1,135 Zomato votes, in the top 3% of Bangalore restaurants
+- Your 2019 Zomato listing shows 4 outlets in Bangalore, making a single POS with shared inventory a strong hook for your chain.
+- Your profile matches restaurants that already take online orders with high tech-readiness.
+- You are busy with 1,135 Zomato votes, placing you in the top 3% in Bangalore.
 
 **Pains to probe:**
-- Orders from several delivery apps landing on separate tablets and re-keyed by hand at peak hours
-- Keeping biryani and kebab stock, menus and out-of-stock items in sync across 4 kitchens
+- Managing inventory and orders across all 4 of your Bangalore outlets without a unified system.
+- Syncing online orders efficiently during peak delivery hours to prevent kitchen delays.
 
 **Questions:**
-1. How many delivery apps does this kitchen take orders from, and how do they reach the cooks?
-2. When an item runs out, how do you switch it off on every app at once?
-3. How do you compare food cost and wastage between your 4 kitchens?
+1. How do you currently track and sync inventory levels across your 4 outlets?
+2. What process do you use to manage online orders coming into your kitchen?
+3. How do you handle kitchen tickets and billing across your multiple locations?
 
-**Likely objection:** The delivery apps already give us dashboards, we don't need another system.  
-**Answer:** They do, but each app shows only its own orders. We pull all of them into one screen and tie them to stock, so you see the whole kitchen, and all 4 outlets, in one report.
+**Likely objection:** We already have a system we are using for our online orders.  
+**Answer:** That makes sense, but our system specifically connects your shared inventory across all 4 outlets to make multi-location management simpler.
 
-**First channel:** call: A 4-outlet delivery brand decides centrally and the kitchen has no front counter: book a short meeting with the operations head first, then visit the Domlur kitchen between lunch and dinner.
+**First channel:** walk-in: As a cloud kitchen outlet, visiting in person allows a direct conversation at the delivery counter.
 
 Verdict: ☐
 Note:
@@ -296,7 +308,7 @@ Note:
 
 ## 7. Warm Oven (blr-12152)
 
-Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 88.3) · pitch source: saved example answer
+Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 88.3) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -315,26 +327,26 @@ Cloud kitchen / delivery · Domlur, Bangalore · tier A (score 88.3) · pitch so
 
 </details>
 
-**Opener:** Hi, I work with delivery bakeries on stock, wastage and orders from every app on one screen. With 10 outlets, who decides on systems for Warm Oven?
+**Opener:** Hi, I noticed from your 2019 listing that Warm Oven operates 10 outlets in Bangalore focusing on delivery, and I wanted to show you how our POS handles shared inventory across multiple locations.
 
 **Why visit:**
-- 10 outlets in Bangalore: shared stock, recipes and menus across outlets is a strong hook
-- Already sells online through Zomato (94% tech-readiness): order-app integration is an easy first conversation
-- Busy and well rated: 895 votes at 4.3/5, in the top 4% of Bangalore restaurants
+- Your 2019 listing shows 10 outlets in Bangalore, making shared inventory and central management a strong hook for your chain.
+- Your profile matches restaurants that already take online orders, showing high tech-readiness.
+- Your listing shows high order volume with 895 votes.
 
 **Pains to probe:**
-- Short shelf life: planning each day's baking against orders to cut wastage
-- Running menus, prices and out-of-stock items for 10 outlets across several delivery apps
+- Managing order tickets and online order sync smoothly across multiple cloud kitchen delivery channels.
+- Tracking ingredients and inventory accurately across a 10-outlet chain.
 
 **Questions:**
-1. How do you plan each day's baking against expected orders, and how much is left over?
-2. How do the 10 outlets share stock and recipes today?
-3. How do delivery-app orders reach your bakers: one screen or a tablet per app?
+1. How do you currently sync online orders from different delivery platforms into your kitchen?
+2. How do you track inventory levels across your 10 outlets?
+3. What is your current process for managing kitchen tickets during peak delivery hours?
 
-**Likely objection:** We already use a billing tool across our outlets.  
-**Answer:** That's a good start. The usual gap is production and wastage tracking for short-shelf-life items. We can import your menu and run on one outlet first so you can compare the numbers side by side.
+**Likely objection:** We already use a system for our orders.  
+**Answer:** Our POS is specifically built to handle multi-outlet chains with shared inventory, which helps streamline operations across your 10 locations.
 
-**First channel:** call: With 10 outlets, decisions sit with head office: call to book a meeting with operations, then show the wastage report on a demo outlet.
+**First channel:** walk-in: A walk-in visit allows a direct conversation at the outlet since it is a cloud kitchen without dine-in tables.
 
 Verdict: ☐
 Note:
@@ -343,7 +355,7 @@ Note:
 
 ## 8. Chunk (تشنك) (ruh-09492)
 
-Cafe · Al Muhammadiyah (3), Riyadh · tier A (score 98.7) · pitch source: saved example answer
+Cafe · Al Muhammadiyah (3), Riyadh · tier A (score 98.7) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -361,38 +373,38 @@ Cafe · Al Muhammadiyah (3), Riyadh · tier A (score 98.7) · pitch source: save
 
 </details>
 
-**Opener:** Hi, I work with cafés and bakeries in Riyadh on faster counter billing and pastry stock across outlets. Do you have two minutes?
+**Opener:** Hello, I noticed from your 2021 listing that you manage 3 busy cafe and bakery outlets in Riyadh with heavy customer activity, and I wanted to show you how unified inventory can connect them.
 
 **Why visit:**
-- Very active online: 15,467 photos and 988 tips on Foursquare, so customers already find it through apps
-- 3 outlets in Riyadh: one POS with shared inventory across outlets is a strong hook
-- Popular: 5,894 Foursquare likes, in the top 1% of Riyadh venues, rated 9/10
+- Your 2021 Foursquare listing shows high popularity with 5,894 likes, placing you in the top 1% in Riyadh.
+- Your listing indicates you operate a chain of 3 outlets in Riyadh, making shared inventory control highly relevant.
+- Your listing reflects heavy customer engagement with 15,467 photos and 988 tips.
 
 **Pains to probe:**
-- Fast counter service with add-ons when the café is busy
-- Fresh pastry and bakery stock: planning daily production across 3 outlets and cutting wastage
+- Keeping stock levels synchronized across all 3 outlets without manual counting errors
+- Managing high volumes of customer orders and photos without slowing down service
 
 **Questions:**
-1. What slows the counter down most at your busiest time?
-2. How do you plan daily pastry production across your 3 outlets?
-3. Do delivery orders come into the same system as counter orders?
+1. How do you currently track inventory levels across your 3 Riyadh locations?
+2. How does your current billing setup handle the high volume of orders from your popular cafe and bakery?
+3. What process do you use to sync online orders with your kitchen tickets?
 
-**Likely objection:** We are happy with our current system.  
-**Answer:** Understood. Cafés usually start with us on stock and wastage: daily production, bakery stock and one report for all 3 outlets. You can try it on one counter first.
+**Likely objection:** We already have a system running across our 3 branches.  
+**Answer:** That is good to hear, but our POS specifically connects shared inventory across multiple locations in real time to help multi-branch cafes.
 
-**First channel:** walk-in: A café manager can decide on the spot or pass you to the owner: visit outside the busiest hours.
+**First channel:** walk-in: Visiting the cafe in person allows the rep to observe operations and speak directly with the manager during off-peak hours.
 
 **Arabic (machine-written):**
 
 <div dir="rtl">
 
-مرحباً، نعمل مع المقاهي والمخابز في الرياض لتسريع الطلبات عند الكاشير ومتابعة مخزون المعجنات بين الفروع. هل لديك دقيقتان؟
+مرحبا، لاحظت من القائمة الخاصة بك لعام 2021 أنكم تديرون ثلاثة فروع مزدحمة للمقاهي والمخابز في الرياض، وأردت أن أطلعكم على كيفية ربط المخزون.
 
-1. ما أكثر ما يبطئ الكاشير في أوقات الذروة؟
-2. كيف تخططون لإنتاج المعجنات اليومي بين فروعكم الثلاثة؟
-3. هل تصل طلبات التوصيل إلى النظام نفسه مع طلبات الكاشير؟
+1. كيف تقومون حاليا بتتبع مستويات المخزون عبر فروعكم الثلاثة في الرياض؟
+2. كيف يتعامل نظام الفواتير الحالي لديكم مع حجم الطلبات الكبير في المقهى والمخبز؟
+3. ما هي الطريقة التي تستخدمونها لربط الطلبات عبر الإنترنت مع تذاكر المطبخ؟
 
-نحن راضون عن نظامنا الحالي. ← مفهوم. أغلب المقاهي تبدأ معنا بمتابعة المخزون والهدر: الإنتاج اليومي ومخزون المخبوزات وتقرير واحد لكل الفروع. يمكنكم تجربته على نقطة بيع واحدة أولاً.
+لدينا بالفعل نظام يعمل عبر فروعنا الثلاثة. ← من الجيد سماع ذلك، ولكن نظام نقاط البيع لدينا يربط بشكل خاص المخزون المشترك عبر عدة مواقع في الوقت الفعلي لمساعدة المقاهي متعددة الفروع.
 
 </div>
 
@@ -403,7 +415,7 @@ Note:
 
 ## 9. Gazebo (shj-00033)
 
-Casual dining · Al Majaz (3), Sharjah · tier A (score 91.7) · pitch source: saved example answer
+Casual dining · Al Majaz (3), Sharjah · tier A (score 91.7) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -420,38 +432,38 @@ Casual dining · Al Majaz (3), Sharjah · tier A (score 91.7) · pitch source: s
 
 </details>
 
-**Opener:** Hi, I work with multi-outlet restaurants in Sharjah on tables, kitchen tickets and stock in one system, in Arabic and English. Could I speak to the manager for two minutes?
+**Opener:** Hello, your listing shows you operate multiple locations in Sharjah, so I wanted to share how our POS handles shared inventory across outlets.
 
 **Why visit:**
-- 4 outlets in Sharjah: one POS with shared inventory across outlets is a strong hook
-- Already digital: its OpenStreetMap listing shows a website
-- Detailed listing with opening hours and cuisine: an organised operator
+- Gazebo has 4 outlets in Sharjah, making a single POS with shared inventory across outlets a strong hook.
+- The restaurant is already digital with a website in its OpenStreetMap listing.
+- The OpenStreetMap listing includes detailed hours, cuisine, and address, showing an organised operator.
 
 **Pains to probe:**
-- A busy dining room: getting orders from tables to the kitchen without lost tickets
-- Stock and dish costing for one menu across 4 outlets
+- Managing inventory and stock levels across multiple branch locations without real-time synchronization.
+- Handling online orders from a separate website while keeping kitchen ticket printing and billing aligned.
 
 **Questions:**
-1. How do orders travel from a table to the kitchen when you are full?
-2. How do your 4 outlets share menus, prices and stock today?
-3. Do delivery-app orders come into the same system as dine-in orders?
+1. How do you currently track inventory levels between your different Sharjah locations?
+2. How does your online website order process connect with your kitchen ticket printers and billing system?
+3. What challenges do you face when managing menu updates across your 4 chain outlets?
 
-**Likely objection:** Head office decides on systems.  
-**Answer:** Understood. Could you introduce me to whoever runs operations? One report and shared stock across 4 outlets is usually what they care about.
+**Likely objection:** We already have a website and our current system works fine.  
+**Answer:** That is great that you are already digital; our system simply connects your online orders and shared inventory across your 4 outlets into one unified POS.
 
-**First channel:** call: A 4-outlet chain decides centrally: call to book a meeting with operations, and use this outlet to see the floor first.
+**First channel:** walk-in: Casual dining outlets are best approached in person during off-peak hours to speak directly with the operator.
 
 **Arabic (machine-written):**
 
 <div dir="rtl">
 
-مرحباً، نعمل مع المطاعم متعددة الفروع في الشارقة لربط الطاولات بالمطبخ ومتابعة المخزون في نظام واحد باللغتين العربية والإنجليزية. هل يمكنني التحدث مع المدير لدقيقتين؟
+مرحباً، تُظهر بياناتكم أنكم تديرون عدة فروع في الشارقة، لذا أود أن أشارككم كيف يمكن لنظام نقاط البيع لدينا إدارة المخزون المشترك عبر الفروع.
 
-1. كيف تنتقل الطلبات من الطاولة إلى المطبخ عندما يكون المطعم ممتلئاً؟
-2. كيف تتشارك فروعكم الأربعة القوائم والأسعار والمخزون اليوم؟
-3. هل تصل طلبات تطبيقات التوصيل إلى النظام نفسه مع طلبات الصالة؟
+1. كيف تقومون حالياً بمتابعة مستويات المخزون بين مواقعكم المختلفة في الشارقة؟
+2. كيف تتصل طلبات موقعكم الإلكتروني المباشر بطابعات المطبخ ونظام الفواتير لديكم؟
+3. ما هي التحديات التي تواجهونها عند تحديث قائمة الطعام عبر فروع سلسلتكم الأربعة؟
 
-الإدارة الرئيسية هي التي تقرر بشأن الأنظمة. ← مفهوم. هل يمكنك أن تعرّفني على مدير العمليات؟ تقرير واحد ومخزون موحد بين الفروع الأربعة هو ما يهمه عادةً.
+لدينا بالفعل موقع إلكتروني ونظامنا الحالي يعمل بشكل جيد. ← من الرائع أنكم متواجدون رقمياً بالفعل، وكل ما يفعله نظامنا هو ربط طلباتكم عبر الإنترنت والمخزون المشترك عبر فروعكم الأربعة في نظام نقاط بيع موحد.
 
 </div>
 
@@ -462,7 +474,7 @@ Note:
 
 ## 10. Al Dhafra Restaurant (auh-01614)
 
-Casual dining · Al Zahiyah (3), Abu Dhabi · tier A (score 95) · pitch source: saved example answer
+Casual dining · Al Zahiyah (3), Abu Dhabi · tier A (score 95) · pitch source: Gemini (gemini-3.5-flash-lite)
 
 <details><summary>Facts it was given</summary>
 
@@ -479,38 +491,38 @@ Casual dining · Al Zahiyah (3), Abu Dhabi · tier A (score 95) · pitch source:
 
 </details>
 
-**Opener:** Hi, I help seafood restaurants in Abu Dhabi track fresh stock and run all their outlets on one system, in Arabic and English. Could I have two minutes with the manager?
+**Opener:** Hello, your OpenStreetMap listing shows a website, and since you operate three outlets in Abu Dhabi with multiple cuisines on the menu, I wanted to show you how a unified POS can manage shared inventory across your locations.
 
 **Why visit:**
-- 3 outlets in Abu Dhabi: one POS with shared inventory across outlets is a strong hook
-- Already digital: its OpenStreetMap listing shows a website
-- A seafood menu across 3 cuisines makes fresh stock and recipe costing complex
+- It has 3 outlets in Abu Dhabi, making one POS with shared inventory across outlets a strong hook.
+- It is already digital with a website in its OpenStreetMap listing.
+- It lists 3 cuisines on the menu, which makes inventory and recipe costing complex.
 
 **Pains to probe:**
-- Fresh fish and seafood: tracking daily purchases against dishes sold, and the wastage
-- Keeping menus, prices and stock in line across 3 outlets
+- Managing inventory and stock levels across multiple locations without discrepancies
+- Handling complex recipe costing and ingredient tracking for seafood, fish, and arab dishes
 
 **Questions:**
-1. How do you decide how much fresh fish to buy each day, and what happens to what is left?
-2. How do your 3 outlets share menus, prices and stock today?
-3. How do orders reach the kitchen when the restaurant is busy?
+1. How do you currently sync inventory levels across your three Abu Dhabi outlets?
+2. How do you handle recipe costing for your seafood, fish, and arab menu items?
+3. How does your current system integrate with your website and online orders?
 
-**Likely objection:** We have used the same system for years.  
-**Answer:** That makes sense. We can import your menu and run alongside it at one outlet for a short trial, so your team can compare stock and wastage reports before deciding.
+**Likely objection:** We already have a system and a website.  
+**Answer:** That is great that you are digital, but our POS specifically connects inventory across your three outlets and simplifies recipe costing for multiple cuisines.
 
-**First channel:** walk-in: Visit outside meal times to meet the manager, then ask who decides for all 3 outlets.
+**First channel:** walk-in: Casual dining outlets are best approached in person during non-peak hours to discuss multi-location operations.
 
 **Arabic (machine-written):**
 
 <div dir="rtl">
 
-مرحباً، نساعد مطاعم المأكولات البحرية في أبوظبي على متابعة المخزون الطازج وإدارة جميع الفروع بنظام واحد باللغتين العربية والإنجليزية. هل يمكنني التحدث مع المدير لدقيقتين؟
+مرحباً، تُظهر قائمة الخريطة المفتوحة موقعكم الإلكتروني، وبما أنكم تديرون ثلاثة فروع في أبوظبي مع قوائم طعام متنوعة، أردت أن أريكم كيف يمكن لنظام نقاط بيع موحد إدارة المخزون المشترك عبر فروعكم.
 
-1. كيف تحددون كمية السمك الطازج التي تشترونها يومياً، وماذا يحدث لما يتبقى؟
-2. كيف تتشارك فروعكم الثلاثة القوائم والأسعار والمخزون اليوم؟
-3. كيف تصل الطلبات إلى المطبخ عندما يكون المطعم مزدحماً؟
+1. كيف تقومون حالياً بمزامنة مستويات المخزون عبر فروعكم الثلاثة في أبوظبي؟
+2. كيف تتعاملون مع حساب تكلفة الوصفات لأطباق المأكولات البحرية والسمك والأطباق العربية؟
+3. كيف يتكامل نظامكم الحالي مع موقعكم الإلكتروني والطلبات عبر الإنترنت؟
 
-نستخدم النظام نفسه منذ سنوات. ← هذا مفهوم. يمكننا استيراد قائمتكم وتشغيل نظامنا بجانبه في فرع واحد لفترة تجربة قصيرة، ليقارن فريقكم تقارير المخزون والهدر قبل اتخاذ القرار.
+لدينا بالفعل نظام وموقع إلكتروني. ← من الرائع أنكم متواجدون رقمياً، ولكن نظام نقاط البيع لدينا يربط خصيصاً المخزون عبر فروعكم الثلاثة ويسهل حساب تكاليف الوصفات للمأكولات المتعددة.
 
 </div>
 
