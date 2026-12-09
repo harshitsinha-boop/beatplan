@@ -8,6 +8,7 @@ import { Writable } from 'node:stream';
  * Interactive "keys come last" checklist. Run: npm run setup:keys
  * Safe to re-run: every step can be skipped and values are only written to .env.local (gitignored) or Vercel.
  * Keys, tokens and connection strings are typed with hidden input and never printed.
+ * `npm run setup:keys -- --finish` skips steps 1–3 and takes every default for the rest (no questions).
  * Order: Gemini → Neon → OpenRouteService road routes (offline, into Neon) → optional integrations + CRON_SECRET
  *        → Vercel env → GitHub push (the Vercel project is connected, so this deploys) → Vercel production deploy → smoke test.
  */
@@ -16,7 +17,12 @@ let muted = false;
 const out = Object.assign(new Writable({ write(chunk, _enc, cb) { if (!muted) process.stdout.write(chunk); cb(); } }), { isTTY: process.stdout.isTTY, columns: process.stdout.columns });
 const rl = readline.createInterface({ input: process.stdin, output: out, terminal: Boolean(process.stdin.isTTY) });
 
-const ask = async (q: string, def = '') => ((await rl.question(`${q}${def ? ` [${def}]` : ''}: `)).trim() || def);
+/** --finish: Gemini, Neon and routes are already done; take every default (no questions) for the rest. */
+const FINISH = process.argv.includes('--finish');
+const ask = async (q: string, def = '') => {
+  if (FINISH) { console.log(`${q}: ${def} (default)`); return def; }
+  return (await rl.question(`${q}${def ? ` [${def}]` : ''}: `)).trim() || def;
+};
 /** Hidden input for secrets: nothing is echoed while typing or pasting. */
 async function askSecret(q: string): Promise<string> {
   const p = rl.question(`${q} (hidden, press Enter when done): `);
@@ -44,7 +50,7 @@ const repoName = await ask('GitHub repo / Vercel project name', JSON.parse(fs.re
 
 // 1 ── Gemini
 step(1, 'Gemini API key (free)');
-if (await yes('Set up Gemini now?')) {
+if (!FINISH && (await yes('Set up Gemini now?'))) {
   console.log('Get a free key: https://aistudio.google.com/apikey');
   let key = '';
   for (let i = 0; i < 3 && !key; i++) {
@@ -72,7 +78,7 @@ if (await yes('Set up Gemini now?')) {
 
 // 2 ── Neon
 step(2, 'Neon Postgres (free)');
-if (await yes('Set up Neon now?')) {
+if (!FINISH && (await yes('Set up Neon now?'))) {
   let url = '';
   if (has('neonctl') && (await yes('Create a Neon project with neonctl?', false))) {
     sh('neonctl', ['projects', 'create', '--name', repoName]);
@@ -95,7 +101,7 @@ if (await yes('Set up Neon now?')) {
 
 // 3 ── OpenRouteService (offline only: the key never goes to Vercel)
 step(3, 'OpenRouteService road routes (free, offline only)');
-if (await yes('Compute real road routes now?')) {
+if (!FINISH && (await yes('Compute real road routes now?'))) {
   if (!process.env.ORS_API_KEY) {
     console.log('Free key: https://openrouteservice.org/dev/#/signup → Dashboard → copy the key. It stays in .env.local and is NOT sent to Vercel.');
     const key = await askSecret('Paste ORS_API_KEY');
