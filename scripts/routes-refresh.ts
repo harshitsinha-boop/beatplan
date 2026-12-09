@@ -25,6 +25,7 @@ import { BEAT_PLAN_COLS, BEAT_ROUTE_COLS, seedOf, type BeatPlanRow, type BeatRou
 import { CITIES, planId } from '../lib/plan/cities';
 import {
   ORS_BASE,
+  ORS_PATHS,
   ORS_LIMITS,
   ORS_PROFILE,
   directionsBody,
@@ -135,7 +136,7 @@ async function ors(ep: Endpoint, body: unknown): Promise<any> {
   }
   // Leave a margin under the daily quota for the account's other use.
   if (sent[ep] >= ORS_LIMITS[ep].day - 10) throw new QuotaStop(`daily ${ep} quota nearly used`);
-  const url = ep === 'optimization' ? `${BASE}/optimization` : `${BASE}/v2/directions/${ORS_PROFILE}/geojson`;
+  const url = ep === 'optimization' ? `${BASE}${ORS_PATHS.optimization}` : `${BASE}${ORS_PATHS.directions}/${ORS_PROFILE}/geojson`;
   for (let attempt = 1; ; attempt++) {
     const wait = lastCall[ep] + GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);

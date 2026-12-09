@@ -115,7 +115,7 @@ beforeAll(async () => {
       res.setHeader('content-type', 'application/json');
       if (mode === 'refuse') { res.statusCode = 403; res.end(JSON.stringify({ error: 'Access to this API has been disallowed' })); return; }
       const body = JSON.parse(raw);
-      if (req.url === '/optimization') {
+      if (req.url === '/vroom/v0') {
         // Reverse the given order, so the optimiser's order differs from the 2-opt plan.
         const jobs = [...body.jobs].reverse().map((j: { id: number }) => ({ type: 'job', job: j.id }));
         res.end(JSON.stringify({ code: 0, routes: [{ steps: [{ type: 'start' }, ...jobs, { type: 'end' }] }], unassigned: [] }));
@@ -172,7 +172,7 @@ describe('npm run routes:refresh', () => {
     const r = await run(['--plans', 'ajm-1', '--no-db'], { ORS_API_KEY: 'test-key', ORS_BASE_URL: base, ORS_GAP_MS: '0' });
     expect(r.code, r.out).toBe(0);
     expect(r.out).toMatch(/5\/5 rep-days now on the road network/);
-    expect(requests.filter((q) => q.startsWith('/optimization'))).toHaveLength(5);
+    expect(requests.filter((q) => q.startsWith('/vroom/v0'))).toHaveLength(5);
     expect(requests.every((q) => q.includes('BeatPlan-routes/'))).toBe(true);
 
     const routes = csv('beat_routes.csv');

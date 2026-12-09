@@ -14,7 +14,12 @@ import { haversineKm, type LatLon } from './geo';
 import { toHHMM, toMin, type BeatSettings } from './beats';
 import type { BeatPlanRow, BeatRouteRow, Positions } from './build';
 
-export const ORS_BASE = 'https://api.openrouteservice.org';
+/**
+ * HeiGIT moved openrouteservice from api.openrouteservice.org (switched off in Nov 2026) to api.heigit.org,
+ * with one prefix per service. Same API key, same Authorization header.
+ */
+export const ORS_BASE = 'https://api.heigit.org';
+export const ORS_PATHS = { optimization: '/vroom/v0', directions: '/openrouteservice/v2/directions' } as const;
 export const ORS_PROFILE = 'driving-car';
 /** Free-plan limits (per day / per minute). The script stays under the per-minute limit and stops at the daily one. */
 export const ORS_LIMITS = { optimization: { day: 500, minute: 40 }, directions: { day: 2000, minute: 40 } } as const;
