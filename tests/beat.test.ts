@@ -30,13 +30,15 @@ describe('beat page data (Rep 3, default plan)', () => {
     expect(approx.streetMatched).toBe(0);
   });
   it('uses the road network when routes:refresh has stored it, else the estimate', () => {
-    expect(sourcesFor(beat, 2, 'street')).toEqual(['estimated']);
-    const tue = dayView(beat, 2, 'street', 'estimated')!;
+    // The committed data may already hold real road rows; start from the estimate alone.
+    const est: BeatView = { ...beat, stops: beat.stops.filter((s) => s.source !== 'ors'), routes: beat.routes.filter((r) => r.source !== 'ors') };
+    expect(sourcesFor(est, 2, 'street')).toEqual(['estimated']);
+    const tue = dayView(est, 2, 'street', 'estimated')!;
     const withRoads: BeatView = {
-      ...beat,
-      stops: [...beat.stops, ...tue.stops.map((s) => ({ ...s, source: 'ors' }))],
+      ...est,
+      stops: [...est.stops, ...tue.stops.map((s) => ({ ...s, source: 'ors' }))],
       routes: [
-        ...beat.routes,
+        ...est.routes,
         { ...beat.routes[0], day: 2, positions: 'street', source: 'ors', order_kind: 'ors-optimised', km: 6.1, minutes: 31, geometry: [[12.97, 77.64], [12.96, 77.63]] },
         { ...beat.routes[0], day: 2, positions: 'street', source: 'ors', order_kind: 'optimised', km: 6.4, minutes: 33, geometry: null },
         { ...beat.routes[0], day: 2, positions: 'street', source: 'ors', order_kind: 'random', km: 12.2, minutes: 52, geometry: null },

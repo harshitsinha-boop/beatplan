@@ -65,6 +65,7 @@ export function parseOptimization(j: any, stops: OrsStop[]): OptimisedOrder {
 /** Directions request for an open path start → stops. */
 export function directionsBody(start: LatLon, stops: LatLon[]) {
   const coordinates = [start, ...stops].map(ll);
+  // Without instructions ORS returns no per-leg `segments`; parseDirections splits the line at its way points instead.
   return { coordinates, radiuses: coordinates.map(() => SNAP_RADIUS_M), instructions: false, preference: 'recommended' };
 }
 
@@ -83,12 +84,28 @@ export function parseDirections(j: any, legCount: number): RoadPath {
   if (!f?.geometry?.coordinates) throw new Error('unexpected directions response');
   const props = f.properties ?? {};
   const segs: any[] = props.segments ?? [];
-  // ORS leaves out zero-length segments' fields; two stops at the same spot give a 0 km leg.
-  const legs = Array.from({ length: legCount }, (_, i) => ({ km: Number(segs[i]?.distance ?? 0) / 1000, driveMin: Number(segs[i]?.duration ?? 0) / 60 }));
-  if (segs.length && segs.length !== legCount) throw new Error(`directions returned ${segs.length} legs for ${legCount} stops`);
   const km = Number(props.summary?.distance ?? 0) / 1000;
   const driveMin = Number(props.summary?.duration ?? 0) / 60;
-  const geometry = (f.geometry.coordinates as number[][]).map(([lon, lat]) => [+lat.toFixed(5), +lon.toFixed(5)] as [number, number]);
+  const coords = f.geometry.coordinates as number[][];
+  let legs: { km: number; driveMin: number }[];
+  if (segs.length) {
+    if (segs.length !== legCount) throw new Error(`directions returned ${segs.length} legs for ${legCount} stops`);
+    // ORS leaves out zero-length segments' fields; two stops at the same spot give a 0 km leg.
+    legs = segs.map((g) => ({ km: Number(g?.distance ?? 0) / 1000, driveMin: Number(g?.duration ?? 0) / 60 }));
+  } else {
+    // No segments: split the line at its way points and share the total drive time by distance.
+    const wp: number[] = props.way_points ?? [];
+    if (wp.length !== legCount + 1) throw new Error(`directions response has neither segments nor ${legCount + 1} way points`);
+    const lineKm = (a: number, b: number) => {
+      let d = 0;
+      for (let i = a; i < b; i++) d += haversineKm({ lat: coords[i][1], lon: coords[i][0] }, { lat: coords[i + 1][1], lon: coords[i + 1][0] });
+      return d;
+    };
+    const raw = Array.from({ length: legCount }, (_, i) => lineKm(wp[i], wp[i + 1]));
+    const total = raw.reduce((a, b) => a + b, 0) || 1;
+    legs = raw.map((d) => ({ km: (d / total) * km, driveMin: (d / total) * driveMin }));
+  }
+  const geometry = coords.map(([lon, lat]) => [+lat.toFixed(5), +lon.toFixed(5)] as [number, number]);
   return { km, driveMin, legs, geometry: dedupe(geometry) };
 }
 

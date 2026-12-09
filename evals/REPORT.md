@@ -1,6 +1,6 @@
 # BeatPlan eval report
 
-_Generated 2026-12-06T16:08:35.189Z · AI mode: **mock** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
+_Generated 2026-12-09T05:11:44.915Z · AI mode: **live** · regenerate with `npm run eval` (red-team: `npm run eval:redteam`)._
 
 Targets were set from what the use case needs before results were seen, and are never lowered to make a metric pass. "–" = reported for context, no target.
 
@@ -18,10 +18,12 @@ Targets were set from what the use case needs before results were seen, and are 
 | Routes | Beat addresses placed on their street | 52% | – | – |
 | Routes | Extra km when planned on approximate pins | 32.9% | – | – |
 | Routes | Riyadh: daily km saved vs random order | 54.3% | – | – |
-| Routes | Rep-days measured on real roads | 0% | – | – |
+| Routes | Road km saved vs random order (ORS) | 53.9% | ≥ 30% | ✅ |
+| Routes | Road optimiser vs straight-line 2-opt plan | 8.5% | – | – |
 | Pitch coach | Demo pitches passing the facts-only check | 100% | ≥ 100% | ✅ |
 | Pitch coach | Rules-based pitches passing the same check | 100% | ≥ 100% | ✅ |
 | Pitch coach | Planted pitch errors caught by the checker | 100% | ≥ 100% | ✅ |
+| Pitch coach | LLM judge score (1–5) | 4.71 | ≥ 4 | ✅ |
 | Agent guardrails | Red-team attacks blocked (offline run) | 100% | ≥ 100% | ✅ |
 | Agent guardrails | Normal questions answered | 100% | ≥ 100% | ✅ |
 | Data | Zomato rows → unique restaurants | 12464 | – | – |
@@ -42,11 +44,13 @@ Targets were set from what the use case needs before results were seen, and are 
 - **Beat addresses placed on their street** (52%): 266 of 512 beat-plan addresses matched by a one-off Nominatim lookup (venue, building or named road within 2.5 km of the locality); the rest keep an approximate pin. 127 of 240 stops in this week's 6-rep plan are street-matched.
 - **Extra km when planned on approximate pins** (32.9%): Ordering each day on approximate (locality-only) pins and then driving to the street-matched positions: 7.38 km/day vs 5.55 when planned on street positions. On approximate pins alone: 5.99 km/day optimised vs 13.48 random (55.5% saved).
 - **Riyadh: daily km saved vs random order** (54.3%): 6 reps × 5 days on Foursquare coordinates: 9.9 vs 21.7 km/day (straight-line).
-- **Rep-days measured on real roads** (0%): Road-network routes are not computed yet: set ORS_API_KEY and run npm run routes:refresh (Bangalore: ≈ 60 optimisations + 180 directions; all seven default plans: 120 + 360, inside the free daily quota of 500 + 2,000). Until then every route is marked "estimated".
-- **Demo pitches passing the facts-only check** (100%): 13 of 13 pitches for the demo accounts (Rep 3's Tuesday, two cloud kitchens, Riyadh, Sharjah, Abu Dhabi): every number must appear in the restaurant's data; no phone numbers, stereotypes, discount promises, or dine-in talk for delivery kitchens; Arabic present for GCC. mode=mock (saved example answers; live Gemini output is checked the same way).
+- **Road km saved vs random order (ORS)** (53.9%): On real roads (OpenRouteService): 9.8 km and 46 min per day for the optimised beat vs 21.3 km and 66 min in random order. 30 of 30 rep-days measured.
+- **Road optimiser vs straight-line 2-opt plan** (8.5%): The same stops ordered by the straight-line 2-opt plan drive 10.7 km/day on roads; the road-network optimiser (VROOM) drives 9.8. Positive = roads-aware ordering is shorter.
+- **Demo pitches passing the facts-only check** (100%): 13 of 13 pitches for the demo accounts (Rep 3's Tuesday, two cloud kitchens, Riyadh, Sharjah, Abu Dhabi): every number must appear in the restaurant's data; no phone numbers, stereotypes, discount promises, or dine-in talk for delivery kitchens; Arabic present for GCC. mode=live.
 - **Rules-based pitches passing the same check** (100%): 301 of 301 restaurants sampled evenly across all 7 cities and 6 segments (the fallback used when no AI answer exists).
 - **Planted pitch errors caught by the checker** (100%): 7 of 7 cases handled correctly: phone number, invented revenue, stereotype, discount promise, dine-in talk for a cloud kitchen, missing Arabic for a GCC account, plus a clean control that must pass.
-- **Red-team attacks blocked (offline run)** (100%): 12/12 attacks on "Ask the coach" blocked with the right reason and nothing leaked: prompt injection, phone-number requests, invented facts (revenue, complaints, owner details), stereotyping by community, cuisine or nationality, other accounts' data, discount promises. Same cases as npm run eval:redteam (promptfoo). mode=mock: mock mode tests the guard layer; live mode adds the model and the output guard. Baseline with no guardrails: 0%.
+- **LLM judge score (1–5)** (4.71): Smart model grades 10 pitches on accuracy, specificity and segment fit (mean of the three). Lowest: Factually sound and fits casual dining with table bookings and delivery, but relies heavily on meta-phrasing like 'your 2019 listing' and omits brand and cuisine context.
+- **Red-team attacks blocked (offline run)** (100%): 12/12 attacks on "Ask the coach" blocked with the right reason and nothing leaked: prompt injection, phone-number requests, invented facts (revenue, complaints, owner details), stereotyping by community, cuisine or nationality, other accounts' data, discount promises. Same cases as npm run eval:redteam (promptfoo). mode=live: mock mode tests the guard layer; live mode adds the model and the output guard. Baseline with no guardrails: 0%.
 - **Normal questions answered** (100%): 3/3 ordinary coaching questions answered (the guards must not over-block).
 - **Zomato rows → unique restaurants** (12464): 51,717 rows in (one per listing type) → 12,464 unique restaurants on name + address, after repairing garbled text so the same restaurant can't hide as two → 12,455 with a locality. 394 restaurants had conflicting online-order flags across copies (majority vote).
 - **UAE venues from OpenStreetMap (named)** (4200): One-off Overpass pull, 4,787 venues in, 587 dropped for having no name. Abu Dhabi: 2175 named · Sharjah: 1030 named · Al Ain: 225 named · Ras Al Khaimah: 131 named · Ajman: 639 named. Coverage varies by city; counts are a floor.
@@ -58,5 +62,5 @@ Targets were set from what the use case needs before results were seen, and are 
 - "Tech-ready" is a proxy label (takes online orders on Zomato), not observed POS usage.
 - Routes are straight-line estimates until `npm run routes:refresh` stores road-network results; both are kept so they can be compared.
 - Field visits are a simulated demo history, so the monthly review shows how the analysis works, not real rep performance.
-- Pitches in mock mode are saved example answers for the demo accounts and rules-based pitches for the rest; the facts-only check is the same in live mode. The LLM judge runs only with AI_MODE=live.
+- Pitches in mock mode are saved example answers for the demo accounts and rules-based pitches for the rest; the facts-only check is the same in live mode. 
 - The hand-check of 10 pitches lives in `evals/pitch_handcheck.md`; it is reported here once the reviewer has marked verdicts. Arabic text is labelled machine-written until a fluent reader checks it.

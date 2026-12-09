@@ -7,7 +7,7 @@ import path from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { dayView, sourcesFor } from '@/lib/beat';
 import { readCsvObjects } from '@/lib/csv';
-import { insertRows } from '@/lib/db';
+import { insertRows, query } from '@/lib/db';
 import { loadProcessed } from '@/lib/loader';
 import { DEFAULT_BEAT } from '@/lib/plan/beats';
 import { BEAT_PLAN_COLS, BEAT_ROUTE_COLS } from '@/lib/plan/build';
@@ -69,6 +69,21 @@ describe('ORS request and response helpers', () => {
     expect(() => parseDirections({}, 3)).toThrow();
   });
 
+  it('splits a directions answer without segments at its way points', () => {
+    const body = directionsBody(start, stops);
+    const full = fakeDirections(body.coordinates);
+    const f = full.features[0];
+    const coords = f.geometry.coordinates;
+    const bare = { ...full, features: [{ ...f, properties: { summary: f.properties.summary, way_points: coords.map((_: unknown, i: number) => i) } }] };
+    const road = parseDirections(bare, 3);
+    expect(road.legs).toHaveLength(3);
+    expect(road.legs.every((l) => l.km > 0 && l.driveMin > 0)).toBe(true);
+    expect(road.legs.reduce((s, l) => s + l.km, 0)).toBeCloseTo(road.km, 6);
+    expect(road.legs.reduce((s, l) => s + l.driveMin, 0)).toBeCloseTo(road.driveMin, 6);
+    const none = { ...full, features: [{ ...f, properties: { summary: f.properties.summary } }] };
+    expect(() => parseDirections(none, 3)).toThrow(/way points/);
+  });
+
   it('times the road day with parking and keeps every stop, flagging a late finish', () => {
     const key = { plan_id: 'ajm-1', rep: 1, day: 1, positions: 'source' as const };
     const road = { km: 3, driveMin: 30, legs: [{ km: 1, driveMin: 10 }, { km: 0.01, driveMin: 0.1 }, { km: 2, driveMin: 20 }], geometry: [] };
@@ -106,7 +121,13 @@ const requests: string[] = [];
 beforeAll(async () => {
   tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'beatplan-routes-'));
   fs.mkdirSync(path.join(tmp, 'data', 'processed'), { recursive: true });
-  for (const f of ['beat_plans.csv', 'beat_routes.csv', 'icp_scores.csv']) fs.copyFileSync(path.join(ROOT, 'data', 'processed', f), path.join(tmp, 'data', 'processed', f));
+  // Start from the estimated plan only: the committed CSVs may already hold real road rows.
+  for (const f of ['beat_plans.csv', 'beat_routes.csv', 'icp_scores.csv']) {
+    const lines = fs.readFileSync(path.join(ROOT, 'data', 'processed', f), 'utf8').split('\n');
+    const col = lines[0].split(',').indexOf('source');
+    const keep = col < 0 ? lines : [lines[0], ...lines.slice(1).filter((l) => l.split(',')[col] !== 'ors')];
+    fs.writeFileSync(path.join(tmp, 'data', 'processed', f), keep.join('\n'));
+  }
   server = http.createServer((req, res) => {
     let raw = '';
     req.on('data', (c) => (raw += c));
@@ -203,6 +224,9 @@ describe('npm run routes:refresh', () => {
   it('the beat page prefers the road rows once they are loaded', async () => {
     const plans = csv('beat_plans.csv').filter((r) => r.source === 'ors');
     const routes = csv('beat_routes.csv').filter((r) => r.source === 'ors');
+    // The test database was loaded from the committed CSVs, which may already hold road rows.
+    await query(`DELETE FROM beat_plans WHERE source = 'ors'`);
+    await query(`DELETE FROM beat_routes WHERE source = 'ors'`);
     await insertRows('beat_plans', BEAT_PLAN_COLS, plans);
     await insertRows('beat_routes', BEAT_ROUTE_COLS, routes);
     const beat = await getBeat('ajm-1', 1);
