@@ -23,6 +23,7 @@
     "routes:refresh": "tsx scripts/routes-refresh.ts",
     "ai:models": "tsx scripts/ai-models.ts",
     "ai:record": "tsx scripts/ai-record.ts",
+    "ai:smoke": "tsx scripts/ai-smoke.ts",
     "eval": "tsx evals/harness.ts",
     "eval:redteam": "tsx scripts/eval-redteam.ts",
     "eval:handcheck": "tsx evals/handcheck.ts",

@@ -10,7 +10,14 @@ if (!key) {
 const { GoogleGenAI } = await import('@google/genai');
 const ai = new GoogleGenAI({ apiKey: key });
 const names: string[] = [];
-const pager = await ai.models.list({ config: { pageSize: 100 } });
+let pager;
+try {
+  pager = await ai.models.list({ config: { pageSize: 100 } });
+} catch (e) {
+  console.error(`Google refused the key: ${(e as Error).message.replace(/(AIza|AQ\.)[A-Za-z0-9_.-]+/g, '[key]').slice(0, 240)}`);
+  console.error('Check that exactly one key was pasted and that it is a Gemini API key (https://aistudio.google.com/apikey).');
+  process.exit(1);
+}
 for await (const m of pager) {
   const actions: string[] = (m as any).supportedActions ?? [];
   if (m.name && (!actions.length || actions.includes('generateContent'))) names.push(m.name.replace(/^models\//, ''));

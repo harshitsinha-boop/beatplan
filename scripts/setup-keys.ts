@@ -46,15 +46,26 @@ const repoName = await ask('GitHub repo / Vercel project name', JSON.parse(fs.re
 step(1, 'Gemini API key (free)');
 if (await yes('Set up Gemini now?')) {
   console.log('Get a free key: https://aistudio.google.com/apikey');
-  const key = await askSecret('Paste GEMINI_API_KEY (stored only in .env.local)');
+  let key = '';
+  for (let i = 0; i < 3 && !key; i++) {
+    const k = await askSecret('Paste ONE GEMINI_API_KEY (stored only in .env.local)');
+    if (/\s/.test(k) || (k.match(/(AIza|AQ\.)/g) ?? []).length > 1) console.log('That looks like more than one key pasted together. Paste a single key.');
+    else key = k;
+  }
   if (key) {
     setEnv('GEMINI_API_KEY', key);
-    sh('npx', ['tsx', 'scripts/ai-models.ts', '--write']);
+    const models = sh('npx', ['tsx', 'scripts/ai-models.ts', '--write']);
+    if (!models.ok) console.log('❌ Google refused the key while listing models (see above).');
     process.loadEnvFile('.env.local');
     setEnv('AI_MODE', 'live');
-    const smoke = sh('npx', ['tsx', '-e', `import './scripts/_env'; const {generateText}=await import('./lib/ai'); const r=await generateText('Reply with the single word: ready',{task:'smoke'}); console.log('Gemini replied:', r.data.trim(), r.meta.model, r.meta.latencyMs+'ms')`]);
-    console.log(smoke.ok ? '✅ Gemini smoke test passed' : '❌ Gemini smoke test failed – check key / model ids in .env.local');
-    summary.gemini = smoke.ok ? 'ok' : 'FAILED';
+    const smoke = models.ok ? sh('npx', ['tsx', 'scripts/ai-smoke.ts']) : { ok: false };
+    if (smoke.ok) console.log('✅ Gemini smoke test passed');
+    else {
+      // Never ship a broken live setup: fall back to the saved answers until a working key is in.
+      setEnv('AI_MODE', 'mock');
+      console.log('❌ Gemini smoke test failed – AI_MODE set back to mock (saved answers). Re-run npm run setup:keys with a working key.');
+    }
+    summary.gemini = smoke.ok ? 'ok' : 'FAILED (mock mode)';
     if (smoke.ok && (await yes('Re-record fixtures from live Gemini now (npm run ai:record)? Claude can do this afterwards and re-run the tests', false))) sh('npm', ['run', 'ai:record']);
   }
 }
